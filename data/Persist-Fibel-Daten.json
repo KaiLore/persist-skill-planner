@@ -1589,8 +1589,20 @@
                 15.75,
                 20.0
               ]
+            },
+            {
+              "metricKey": "MetricDurabilityLossReduction",
+              "unit": "%",
+              "values": [
+                -5,
+                -10,
+                -15,
+                -20,
+                -25
+              ]
             }
           ],
+          "durabilityHarvestToolKey": "ConditionShovel",
           "descriptionKey": "SkillConstructionP3Desc",
           "gate": 10,
           "parent": null
@@ -3226,6 +3238,41 @@
           "metricKey": "MetricDamageReductionRating",
           "unit": "%",
           "value": 20.0
+        },
+        {
+          "skillId": "CONSTR-P3",
+          "rank": 1,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": -5,
+          "unit": "%"
+        },
+        {
+          "skillId": "CONSTR-P3",
+          "rank": 2,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": -10,
+          "unit": "%"
+        },
+        {
+          "skillId": "CONSTR-P3",
+          "rank": 3,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": -15,
+          "unit": "%"
+        },
+        {
+          "skillId": "CONSTR-P3",
+          "rank": 4,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": -20,
+          "unit": "%"
+        },
+        {
+          "skillId": "CONSTR-P3",
+          "rank": 5,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": -25,
+          "unit": "%"
         }
       ],
       "iconVariants": {
@@ -3369,8 +3416,20 @@
                 5.5,
                 7.0
               ]
+            },
+            {
+              "metricKey": "MetricDurabilityLoss",
+              "unit": "%",
+              "values": [
+                -5,
+                -10,
+                -15,
+                -20,
+                -25
+              ]
             }
           ],
+          "durabilityHarvestToolKey": "ConditionPickaxe",
           "descriptionKey": "SkillMiningP3Desc",
           "gate": 10,
           "parent": null
@@ -4870,6 +4929,41 @@
           "metricKey": "MetricMissingHpHealing",
           "unit": "%",
           "value": 60
+        },
+        {
+          "skillId": "MINING-P3",
+          "rank": 1,
+          "metricKey": "MetricDurabilityLoss",
+          "value": -5,
+          "unit": "%"
+        },
+        {
+          "skillId": "MINING-P3",
+          "rank": 2,
+          "metricKey": "MetricDurabilityLoss",
+          "value": -10,
+          "unit": "%"
+        },
+        {
+          "skillId": "MINING-P3",
+          "rank": 3,
+          "metricKey": "MetricDurabilityLoss",
+          "value": -15,
+          "unit": "%"
+        },
+        {
+          "skillId": "MINING-P3",
+          "rank": 4,
+          "metricKey": "MetricDurabilityLoss",
+          "value": -20,
+          "unit": "%"
+        },
+        {
+          "skillId": "MINING-P3",
+          "rank": 5,
+          "metricKey": "MetricDurabilityLoss",
+          "value": -25,
+          "unit": "%"
         }
       ],
       "iconVariants": {
@@ -8059,6 +8153,17 @@
                 15.75,
                 20.0
               ]
+            },
+            {
+              "metricKey": "MetricDurabilityLossReduction",
+              "unit": "%",
+              "values": [
+                5,
+                10,
+                15,
+                20,
+                25
+              ]
             }
           ],
           "hpBelowPercent": 25,
@@ -9296,6 +9401,41 @@
           "metricKey": "MetricPulseHealing",
           "unit": "%",
           "value": 4
+        },
+        {
+          "skillId": "ELECTRONICS-P3",
+          "rank": 1,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 5,
+          "unit": "%"
+        },
+        {
+          "skillId": "ELECTRONICS-P3",
+          "rank": 2,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 10,
+          "unit": "%"
+        },
+        {
+          "skillId": "ELECTRONICS-P3",
+          "rank": 3,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 15,
+          "unit": "%"
+        },
+        {
+          "skillId": "ELECTRONICS-P3",
+          "rank": 4,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 20,
+          "unit": "%"
+        },
+        {
+          "skillId": "ELECTRONICS-P3",
+          "rank": 5,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 25,
+          "unit": "%"
         }
       ],
       "iconVariants": {
@@ -9448,6 +9588,17 @@
                 5.5,
                 7.75,
                 10.0
+              ]
+            },
+            {
+              "metricKey": "MetricDurabilityLossReduction",
+              "unit": "%",
+              "values": [
+                5,
+                10,
+                15,
+                20,
+                25
               ]
             }
           ],
@@ -10585,6 +10736,41 @@
           "metricKey": "MetricEvasion",
           "unit": "%",
           "value": 20
+        },
+        {
+          "skillId": "WOODWORKING-P3",
+          "rank": 1,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 5,
+          "unit": "%"
+        },
+        {
+          "skillId": "WOODWORKING-P3",
+          "rank": 2,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 10,
+          "unit": "%"
+        },
+        {
+          "skillId": "WOODWORKING-P3",
+          "rank": 3,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 15,
+          "unit": "%"
+        },
+        {
+          "skillId": "WOODWORKING-P3",
+          "rank": 4,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 20,
+          "unit": "%"
+        },
+        {
+          "skillId": "WOODWORKING-P3",
+          "rank": 5,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 25,
+          "unit": "%"
         }
       ],
       "iconVariants": {
@@ -10737,6 +10923,17 @@
                 27.5,
                 38.75,
                 50.0
+              ]
+            },
+            {
+              "metricKey": "MetricDurabilityLossReduction",
+              "unit": "%",
+              "values": [
+                5,
+                10,
+                15,
+                20,
+                25
               ]
             }
           ],
@@ -11961,6 +12158,41 @@
           "metricKey": "MetricCreatureCritDamage",
           "unit": "%",
           "value": 15
+        },
+        {
+          "skillId": "HUNTING-P3",
+          "rank": 1,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 5,
+          "unit": "%"
+        },
+        {
+          "skillId": "HUNTING-P3",
+          "rank": 2,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 10,
+          "unit": "%"
+        },
+        {
+          "skillId": "HUNTING-P3",
+          "rank": 3,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 15,
+          "unit": "%"
+        },
+        {
+          "skillId": "HUNTING-P3",
+          "rank": 4,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 20,
+          "unit": "%"
+        },
+        {
+          "skillId": "HUNTING-P3",
+          "rank": 5,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 25,
+          "unit": "%"
         }
       ],
       "iconVariants": {
@@ -12113,6 +12345,17 @@
                 4.0,
                 5.5,
                 7.0
+              ]
+            },
+            {
+              "metricKey": "MetricDurabilityLossReduction",
+              "unit": "%",
+              "values": [
+                5,
+                10,
+                15,
+                20,
+                25
               ]
             }
           ],
@@ -13297,6 +13540,41 @@
           "metricKey": "MetricSkillCooldownPercent",
           "unit": "%",
           "value": 7.0
+        },
+        {
+          "skillId": "MECHANICS-P3",
+          "rank": 1,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 5,
+          "unit": "%"
+        },
+        {
+          "skillId": "MECHANICS-P3",
+          "rank": 2,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 10,
+          "unit": "%"
+        },
+        {
+          "skillId": "MECHANICS-P3",
+          "rank": 3,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 15,
+          "unit": "%"
+        },
+        {
+          "skillId": "MECHANICS-P3",
+          "rank": 4,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 20,
+          "unit": "%"
+        },
+        {
+          "skillId": "MECHANICS-P3",
+          "rank": 5,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 25,
+          "unit": "%"
         }
       ],
       "iconVariants": {
@@ -13449,6 +13727,17 @@
                 180.0,
                 120.0,
                 60.0
+              ]
+            },
+            {
+              "metricKey": "MetricDurabilityLossReduction",
+              "unit": "%",
+              "values": [
+                5,
+                10,
+                15,
+                20,
+                25
               ]
             }
           ],
@@ -14686,6 +14975,41 @@
           "metricKey": "MetricStaminaRegen",
           "unit": "%",
           "value": 50
+        },
+        {
+          "skillId": "STREETSMARTS-P3",
+          "rank": 1,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 5,
+          "unit": "%"
+        },
+        {
+          "skillId": "STREETSMARTS-P3",
+          "rank": 2,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 10,
+          "unit": "%"
+        },
+        {
+          "skillId": "STREETSMARTS-P3",
+          "rank": 3,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 15,
+          "unit": "%"
+        },
+        {
+          "skillId": "STREETSMARTS-P3",
+          "rank": 4,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 20,
+          "unit": "%"
+        },
+        {
+          "skillId": "STREETSMARTS-P3",
+          "rank": 5,
+          "metricKey": "MetricDurabilityLossReduction",
+          "value": 25,
+          "unit": "%"
         }
       ],
       "iconVariants": {

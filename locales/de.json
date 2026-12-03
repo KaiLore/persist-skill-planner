@@ -4,7 +4,7 @@
   "label": "Deutsch",
   "texts": {
     "LabelLanguage": "Sprache",
-    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.15.0",
+    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.15.1",
     "TitleCharPlanner": "Charakter & Skill Planner",
     "HintTreeCount": "25 Bäume · Waffen, Berufe, Rüstungen und Sonstiges · offline",
     "LabelCharakterUndBadges": "Charakter und Badges",
@@ -1124,7 +1124,7 @@
     "SkillConstructionP2Desc": "Beim Ernten mit Schaufeln",
 
     "SkillConstructionP3Name": "Builder’s Maintenance",
-    "SkillConstructionP3Desc": "Gewährt dauerhaft Schadensreduzierungswertung.",
+    "SkillConstructionP3Desc": "Reduziert beim Ernten mit Schaufeln den Haltbarkeitsverlust. Zusätzlich: Gewährt dauerhaft Schadensreduzierungswertung.",
 
     "SkillConstructionP4Name": "Notfall-Sprint",
     "SkillConstructionP4Desc": "Ermöglicht einen Sprint; Ausdauerkosten und Abklingzeit sinken mit der Stufe. Keine Sprintdauer oder Geschwindigkeit angegeben.",
@@ -1203,7 +1203,7 @@
     "SkillMiningP2Desc": "Beim Ernten mit Spitzhacken",
 
     "SkillMiningP3Name": "Bergarbeiter-Wartung",
-    "SkillMiningP3Desc": "Verringert dauerhaft die Ausdauerkosten von Fähigkeiten.",
+    "SkillMiningP3Desc": "Reduziert beim Ernten mit Spitzhacken den Haltbarkeitsverlust. Zusätzlich: Verringert dauerhaft die Ausdauerkosten von Fähigkeiten.",
 
     "SkillMiningP4Name": "Tunnelratte",
     "SkillMiningP4Desc": "Beim Ducken. Seit 0.7.0.0 entfällt der Rückstoß-Stat; mögliche Änderungen der Genauigkeitswerte sind noch nicht geprüft.",
@@ -1440,7 +1440,7 @@
     "SkillElectronicsP2Desc": "Erhöht beim Ernten mit Schraubendrehern die Sammelgeschwindigkeit.",
 
     "SkillElectronicsP3Name": "Elektrikerwartung",
-    "SkillElectronicsP3Desc": "Wenn deine HP unter 25 % fallen, erhältst du für 10 s einen Schild als Anteil deiner maximalen HP. Höchstens einmal alle 60 s.",
+    "SkillElectronicsP3Desc": "Reduziert beim Ernten mit Schraubendrehern den Haltbarkeitsverlust. Zusätzlich: Wenn deine HP unter 25 % fallen, erhältst du für 10 s einen Schild als Anteil deiner maximalen HP. Höchstens einmal alle 60 s.",
 
     "SkillElectronicsP4Name": "Elektrisches Feld",
     "SkillElectronicsP4Desc": "Wenn du von einem Nahkampfangriff getroffen wirst, verursachst du Schaden anhand deiner besten Basis-Waffen-DPS am Gegner. Diesem Schaden kann nicht ausgewichen werden; er kann nicht reduziert werden. Höchstens einmal alle 5 s auslösbar. Seit 0.7.0.1 gilt die höchste Basis-Waffen-DPS aus Primär- und Sekundärwaffe; waffenspezifische Boni wie Rückenstich, kritischer Schaden und Waffenspecial-Schaden werden nicht übernommen.",
@@ -1519,7 +1519,7 @@
     "SkillWoodworkingP2Desc": "Erhöht beim Ernten mit Äxten die Sammelgeschwindigkeit.",
 
     "SkillWoodworkingP3Name": "Holzfäller-Wartung",
-    "SkillWoodworkingP3Desc": "Gewährt dauerhaft kritische Trefferchance gegen Tiere und Mutanten.",
+    "SkillWoodworkingP3Desc": "Reduziert beim Ernten mit Äxten den Haltbarkeitsverlust. Zusätzlich: Gewährt dauerhaft kritische Trefferchance gegen Tiere und Mutanten.",
 
     "SkillWoodworkingP4Name": "Unter freiem Himmel",
     "SkillWoodworkingP4Desc": "Gewährt außerhalb von Gebäuden Ausweichwertung.",
@@ -1598,7 +1598,7 @@
     "SkillHuntingP2Desc": "Erhöht beim Ernten mit Messern die Sammelgeschwindigkeit.",
 
     "SkillHuntingP3Name": "Ranger-Wartung",
-    "SkillHuntingP3Desc": "Gewährt dauerhaft Ausweichwertung gegen Tiere und Mutanten.",
+    "SkillHuntingP3Desc": "Reduziert beim Ernten mit Messern den Haltbarkeitsverlust. Zusätzlich: Gewährt dauerhaft Ausweichwertung gegen Tiere und Mutanten.",
 
     "SkillHuntingP4Name": "Kreaturenanatomie",
     "SkillHuntingP4Desc": "Erhöht kritischen Schaden gegen Tiere und Mutanten.",
@@ -1677,7 +1677,7 @@
     "SkillMechanicsP2Desc": "Erhöht beim Ernten mit Schraubenschlüsseln die Sammelgeschwindigkeit.",
 
     "SkillMechanicsP3Name": "Mechaniker-Wartung",
-    "SkillMechanicsP3Desc": "Verringert dauerhaft die Abklingzeiten von Fähigkeiten.",
+    "SkillMechanicsP3Desc": "Reduziert beim Ernten mit Schraubenschlüsseln den Haltbarkeitsverlust. Zusätzlich: Verringert dauerhaft die Abklingzeiten von Fähigkeiten.",
 
     "SkillMechanicsP4Name": "Entschlossene Widerstandskraft",
     "SkillMechanicsP4Desc": "Erhöht Widerstand. Die genaue Verrechnung dieses Wertes wird im gezeigten Tooltip nicht erklärt.",
@@ -1756,7 +1756,7 @@
     "SkillStreetSmartsP2Desc": "Erhöht beim Ernten mit Brechstangen die Sammelgeschwindigkeit.",
 
     "SkillStreetSmartsP3Name": "Stadtstreicher-Wartung",
-    "SkillStreetSmartsP3Desc": "Bei weniger als 25 % HP verursachen Treffer Abgelenkt für 4 s. Auslöse-Abklingzeit abhängig vom Rang.",
+    "SkillStreetSmartsP3Desc": "Reduziert beim Ernten mit Brechstangen den Haltbarkeitsverlust. Zusätzlich: Bei weniger als 25 % HP verursachen Treffer Abgelenkt für 4 s. Auslöse-Abklingzeit abhängig vom Rang.",
 
     "SkillStreetSmartsP4Name": "Schutz suchen",
     "SkillStreetSmartsP4Desc": "Gewährt bei weniger als 25 % HP erhöhte Ausdauerregeneration.",

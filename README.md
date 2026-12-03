@@ -68,3 +68,7 @@ Alte JSON-Dateien und Build-Links bleiben lesbar. Ränge oberhalb der neuen Maxi
 Zusätzlich sind Überlebensboni, medizinische Verbrauchsgegenstände, Ausrüstungsmodifikationen und Nahrungsboni in den Quellen/Exportdaten aktualisiert. Änderungen an Welt, Oberfläche, Safehouse und Fehlerbehebungen erfordern keine Planner-Mechanik: Ashwater-Erweiterung, Trainingsgelände, Karten-/Menüüberarbeitung, kürzere Gebietseinnahme und Respawns, neue Effektgrafiken sowie diverse Kampf-, Interaktions- und Darstellungsfehler.
 
 Quelle: [Offizielle Patchnotes 0.7.0.8 vom 03.12.2026](https://www.persist.online/en/blog/pre-alpha-patchnotes-v-0-7-0-8/).
+
+## Korrektur der Wartungs-Passiva (Planner 0.15.1)
+
+Die neuen Effekte aus 0.7.0.8 ergänzen die bestehende Haltbarkeitsreduktion beim Ernten mit dem jeweiligen Werkzeug. Die Reduktion von 5–25 % bleibt bei allen Wartungs-Passiva erhalten; neue dauerhafte oder bedingte Boni gelten zusätzlich. In Daten, Rangtabellen und DE/EN-Texten korrigiert. Quelle: Klarstellung aus dem Spiel durch KaiLore.

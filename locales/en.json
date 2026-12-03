@@ -4,7 +4,7 @@
   "label": "English",
   "texts": {
     "LabelLanguage": "Language",
-    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.15.0",
+    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.15.1",
     "TitleCharPlanner": "Character & Skill Planner",
     "HintTreeCount": "25 trees · weapons, professions, armor, and miscellaneous · offline",
     "LabelCharakterUndBadges": "Character and Badges",
@@ -1124,7 +1124,7 @@
     "SkillConstructionP2Desc": "When harvesting with shovels",
 
     "SkillConstructionP3Name": "Builder’s Maintenance",
-    "SkillConstructionP3Desc": "Permanently grants damage reduction rating.",
+    "SkillConstructionP3Desc": "Reduces durability loss when harvesting with shovels. Additionally: Permanently grants damage reduction rating.",
 
     "SkillConstructionP4Name": "Emergency Dash",
     "SkillConstructionP4Desc": "Enables a sprint; stamina cost and cooldown decrease with rank. No sprint duration or movement speed specified.",
@@ -1203,7 +1203,7 @@
     "SkillMiningP2Desc": "When harvesting with pickaxes",
 
     "SkillMiningP3Name": "Miner’s Maintenance",
-    "SkillMiningP3Desc": "Permanently reduces skill stamina costs.",
+    "SkillMiningP3Desc": "Reduces durability loss when harvesting with pickaxes. Additionally: Permanently reduces skill stamina costs.",
 
     "SkillMiningP4Name": "Tunnel Rat",
     "SkillMiningP4Desc": "While crouching. The recoil stat was removed in 0.7.0.0; possible accuracy value changes have not yet been verified.",
@@ -1440,7 +1440,7 @@
     "SkillElectronicsP2Desc": "Increases gathering speed when harvesting with screwdrivers.",
 
     "SkillElectronicsP3Name": "Electrician's Maintenance",
-    "SkillElectronicsP3Desc": "When your HP drops below 25%, gain a shield based on maximum HP for 10 s. Can trigger once every 60 s.",
+    "SkillElectronicsP3Desc": "Reduces durability loss when harvesting with screwdrivers. Additionally: When your HP drops below 25%, gain a shield based on maximum HP for 10 s. Can trigger once every 60 s.",
 
     "SkillElectronicsP4Name": "Electric Field",
     "SkillElectronicsP4Desc": "When hit by a melee attack, you deal damage based on your best base weapon DPS to the attacker. This damage cannot be dodged or reduced. Can trigger at most once every 5 s. Since 0.7.0.1, damage uses the highest base DPS across primary and secondary weapons; weapon-specific bonuses such as backstab, critical damage and weapon identity damage do not apply.",
@@ -1519,7 +1519,7 @@
     "SkillWoodworkingP2Desc": "Increases gathering speed when harvesting with axes.",
 
     "SkillWoodworkingP3Name": "Lumberjack’s Maintenance",
-    "SkillWoodworkingP3Desc": "Permanently grants critical chance against animals and mutants.",
+    "SkillWoodworkingP3Desc": "Reduces durability loss when harvesting with axes. Additionally: Permanently grants critical chance against animals and mutants.",
 
     "SkillWoodworkingP4Name": "Under Open Skies",
     "SkillWoodworkingP4Desc": "Grants evasion rating outside buildings.",
@@ -1598,7 +1598,7 @@
     "SkillHuntingP2Desc": "Increases gathering speed when harvesting with knives.",
 
     "SkillHuntingP3Name": "Ranger’s Maintenance",
-    "SkillHuntingP3Desc": "Permanently grants evasion rating against animals and mutants.",
+    "SkillHuntingP3Desc": "Reduces durability loss when harvesting with knives. Additionally: Permanently grants evasion rating against animals and mutants.",
 
     "SkillHuntingP4Name": "Creature Anatomy",
     "SkillHuntingP4Desc": "Increases critical damage against animals and mutants.",
@@ -1677,7 +1677,7 @@
     "SkillMechanicsP2Desc": "Increases gathering speed when harvesting with wrenches.",
 
     "SkillMechanicsP3Name": "Mechanic’s Maintenance",
-    "SkillMechanicsP3Desc": "Permanently reduces skill cooldowns.",
+    "SkillMechanicsP3Desc": "Reduces durability loss when harvesting with wrenches. Additionally: Permanently reduces skill cooldowns.",
 
     "SkillMechanicsP4Name": "Resolute Resilience",
     "SkillMechanicsP4Desc": "Increases resistance. The exact calculation of this value is not explained in the displayed tooltip.",
@@ -1756,7 +1756,7 @@
     "SkillStreetSmartsP2Desc": "Increases gathering speed when harvesting with crowbars.",
 
     "SkillStreetSmartsP3Name": "Urban Outcast’s Maintenance",
-    "SkillStreetSmartsP3Desc": "While below 25% HP, hits apply Distracted for 4 s. Trigger cooldown depends on rank.",
+    "SkillStreetSmartsP3Desc": "Reduces durability loss when harvesting with crowbars. Additionally: While below 25% HP, hits apply Distracted for 4 s. Trigger cooldown depends on rank.",
 
     "SkillStreetSmartsP4Name": "Taking Shelter",
     "SkillStreetSmartsP4Desc": "Grants increased stamina regeneration while below 25% HP.",

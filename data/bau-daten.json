@@ -52,8 +52,20 @@
             15.75,
             20.0
           ]
+        },
+        {
+          "metricKey": "MetricDurabilityLossReduction",
+          "unit": "%",
+          "values": [
+            -5,
+            -10,
+            -15,
+            -20,
+            -25
+          ]
         }
       ],
+      "durabilityHarvestToolKey": "ConditionShovel",
       "descriptionKey": "SkillConstructionP3Desc",
       "gate": 10,
       "parent": null
@@ -1720,6 +1732,41 @@
       "metricKey": "MetricDamageReductionRating",
       "unit": "%",
       "value": 20.0
+    },
+    {
+      "skillId": "CONSTR-P3",
+      "rank": 1,
+      "metricKey": "MetricDurabilityLossReduction",
+      "value": -5,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P3",
+      "rank": 2,
+      "metricKey": "MetricDurabilityLossReduction",
+      "value": -10,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P3",
+      "rank": 3,
+      "metricKey": "MetricDurabilityLossReduction",
+      "value": -15,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P3",
+      "rank": 4,
+      "metricKey": "MetricDurabilityLossReduction",
+      "value": -20,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P3",
+      "rank": 5,
+      "metricKey": "MetricDurabilityLossReduction",
+      "value": -25,
+      "unit": "%"
     }
   ]
 }

@@ -367,6 +367,14 @@ for(const code of ['de','en']){
 }
 console.log('0.7.0.8: Rangmigration/alte URLs, Perks, alle geänderten Passiva, Cooldowns, Heil-/Schild-Reworks und DE/EN-Tooltips geprüft.');
 vm.runInContext('switchLanguage("de");hideTip()',context);
+// Maintenance keeps tool durability reduction alongside the new 0.7.0.8 effects.
+for(const id of ['FISH-P3','CONSTR-P3','MINING-P3','BOTANY-P3','THIEVERY-P3','ELECTRONICS-P3','WOODWORKING-P3','HUNTING-P3','MECHANICS-P3','STREETSMARTS-P3']){
+ const tree=D.trees.find(t=>t.nodes.some(n=>n.id===id)),node=tree.nodes.find(n=>n.id===id);
+ const durability=tree.levels.filter(r=>r.skillId===id&&r.metricKey.includes('Durability'));
+ ok(durability.length===5);for(let rank=1;rank<=5;rank++)ok(Math.abs(durability.find(r=>r.rank===rank).value)===rank*5);
+ for(const code of ['de','en']){context.maintenanceTree=tree.id;context.maintenanceSkill=id;context.maintenanceLanguage=code;vm.runInContext('switchLanguage(maintenanceLanguage);state=E.fresh();current=maintenanceTree;state.points[current]={[maintenanceSkill]:3};render();showTip({getBoundingClientRect:()=>({right:100,top:100})},maintenanceSkill)',context);const tip=stripMarkup(el('skilltooltip').innerHTML),overview=stripMarkup(el('overviewcontent').innerHTML);ok(tip.toLowerCase().includes(code==='de'?'haltbarkeit':'durability'));ok(overview.toLowerCase().includes(code==='de'?'haltbarkeit':'durability'));ok(overview.includes('15'));if(!['FISH-P3','BOTANY-P3','THIEVERY-P3'].includes(id)){const extra=tree.levels.find(r=>r.skillId===id&&r.rank===3&&!r.metricKey.includes('Durability'));ok(overview.includes(new Intl.NumberFormat(code).format(extra.value)));ok(!node.details.requirementKey);}}
+}
+vm.runInContext('switchLanguage("de");hideTip()',context);console.log('Wartungs-Passiva: Haltbarkeit in allen zehn Bäumen und zusätzliche Boni im DE/EN-Tooltip sowie der Build-Übersicht geprüft.');
 (async()=>{
  let copied='';context.navigator={clipboard:{writeText:async url=>{copied=url;}}};
  await vm.runInContext('copyBuildURL()',context);ok(copied.startsWith('https://persistplanner.com/#build='));ok(el('shareurl').hidden);ok(el('feedback').textContent.includes('kopiert'));
