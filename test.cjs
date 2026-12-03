@@ -375,6 +375,18 @@ for(const id of ['FISH-P3','CONSTR-P3','MINING-P3','BOTANY-P3','THIEVERY-P3','EL
  for(const code of ['de','en']){context.maintenanceTree=tree.id;context.maintenanceSkill=id;context.maintenanceLanguage=code;vm.runInContext('switchLanguage(maintenanceLanguage);state=E.fresh();current=maintenanceTree;state.points[current]={[maintenanceSkill]:3};render();showTip({getBoundingClientRect:()=>({right:100,top:100})},maintenanceSkill)',context);const tip=stripMarkup(el('skilltooltip').innerHTML),overview=stripMarkup(el('overviewcontent').innerHTML);ok(tip.toLowerCase().includes(code==='de'?'haltbarkeit':'durability'));ok(overview.toLowerCase().includes(code==='de'?'haltbarkeit':'durability'));ok(overview.includes('15'));if(!['FISH-P3','BOTANY-P3','THIEVERY-P3'].includes(id)){const extra=tree.levels.find(r=>r.skillId===id&&r.rank===3&&!r.metricKey.includes('Durability'));ok(overview.includes(new Intl.NumberFormat(code).format(extra.value)));ok(!node.details.requirementKey);}}
 }
 vm.runInContext('switchLanguage("de");hideTip()',context);console.log('Wartungs-Passiva: Haltbarkeit in allen zehn Bäumen und zusätzliche Boni im DE/EN-Tooltip sowie der Build-Übersicht geprüft.');
+// A tree reset releases its badges and allocation without changing any other build settings.
+for(const resetTree of D.trees){
+ const other=D.trees.find(t=>t.id!==resetTree.id),plan=E.fresh();plan.characterLevel=85;plan.levelLocked=true;plan.characterName='Reset tester';plan.familyName='Family';plan.armorPieces=4;plan.iconMode='unlocked';plan.perks={'PERK-1':2};plan.caps[resetTree.id]=50;plan.caps[other.id]=15;plan.points[resetTree.id]=Object.fromEntries(resetTree.nodes.filter(n=>!n.parent).slice(0,2).map(n=>[n.id,1]));plan.points[other.id]={[other.nodes[0].id]:1};plan.completed={[resetTree.id]:true,[other.id]:true};
+ context.treeResetPlan=plan;context.treeResetId=resetTree.id;
+ vm.runInContext('state=treeResetPlan;current=treeResetId;render()',context);ok(!el('resettree').disabled);
+ const beforeReset=JSON.parse(vm.runInContext('JSON.stringify(state)',context));el('resettree').onclick();
+ const actual=JSON.parse(vm.runInContext('JSON.stringify(state)',context)),expected=structuredClone(beforeReset);delete expected.points[resetTree.id];delete expected.completed[resetTree.id];expected.caps[resetTree.id]=10;
+ ok(JSON.stringify(actual)===JSON.stringify(expected));ok(el('resettree').disabled);ok(el('feedback').textContent.includes(resetTree.name));ok(el('badgepopup').hidden);ok(el('skilltooltip').hidden);ok(E.usage(actual)[1]===0);ok(!E.validate(actual));
+ const roundTrip=JSON.parse(vm.runInContext('JSON.stringify(decodeBuildLink(encodeBuildLink(state)))',context));ok(roundTrip.caps[resetTree.id]===10);ok(!roundTrip.points[resetTree.id]);ok(roundTrip.points[other.id][other.nodes[0].id]===1);
+}
+vm.runInContext('switchLanguage("en");state=E.fresh();state.caps.MINING=50;current="MINING";render()',context);ok(!el('resettree').disabled);el('resettree').onclick();ok(el('feedback').textContent.includes('reset.'));ok(el('resettree').disabled);ok(html.includes('data-i18n="BtnResetTree"'));vm.runInContext('switchLanguage("de")',context);
+console.log('Skillbaum-Reset: alle 25 Bäume, Isolation, Badge-Freigabe, reine Baumlevel, DE/EN, leere Bäume und Build-Links geprüft.');
 (async()=>{
  let copied='';context.navigator={clipboard:{writeText:async url=>{copied=url;}}};
  await vm.runInContext('copyBuildURL()',context);ok(copied.startsWith('https://persistplanner.com/#build='));ok(el('shareurl').hidden);ok(el('feedback').textContent.includes('kopiert'));

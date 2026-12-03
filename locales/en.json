@@ -4,7 +4,7 @@
   "label": "English",
   "texts": {
     "LabelLanguage": "Language",
-    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.15.1",
+    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.15.2",
     "TitleCharPlanner": "Character & Skill Planner",
     "HintTreeCount": "25 trees · weapons, professions, armor, and miscellaneous · offline",
     "LabelCharakterUndBadges": "Character and Badges",
@@ -46,6 +46,8 @@
     "CategoryMisc": "Misc",
     "NavTreeCount": "{spent}/{cap} points",
 
+    "HintResetTree": "Removes all points in this tree, resets its tree level to 10 and releases the badges planned for it.",
+    "BtnResetTree": "Reset skill tree",
     "LabelArmorPieces": "Equipped armor pieces",
     "LabelGetrageneRustungsteile": "Worn pieces of armor",
     "LabelOne": "1",
@@ -201,6 +203,7 @@
     "MsgBuildLinkRejected": "Invalid or unsupported build link. Your existing build has been kept.",
     "ErrBuildLink": "Invalid or unsupported build link.",
     "MsgBuildAdjusted": "Build loaded. Ranks above the new caps were reduced, returning those points to the available budget.",
+    "MsgTreeReset": "{tree} reset. Skill points and planned badges for this tree have been released.",
 
     "TreeAssaultRifleName": "Assault Rifles",
 
@@ -2484,7 +2487,7 @@
     {
       "id": "ui.build",
       "title": "Page: skill trees and tree controls",
-      "firstKey": "LabelArmorPieces",
+      "firstKey": "HintResetTree",
       "lastKey": "LabelBadgeUltimateSingle"
     },
     {
@@ -2521,7 +2524,7 @@
       "id": "ui.messages",
       "title": "Feedback and errors",
       "firstKey": "DefaultCharName",
-      "lastKey": "MsgBuildAdjusted"
+      "lastKey": "MsgTreeReset"
     },
     {
       "id": "tree.ASSAULTRIFLES",

@@ -4,7 +4,7 @@
   "label": "Deutsch",
   "texts": {
     "LabelLanguage": "Sprache",
-    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.15.1",
+    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.15.2",
     "TitleCharPlanner": "Charakter & Skill Planner",
     "HintTreeCount": "25 Bäume · Waffen, Berufe, Rüstungen und Sonstiges · offline",
     "LabelCharakterUndBadges": "Charakter und Badges",
@@ -46,6 +46,8 @@
     "CategoryMisc": "Sonstiges",
     "NavTreeCount": "{spent}/{cap} P.",
 
+    "HintResetTree": "Entfernt alle Skillpunkte dieses Baums, setzt sein Baumlevel auf 10 und gibt die dafür geplanten Badges frei.",
+    "BtnResetTree": "Skillbaum zurücksetzen",
     "LabelArmorPieces": "Getragene Rüstungsteile",
     "LabelGetrageneRustungsteile": "Getragene Rüstungsteile",
     "LabelOne": "1",
@@ -201,6 +203,7 @@
     "MsgBuildLinkRejected": "Ungültiger oder nicht unterstützter Build-Link. Dein vorhandener Build bleibt erhalten.",
     "ErrBuildLink": "Ungültiger oder nicht unterstützter Build-Link.",
     "MsgBuildAdjusted": "Build geladen. Ränge oberhalb der neuen Grenzen wurden reduziert; diese Punkte sind wieder frei.",
+    "MsgTreeReset": "{tree} zurückgesetzt. Skillpunkte und geplante Badges dieses Baums wurden freigegeben.",
 
     "TreeAssaultRifleName": "Sturmgewehre",
 
@@ -2484,7 +2487,7 @@
     {
       "id": "ui.build",
       "title": "Seite: Skillbäume und Baumsteuerung",
-      "firstKey": "LabelArmorPieces",
+      "firstKey": "HintResetTree",
       "lastKey": "LabelBadgeUltimateSingle"
     },
     {
@@ -2521,7 +2524,7 @@
       "id": "ui.messages",
       "title": "Rückmeldungen und Fehler",
       "firstKey": "DefaultCharName",
-      "lastKey": "MsgBuildAdjusted"
+      "lastKey": "MsgTreeReset"
     },
     {
       "id": "tree.ASSAULTRIFLES",

@@ -72,3 +72,7 @@ Quelle: [Offizielle Patchnotes 0.7.0.8 vom 03.12.2026](https://www.persist.onlin
 ## Korrektur der Wartungs-Passiva (Planner 0.15.1)
 
 Die neuen Effekte aus 0.7.0.8 ergänzen die bestehende Haltbarkeitsreduktion beim Ernten mit dem jeweiligen Werkzeug. Die Reduktion von 5–25 % bleibt bei allen Wartungs-Passiva erhalten; neue dauerhafte oder bedingte Boni gelten zusätzlich. In Daten, Rangtabellen und DE/EN-Texten korrigiert. Quelle: Klarstellung aus dem Spiel durch KaiLore.
+
+## Skillbaum-Reset (Planner 0.15.2)
+
+„Skillbaum zurücksetzen“ im Kopf des geöffneten Baums entfernt dessen Skillpunkte und setzt sein geplantes Baumlevel auf 10 zurück. Seine regulären und Ultimate-Badges werden dabei frei. Andere Bäume, Perks und Charaktereinstellungen bleiben erhalten. Lokale Speicherung, Build-Übersicht und teilbare URL werden sofort aktualisiert.
