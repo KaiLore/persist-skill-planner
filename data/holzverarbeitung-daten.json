@@ -7,10 +7,6 @@
     {
       "id": "WOODWORKING-P1",
       "nameKey": "SkillWoodworkingP1Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 10,
       "effectKey": "SkillWoodworkingP1Desc",
       "metrics": [
         {
@@ -29,15 +25,18 @@
             40
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillWoodworkingP1Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 10,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "WOODWORKING-P2",
       "nameKey": "SkillWoodworkingP2Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 5,
       "effectKey": "SkillWoodworkingP2Desc",
       "metrics": [
         {
@@ -51,63 +50,71 @@
             25
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillWoodworkingP2Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 5,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "WOODWORKING-P3",
       "nameKey": "SkillWoodworkingP3Name",
+      "effectKey": "SkillWoodworkingP3Desc",
+      "metrics": [
+        {
+          "metricKey": "MetricCritChance",
+          "unit": "%",
+          "values": [
+            1.0,
+            3.25,
+            5.5,
+            7.75,
+            10.0
+          ]
+        }
+      ],
+      "descriptionKey": "SkillWoodworkingP3Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "effectKey": "SkillWoodworkingP3Desc",
-      "unlockDisplayed": 16,
-      "metrics": [
-        {
-          "metricKey": "MetricDurabilityLossReduction",
-          "unit": "%",
-          "values": [
-            5,
-            10,
-            15,
-            20,
-            25
-          ]
-        }
-      ]
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "WOODWORKING-P4",
       "nameKey": "SkillWoodworkingP4Name",
+      "effectKey": "SkillWoodworkingP4Desc",
+      "unlockDisplayed": 10,
+      "metrics": [
+        {
+          "metricKey": "MetricEvasion",
+          "unit": "%",
+          "values": [
+            4,
+            8,
+            12,
+            16,
+            20
+          ]
+        }
+      ],
+      "descriptionKey": "SkillWoodworkingP4Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "effectKey": "SkillWoodworkingP4Desc",
-      "unlockDisplayed": 16,
-      "metrics": [
-        {
-          "metricKey": "MetricStaminaRegen",
-          "unit": "%",
-          "values": [
-            3,
-            6,
-            9,
-            12,
-            15
-          ]
-        }
-      ]
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "WOODWORKING-P5",
       "nameKey": "SkillWoodworkingP5Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 5,
       "effectKey": "SkillWoodworkingP5Desc",
-      "unlockDisplayed": 31,
+      "unlockDisplayed": 20,
       "metrics": [
         {
           "metricKey": "MetricEvasionBonus",
@@ -120,15 +127,18 @@
             20
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillWoodworkingP5Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 5,
+      "gate": 20,
+      "parent": null
     },
     {
       "id": "WOODWORKING-T1",
       "nameKey": "SkillWoodworkingT1Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T1",
-      "max": 1,
       "effectKey": "SkillWoodworkingT1Desc",
       "baseStaminaCost": 65,
       "baseCooldownSeconds": 50,
@@ -141,17 +151,19 @@
       },
       "requirementKey": "ConditionMeleeWeapon",
       "bleedingDurationSeconds": 10,
-      "descriptionKey": "SkillWoodworkingT1Desc",
       "rangeMeters": 3.5,
-      "attackConeDegrees": 90
+      "attackConeDegrees": 90,
+      "descriptionKey": "SkillWoodworkingT1Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T1",
+      "max": 1,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "WOODWORKING-T1-CD",
       "nameKey": "SkillWoodworkingT1CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T1",
-      "max": 5,
       "effectKey": "SkillWoodworkingT1CooldownDesc",
       "metrics": [
         {
@@ -165,15 +177,18 @@
             25
           ]
         }
-      ]
-    },
-    {
-      "id": "WOODWORKING-T1-STA",
-      "nameKey": "SkillWoodworkingT1StaminaName",
+      ],
+      "descriptionKey": "SkillWoodworkingT1CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "WOODWORKING-T1"
+    },
+    {
+      "id": "WOODWORKING-T1-STA",
+      "nameKey": "SkillWoodworkingT1StaminaName",
       "effectKey": "SkillWoodworkingT1StaminaDesc",
       "metrics": [
         {
@@ -188,15 +203,18 @@
             40
           ]
         }
-      ]
-    },
-    {
-      "id": "WOODWORKING-T1-IMP",
-      "nameKey": "SkillWoodworkingT1ImpactName",
+      ],
+      "descriptionKey": "SkillWoodworkingT1StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "WOODWORKING-T1"
+    },
+    {
+      "id": "WOODWORKING-T1-IMP",
+      "nameKey": "SkillWoodworkingT1ImpactName",
       "effectKey": "SkillWoodworkingT1ImpactDesc",
       "metrics": [
         {
@@ -210,71 +228,86 @@
             180
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillWoodworkingT1ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T1",
+      "max": 5,
+      "gate": 1,
+      "parent": "WOODWORKING-T1"
     },
     {
       "id": "WOODWORKING-T1-WAY-1",
       "nameKey": "SkillWoodworkingT1Way1Name",
+      "effectKey": "SkillWoodworkingT1Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillWoodworkingT1Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillWoodworkingT1Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "WOODWORKING-T1"
     },
     {
       "id": "WOODWORKING-T1-WAY-2",
       "nameKey": "SkillWoodworkingT1Way2Name",
+      "effectKey": "SkillWoodworkingT1Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillWoodworkingT1Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillWoodworkingT1Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "WOODWORKING-T1"
     },
     {
       "id": "WOODWORKING-T2",
       "nameKey": "SkillWoodworkingT2Name",
+      "effectKey": "SkillWoodworkingT2Desc",
+      "baseStaminaCost": 75,
+      "baseCooldownSeconds": 80,
+      "buffDurationSeconds": 5,
+      "blockedMentalDebuffs": 1,
+      "unlockDisplayed": 10,
+      "descriptionKey": "SkillWoodworkingT2Desc",
       "kind": "Aktiv",
       "kindKey": "KindActive",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillWoodworkingT2Desc",
-      "baseStaminaCost": 75,
-      "baseCooldownSeconds": 100,
-      "buffDurationSeconds": 5,
-      "blockedMentalDebuffs": 1,
-      "unlockDisplayed": 16
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "WOODWORKING-T2-CD",
       "nameKey": "SkillWoodworkingT2CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T2",
-      "max": 5,
       "effectKey": "SkillWoodworkingT2CooldownDesc",
       "metrics": [
         {
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            86,
-            74,
-            64,
-            56,
-            50
+            70,
+            60,
+            52,
+            45,
+            40
           ]
         }
-      ]
-    },
-    {
-      "id": "WOODWORKING-T2-STA",
-      "nameKey": "SkillWoodworkingT2StaminaName",
+      ],
+      "descriptionKey": "SkillWoodworkingT2CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "WOODWORKING-T2"
+    },
+    {
+      "id": "WOODWORKING-T2-STA",
+      "nameKey": "SkillWoodworkingT2StaminaName",
       "effectKey": "SkillWoodworkingT2StaminaDesc",
       "metrics": [
         {
@@ -289,15 +322,18 @@
             50
           ]
         }
-      ]
-    },
-    {
-      "id": "WOODWORKING-T2-IMP",
-      "nameKey": "SkillWoodworkingT2ImpactName",
+      ],
+      "descriptionKey": "SkillWoodworkingT2StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "WOODWORKING-T2"
+    },
+    {
+      "id": "WOODWORKING-T2-IMP",
+      "nameKey": "SkillWoodworkingT2ImpactName",
       "effectKey": "SkillWoodworkingT2ImpactDesc",
       "metrics": [
         {
@@ -311,71 +347,86 @@
             20
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillWoodworkingT2ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T2",
+      "max": 5,
+      "gate": 1,
+      "parent": "WOODWORKING-T2"
     },
     {
       "id": "WOODWORKING-T2-WAY-1",
       "nameKey": "SkillWoodworkingT2Way1Name",
+      "effectKey": "SkillWoodworkingT2Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillWoodworkingT2Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillWoodworkingT2Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "WOODWORKING-T2"
     },
     {
       "id": "WOODWORKING-T2-WAY-2",
       "nameKey": "SkillWoodworkingT2Way2Name",
+      "effectKey": "SkillWoodworkingT2Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillWoodworkingT2Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillWoodworkingT2Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "WOODWORKING-T2"
     },
     {
       "id": "WOODWORKING-T3",
       "nameKey": "SkillWoodworkingT3Name",
+      "effectKey": "SkillWoodworkingT3Desc",
+      "baseStaminaCost": 85,
+      "baseCooldownSeconds": 120,
+      "buffDurationSeconds": 6,
+      "damageBonusPercent": 50,
+      "unlockDisplayed": 25,
+      "descriptionKey": "SkillWoodworkingT3Desc",
       "kind": "Aktiv",
       "kindKey": "KindActive",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillWoodworkingT3Desc",
-      "baseStaminaCost": 85,
-      "baseCooldownSeconds": 150,
-      "buffDurationSeconds": 6,
-      "damageBonusPercent": 50,
-      "unlockDisplayed": 31
+      "gate": 25,
+      "parent": null
     },
     {
       "id": "WOODWORKING-T3-CD",
       "nameKey": "SkillWoodworkingT3CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T3",
-      "max": 5,
       "effectKey": "SkillWoodworkingT3CooldownDesc",
       "metrics": [
         {
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            129,
-            111,
-            96,
-            84,
-            75
+            106,
+            91,
+            78,
+            68,
+            60
           ]
         }
-      ]
-    },
-    {
-      "id": "WOODWORKING-T3-STA",
-      "nameKey": "SkillWoodworkingT3StaminaName",
+      ],
+      "descriptionKey": "SkillWoodworkingT3CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "WOODWORKING-T3"
+    },
+    {
+      "id": "WOODWORKING-T3-STA",
+      "nameKey": "SkillWoodworkingT3StaminaName",
       "effectKey": "SkillWoodworkingT3StaminaDesc",
       "metrics": [
         {
@@ -390,15 +441,18 @@
             60
           ]
         }
-      ]
-    },
-    {
-      "id": "WOODWORKING-T3-IMP",
-      "nameKey": "SkillWoodworkingT3ImpactName",
+      ],
+      "descriptionKey": "SkillWoodworkingT3StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "WOODWORKING-T3"
+    },
+    {
+      "id": "WOODWORKING-T3-IMP",
+      "nameKey": "SkillWoodworkingT3ImpactName",
       "effectKey": "SkillWoodworkingT3ImpactDesc",
       "metrics": [
         {
@@ -412,37 +466,46 @@
             100
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillWoodworkingT3ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T3",
+      "max": 5,
+      "gate": 1,
+      "parent": "WOODWORKING-T3"
     },
     {
       "id": "WOODWORKING-T3-WAY-1",
       "nameKey": "SkillWoodworkingT3Way1Name",
+      "effectKey": "SkillWoodworkingT3Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillWoodworkingT3Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillWoodworkingT3Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "WOODWORKING-T3"
     },
     {
       "id": "WOODWORKING-T3-WAY-2",
       "nameKey": "SkillWoodworkingT3Way2Name",
+      "effectKey": "SkillWoodworkingT3Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillWoodworkingT3Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillWoodworkingT3Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "WOODWORKING-T3"
     },
     {
       "id": "WOODWORKING-ULT",
       "nameKey": "SkillWoodworkingUltName",
-      "kind": "Ultimate",
-      "kindKey": "KindUltimate",
-      "tier": "ULT",
-      "max": 5,
       "effectKey": "SkillWoodworkingUltDesc",
-      "unlockDisplayed": 46,
+      "unlockDisplayed": 45,
       "metrics": [
         {
           "metricKey": "MetricStaminaCost",
@@ -478,7 +541,14 @@
             78
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillWoodworkingUltDesc",
+      "kind": "Ultimate",
+      "kindKey": "KindUltimate",
+      "tier": "ULT",
+      "max": 5,
+      "gate": 45,
+      "parent": null
     }
   ],
   "levels": [
@@ -585,76 +655,6 @@
       "rank": 5,
       "metricKey": "MetricGatherSpeed",
       "value": 25,
-      "unit": "%"
-    },
-    {
-      "skillId": "WOODWORKING-P3",
-      "rank": 1,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 5,
-      "unit": "%"
-    },
-    {
-      "skillId": "WOODWORKING-P3",
-      "rank": 2,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 10,
-      "unit": "%"
-    },
-    {
-      "skillId": "WOODWORKING-P3",
-      "rank": 3,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 15,
-      "unit": "%"
-    },
-    {
-      "skillId": "WOODWORKING-P3",
-      "rank": 4,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 20,
-      "unit": "%"
-    },
-    {
-      "skillId": "WOODWORKING-P3",
-      "rank": 5,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 25,
-      "unit": "%"
-    },
-    {
-      "skillId": "WOODWORKING-P4",
-      "rank": 1,
-      "metricKey": "MetricStaminaRegen",
-      "value": 3,
-      "unit": "%"
-    },
-    {
-      "skillId": "WOODWORKING-P4",
-      "rank": 2,
-      "metricKey": "MetricStaminaRegen",
-      "value": 6,
-      "unit": "%"
-    },
-    {
-      "skillId": "WOODWORKING-P4",
-      "rank": 3,
-      "metricKey": "MetricStaminaRegen",
-      "value": 9,
-      "unit": "%"
-    },
-    {
-      "skillId": "WOODWORKING-P4",
-      "rank": 4,
-      "metricKey": "MetricStaminaRegen",
-      "value": 12,
-      "unit": "%"
-    },
-    {
-      "skillId": "WOODWORKING-P4",
-      "rank": 5,
-      "metricKey": "MetricStaminaRegen",
-      "value": 15,
       "unit": "%"
     },
     {
@@ -803,41 +803,6 @@
       "unit": "%"
     },
     {
-      "skillId": "WOODWORKING-T2-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 86,
-      "unit": "s"
-    },
-    {
-      "skillId": "WOODWORKING-T2-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 74,
-      "unit": "s"
-    },
-    {
-      "skillId": "WOODWORKING-T2-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 64,
-      "unit": "s"
-    },
-    {
-      "skillId": "WOODWORKING-T2-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 56,
-      "unit": "s"
-    },
-    {
-      "skillId": "WOODWORKING-T2-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 50,
-      "unit": "s"
-    },
-    {
       "skillId": "WOODWORKING-T2-STA",
       "rank": 1,
       "metricKey": "MetricStaminaCost",
@@ -910,41 +875,6 @@
       "rank": 5,
       "metricKey": "EffectDuration",
       "value": 20,
-      "unit": "s"
-    },
-    {
-      "skillId": "WOODWORKING-T3-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 129,
-      "unit": "s"
-    },
-    {
-      "skillId": "WOODWORKING-T3-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 111,
-      "unit": "s"
-    },
-    {
-      "skillId": "WOODWORKING-T3-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 96,
-      "unit": "s"
-    },
-    {
-      "skillId": "WOODWORKING-T3-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 84,
-      "unit": "s"
-    },
-    {
-      "skillId": "WOODWORKING-T3-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 75,
       "unit": "s"
     },
     {
@@ -1131,6 +1061,155 @@
       "metricKey": "MetricSkillCooldownReduction",
       "value": 78,
       "unit": "s"
+    },
+    {
+      "skillId": "WOODWORKING-T2-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 70
+    },
+    {
+      "skillId": "WOODWORKING-T2-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "WOODWORKING-T2-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 52,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "WOODWORKING-T2-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 45,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "WOODWORKING-T2-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 40
+    },
+    {
+      "skillId": "WOODWORKING-T3-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 106
+    },
+    {
+      "skillId": "WOODWORKING-T3-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 91,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "WOODWORKING-T3-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 78,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "WOODWORKING-T3-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 68,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "WOODWORKING-T3-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60
+    },
+    {
+      "skillId": "WOODWORKING-P3",
+      "rank": 1,
+      "metricKey": "MetricCritChance",
+      "unit": "%",
+      "value": 1.0
+    },
+    {
+      "skillId": "WOODWORKING-P3",
+      "rank": 2,
+      "metricKey": "MetricCritChance",
+      "unit": "%",
+      "value": 3.25,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "WOODWORKING-P3",
+      "rank": 3,
+      "metricKey": "MetricCritChance",
+      "unit": "%",
+      "value": 5.5,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "WOODWORKING-P3",
+      "rank": 4,
+      "metricKey": "MetricCritChance",
+      "unit": "%",
+      "value": 7.75,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "WOODWORKING-P3",
+      "rank": 5,
+      "metricKey": "MetricCritChance",
+      "unit": "%",
+      "value": 10.0
+    },
+    {
+      "skillId": "WOODWORKING-P4",
+      "rank": 1,
+      "metricKey": "MetricEvasion",
+      "unit": "%",
+      "value": 4
+    },
+    {
+      "skillId": "WOODWORKING-P4",
+      "rank": 2,
+      "metricKey": "MetricEvasion",
+      "unit": "%",
+      "value": 8
+    },
+    {
+      "skillId": "WOODWORKING-P4",
+      "rank": 3,
+      "metricKey": "MetricEvasion",
+      "unit": "%",
+      "value": 12
+    },
+    {
+      "skillId": "WOODWORKING-P4",
+      "rank": 4,
+      "metricKey": "MetricEvasion",
+      "unit": "%",
+      "value": 16
+    },
+    {
+      "skillId": "WOODWORKING-P4",
+      "rank": 5,
+      "metricKey": "MetricEvasion",
+      "unit": "%",
+      "value": 20
     }
   ],
   "iconVariants": {

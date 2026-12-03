@@ -10,7 +10,7 @@
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
-      "max": 15,
+      "max": 10,
       "gate": 0,
       "parent": null,
       "order": null,
@@ -32,15 +32,11 @@
               26,
               29,
               32,
-              35,
-              37,
-              39,
-              41,
-              43,
-              45
+              35
             ]
           }
-        ]
+        ],
+        "max": 10
       },
       "descriptionKey": "SkillPistolP1Desc"
     },
@@ -50,7 +46,7 @@
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
-      "max": 5,
+      "max": 10,
       "gate": 0,
       "parent": null,
       "order": null,
@@ -60,17 +56,23 @@
         "effectKey": "SkillPistolP2Desc",
         "metrics": [
           {
-            "metricKey": "MetricReloadSpeed",
+            "metricKey": "MetricReloadTimeReduction",
             "unit": "%",
             "values": [
-              5,
-              10,
-              15,
-              20,
-              25
+              4.4,
+              8.8,
+              13.2,
+              17.6,
+              22,
+              24.6,
+              27.2,
+              29.8,
+              32.4,
+              35
             ]
           }
-        ]
+        ],
+        "max": 10
       },
       "descriptionKey": "SkillPistolP2Desc"
     },
@@ -81,7 +83,7 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "gate": 16,
+      "gate": 10,
       "parent": null,
       "order": null,
       "details": {
@@ -111,7 +113,7 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "gate": 31,
+      "gate": 20,
       "parent": null,
       "order": null,
       "details": {
@@ -154,7 +156,16 @@
         "baseDamageBonusPercent": 25,
         "requiresActiveWeaponKey": "LabelTreePistolName"
       },
-      "descriptionKey": "SkillPistolT1Desc"
+      "descriptionKey": "SkillPistolT1Desc",
+      "effectiveEffects": [
+        {
+          "slot": "effect0",
+          "metricKey": "MetricDamageBonus",
+          "unit": "%",
+          "base": 25
+        }
+      ],
+      "effectiveDescriptionKey": "SkillPistolT1EffectiveDesc"
     },
     {
       "id": "PISTOLS-T1-CD",
@@ -290,7 +301,7 @@
       "kindKey": "KindActive",
       "tier": "T2",
       "max": 1,
-      "gate": 16,
+      "gate": 10,
       "parent": null,
       "order": null,
       "details": {
@@ -298,12 +309,21 @@
         "nameKey": "SkillPistolT2Name",
         "effectKey": "SkillPistolT2Desc",
         "baseStaminaCost": 75,
-        "baseCooldownSeconds": 100,
+        "baseCooldownSeconds": 80,
         "baseActiveWeaponDpsPercent": 150,
         "bleedDurationSeconds": 10,
         "requiresActiveWeaponKey": "LabelTreePistolName"
       },
-      "descriptionKey": "SkillPistolT2Desc"
+      "descriptionKey": "SkillPistolT2Desc",
+      "effectiveEffects": [
+        {
+          "slot": "effect0",
+          "metricKey": "MetricExtraActiveWeaponDps",
+          "unit": "%",
+          "base": 150
+        }
+      ],
+      "effectiveDescriptionKey": "SkillPistolT2EffectiveDesc"
     },
     {
       "id": "PISTOLS-T2-CD",
@@ -324,11 +344,11 @@
             "metricKey": "MetricCooldown",
             "unit": "s",
             "values": [
-              86,
-              74,
-              64,
-              56,
-              50
+              70,
+              60,
+              52,
+              45,
+              40
             ]
           }
         ]
@@ -439,7 +459,7 @@
       "kindKey": "KindActive",
       "tier": "T3",
       "max": 1,
-      "gate": 31,
+      "gate": 25,
       "parent": null,
       "order": null,
       "details": {
@@ -447,13 +467,29 @@
         "nameKey": "SkillPistolT3Name",
         "effectKey": "SkillPistolT3Desc",
         "baseStaminaCost": 85,
-        "baseCooldownSeconds": 150,
+        "baseCooldownSeconds": 120,
         "buffDurationSeconds": 10,
         "baseHeadshotDamageBonusPercent": 50,
         "requiresActiveWeaponKey": "LabelTreePistolName",
         "accuracyBonusPercent": 30
       },
-      "descriptionKey": "SkillPistolT3Desc"
+      "descriptionKey": "SkillPistolT3Desc",
+      "effectiveEffects": [
+        {
+          "slot": "effect0",
+          "metricKey": "MetricHeadshotDamage",
+          "unit": "%",
+          "base": 50
+        },
+        {
+          "slot": "effect1",
+          "metricKey": "MetricAccuracy",
+          "unit": "%",
+          "base": 30,
+          "fixed": true
+        }
+      ],
+      "effectiveDescriptionKey": "SkillPistolT3EffectiveDesc"
     },
     {
       "id": "PISTOLS-T3-CD",
@@ -474,11 +510,11 @@
             "metricKey": "MetricCooldown",
             "unit": "s",
             "values": [
-              129,
-              111,
-              96,
-              84,
-              75
+              106,
+              91,
+              78,
+              68,
+              60
             ]
           }
         ]
@@ -589,7 +625,7 @@
       "kindKey": "KindUltimate",
       "tier": "ULT",
       "max": 5,
-      "gate": 50,
+      "gate": 45,
       "parent": null,
       "order": null,
       "details": {
@@ -650,146 +686,6 @@
     }
   ],
   "levels": [
-    {
-      "skillId": "PISTOLS-P1",
-      "rank": 1,
-      "metricKey": "MetricDamageBonus",
-      "value": 4,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P1",
-      "rank": 2,
-      "metricKey": "MetricDamageBonus",
-      "value": 8,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P1",
-      "rank": 3,
-      "metricKey": "MetricDamageBonus",
-      "value": 12,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P1",
-      "rank": 4,
-      "metricKey": "MetricDamageBonus",
-      "value": 16,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P1",
-      "rank": 5,
-      "metricKey": "MetricDamageBonus",
-      "value": 20,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P1",
-      "rank": 6,
-      "metricKey": "MetricDamageBonus",
-      "value": 23,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P1",
-      "rank": 7,
-      "metricKey": "MetricDamageBonus",
-      "value": 26,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P1",
-      "rank": 8,
-      "metricKey": "MetricDamageBonus",
-      "value": 29,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P1",
-      "rank": 9,
-      "metricKey": "MetricDamageBonus",
-      "value": 32,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P1",
-      "rank": 10,
-      "metricKey": "MetricDamageBonus",
-      "value": 35,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P1",
-      "rank": 11,
-      "metricKey": "MetricDamageBonus",
-      "value": 37,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P1",
-      "rank": 12,
-      "metricKey": "MetricDamageBonus",
-      "value": 39,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P1",
-      "rank": 13,
-      "metricKey": "MetricDamageBonus",
-      "value": 41,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P1",
-      "rank": 14,
-      "metricKey": "MetricDamageBonus",
-      "value": 43,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P1",
-      "rank": 15,
-      "metricKey": "MetricDamageBonus",
-      "value": 45,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P2",
-      "rank": 1,
-      "metricKey": "MetricReloadSpeed",
-      "value": 5,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P2",
-      "rank": 2,
-      "metricKey": "MetricReloadSpeed",
-      "value": 10,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P2",
-      "rank": 3,
-      "metricKey": "MetricReloadSpeed",
-      "value": 15,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P2",
-      "rank": 4,
-      "metricKey": "MetricReloadSpeed",
-      "value": 20,
-      "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-P2",
-      "rank": 5,
-      "metricKey": "MetricReloadSpeed",
-      "value": 25,
-      "unit": "%"
-    },
     {
       "skillId": "PISTOLS-P3",
       "rank": 1,
@@ -971,41 +867,6 @@
       "unit": "%"
     },
     {
-      "skillId": "PISTOLS-T2-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 86,
-      "unit": "s"
-    },
-    {
-      "skillId": "PISTOLS-T2-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 74,
-      "unit": "s"
-    },
-    {
-      "skillId": "PISTOLS-T2-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 64,
-      "unit": "s"
-    },
-    {
-      "skillId": "PISTOLS-T2-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 56,
-      "unit": "s"
-    },
-    {
-      "skillId": "PISTOLS-T2-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 50,
-      "unit": "s"
-    },
-    {
       "skillId": "PISTOLS-T2-STA",
       "rank": 1,
       "metricKey": "MetricStaminaCost",
@@ -1079,41 +940,6 @@
       "metricKey": "MetricExtraActiveWeaponDps",
       "value": 250,
       "unit": "%"
-    },
-    {
-      "skillId": "PISTOLS-T3-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 129,
-      "unit": "s"
-    },
-    {
-      "skillId": "PISTOLS-T3-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 111,
-      "unit": "s"
-    },
-    {
-      "skillId": "PISTOLS-T3-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 96,
-      "unit": "s"
-    },
-    {
-      "skillId": "PISTOLS-T3-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 84,
-      "unit": "s"
-    },
-    {
-      "skillId": "PISTOLS-T3-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 75,
-      "unit": "s"
     },
     {
       "skillId": "PISTOLS-T3-STA",
@@ -1338,6 +1164,230 @@
       "metricKey": "MetricDamagePerHit",
       "value": 32,
       "unit": "%"
+    },
+    {
+      "skillId": "PISTOLS-T2-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 70
+    },
+    {
+      "skillId": "PISTOLS-T2-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "PISTOLS-T2-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 52,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "PISTOLS-T2-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 45,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "PISTOLS-T2-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 40
+    },
+    {
+      "skillId": "PISTOLS-T3-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 106
+    },
+    {
+      "skillId": "PISTOLS-T3-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 91,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "PISTOLS-T3-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 78,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "PISTOLS-T3-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 68,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "PISTOLS-T3-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60
+    },
+    {
+      "skillId": "PISTOLS-P1",
+      "rank": 1,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 4
+    },
+    {
+      "skillId": "PISTOLS-P1",
+      "rank": 2,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 8
+    },
+    {
+      "skillId": "PISTOLS-P1",
+      "rank": 3,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 12
+    },
+    {
+      "skillId": "PISTOLS-P1",
+      "rank": 4,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 16
+    },
+    {
+      "skillId": "PISTOLS-P1",
+      "rank": 5,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 20
+    },
+    {
+      "skillId": "PISTOLS-P1",
+      "rank": 6,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 23
+    },
+    {
+      "skillId": "PISTOLS-P1",
+      "rank": 7,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 26
+    },
+    {
+      "skillId": "PISTOLS-P1",
+      "rank": 8,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 29
+    },
+    {
+      "skillId": "PISTOLS-P1",
+      "rank": 9,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 32
+    },
+    {
+      "skillId": "PISTOLS-P1",
+      "rank": 10,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 35
+    },
+    {
+      "skillId": "PISTOLS-P2",
+      "rank": 1,
+      "metricKey": "MetricReloadTimeReduction",
+      "unit": "%",
+      "value": 4.4,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "PISTOLS-P2",
+      "rank": 2,
+      "metricKey": "MetricReloadTimeReduction",
+      "unit": "%",
+      "value": 8.8,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "PISTOLS-P2",
+      "rank": 3,
+      "metricKey": "MetricReloadTimeReduction",
+      "unit": "%",
+      "value": 13.2,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "PISTOLS-P2",
+      "rank": 4,
+      "metricKey": "MetricReloadTimeReduction",
+      "unit": "%",
+      "value": 17.6,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "PISTOLS-P2",
+      "rank": 5,
+      "metricKey": "MetricReloadTimeReduction",
+      "unit": "%",
+      "value": 22
+    },
+    {
+      "skillId": "PISTOLS-P2",
+      "rank": 6,
+      "metricKey": "MetricReloadTimeReduction",
+      "unit": "%",
+      "value": 24.6,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "PISTOLS-P2",
+      "rank": 7,
+      "metricKey": "MetricReloadTimeReduction",
+      "unit": "%",
+      "value": 27.2,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "PISTOLS-P2",
+      "rank": 8,
+      "metricKey": "MetricReloadTimeReduction",
+      "unit": "%",
+      "value": 29.8,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "PISTOLS-P2",
+      "rank": 9,
+      "metricKey": "MetricReloadTimeReduction",
+      "unit": "%",
+      "value": 32.4,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "PISTOLS-P2",
+      "rank": 10,
+      "metricKey": "MetricReloadTimeReduction",
+      "unit": "%",
+      "value": 35
     }
   ],
   "iconVariants": {

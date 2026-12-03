@@ -7,10 +7,6 @@
     {
       "id": "FLEXIBLEARMOR-P1",
       "nameKey": "SkillFlexibleArmorP1Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 5,
       "effectKey": "SkillFlexibleArmorP1Desc",
       "armorTables": [
         {
@@ -73,15 +69,18 @@
             ]
           ]
         }
-      ]
-    },
-    {
-      "id": "FLEXIBLEARMOR-P2",
-      "nameKey": "SkillFlexibleArmorP2Name",
+      ],
+      "descriptionKey": "SkillFlexibleArmorP1Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 0,
+      "parent": null
+    },
+    {
+      "id": "FLEXIBLEARMOR-P2",
+      "nameKey": "SkillFlexibleArmorP2Name",
       "effectKey": "SkillFlexibleArmorP2Desc",
       "buffDurationSeconds": 4,
       "maxStacks": 10,
@@ -147,15 +146,18 @@
             ]
           ]
         }
-      ]
-    },
-    {
-      "id": "FLEXIBLEARMOR-P3",
-      "nameKey": "SkillFlexibleArmorP3Name",
+      ],
+      "descriptionKey": "SkillFlexibleArmorP2Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 0,
+      "parent": null
+    },
+    {
+      "id": "FLEXIBLEARMOR-P3",
+      "nameKey": "SkillFlexibleArmorP3Name",
       "effectKey": "SkillFlexibleArmorP3Desc",
       "armorTables": [
         {
@@ -218,15 +220,18 @@
             ]
           ]
         }
-      ]
-    },
-    {
-      "id": "FLEXIBLEARMOR-P4",
-      "nameKey": "SkillFlexibleArmorP4Name",
+      ],
+      "descriptionKey": "SkillFlexibleArmorP3Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 10,
+      "parent": null
+    },
+    {
+      "id": "FLEXIBLEARMOR-P4",
+      "nameKey": "SkillFlexibleArmorP4Name",
       "effectKey": "SkillFlexibleArmorP4Desc",
       "requirementKey": "ConditionFlexibleArmorMinimum",
       "buffDurationSeconds": 5,
@@ -294,15 +299,18 @@
             ]
           ]
         }
-      ]
-    },
-    {
-      "id": "FLEXIBLEARMOR-P5",
-      "nameKey": "SkillFlexibleArmorP5Name",
+      ],
+      "descriptionKey": "SkillFlexibleArmorP4Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 10,
+      "parent": null
+    },
+    {
+      "id": "FLEXIBLEARMOR-P5",
+      "nameKey": "SkillFlexibleArmorP5Name",
       "effectKey": "SkillFlexibleArmorP5Desc",
       "armorTables": [
         {
@@ -365,15 +373,18 @@
             ]
           ]
         }
-      ]
-    },
-    {
-      "id": "FLEXIBLEARMOR-P6",
-      "nameKey": "SkillFlexibleArmorP6Name",
+      ],
+      "descriptionKey": "SkillFlexibleArmorP5Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 20,
+      "parent": null
+    },
+    {
+      "id": "FLEXIBLEARMOR-P6",
+      "nameKey": "SkillFlexibleArmorP6Name",
       "effectKey": "SkillFlexibleArmorP6Desc",
       "armorTables": [
         {
@@ -436,15 +447,18 @@
             ]
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillFlexibleArmorP6Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 5,
+      "gate": 20,
+      "parent": null
     },
     {
       "id": "FLEXIBLEARMOR-T1",
       "nameKey": "SkillFlexibleArmorT1Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T1",
-      "max": 1,
       "effectKey": "SkillFlexibleArmorT1Desc",
       "baseStaminaCost": 65,
       "baseCooldownSeconds": 60,
@@ -500,15 +514,17 @@
           ]
         }
       ],
-      "descriptionKey": "SkillFlexibleArmorT1Desc"
+      "descriptionKey": "SkillFlexibleArmorT1Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T1",
+      "max": 1,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "FLEXIBLEARMOR-T1-CD",
       "nameKey": "SkillFlexibleArmorT1CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T1",
-      "max": 5,
       "effectKey": "SkillFlexibleArmorT1CooldownDesc",
       "metrics": [
         {
@@ -522,15 +538,18 @@
             25
           ]
         }
-      ]
-    },
-    {
-      "id": "FLEXIBLEARMOR-T1-STA",
-      "nameKey": "SkillFlexibleArmorT1StaminaName",
+      ],
+      "descriptionKey": "SkillFlexibleArmorT1CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "FLEXIBLEARMOR-T1"
+    },
+    {
+      "id": "FLEXIBLEARMOR-T1-STA",
+      "nameKey": "SkillFlexibleArmorT1StaminaName",
       "effectKey": "SkillFlexibleArmorT1StaminaDesc",
       "metrics": [
         {
@@ -545,15 +564,18 @@
             40
           ]
         }
-      ]
-    },
-    {
-      "id": "FLEXIBLEARMOR-T1-IMP",
-      "nameKey": "SkillFlexibleArmorT1ImpactName",
+      ],
+      "descriptionKey": "SkillFlexibleArmorT1StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "FLEXIBLEARMOR-T1"
+    },
+    {
+      "id": "FLEXIBLEARMOR-T1-IMP",
+      "nameKey": "SkillFlexibleArmorT1ImpactName",
       "effectKey": "SkillFlexibleArmorT1ImpactDesc",
       "metrics": [
         {
@@ -567,38 +589,47 @@
             10
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillFlexibleArmorT1ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T1",
+      "max": 5,
+      "gate": 1,
+      "parent": "FLEXIBLEARMOR-T1"
     },
     {
       "id": "FLEXIBLEARMOR-T1-WAY-1",
       "nameKey": "SkillFlexibleArmorT1Way1Name",
+      "effectKey": "SkillFlexibleArmorT1Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillFlexibleArmorT1Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillFlexibleArmorT1Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "FLEXIBLEARMOR-T1"
     },
     {
       "id": "FLEXIBLEARMOR-T1-WAY-2",
       "nameKey": "SkillFlexibleArmorT1Way2Name",
+      "effectKey": "SkillFlexibleArmorT1Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillFlexibleArmorT1Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillFlexibleArmorT1Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "FLEXIBLEARMOR-T1"
     },
     {
       "id": "FLEXIBLEARMOR-T2",
       "nameKey": "SkillFlexibleArmorT2Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T2",
-      "max": 1,
       "effectKey": "SkillFlexibleArmorT2Desc",
-      "baseStaminaCost": 75,
-      "baseCooldownSeconds": 100,
+      "baseStaminaCost": 50,
+      "baseCooldownSeconds": 80,
       "armorTables": [
         {
           "metricKey": "MetricBarrierBaseDuration",
@@ -624,60 +655,69 @@
             ]
           ]
         }
-      ]
+      ],
+      "refundStaminaIfNoTrigger": true,
+      "descriptionKey": "SkillFlexibleArmorT2Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T2",
+      "max": 1,
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "FLEXIBLEARMOR-T2-CD",
       "nameKey": "SkillFlexibleArmorT2CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T2",
-      "max": 5,
       "effectKey": "SkillFlexibleArmorT2CooldownDesc",
       "metrics": [
         {
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            86,
-            74,
-            64,
-            56,
-            50
+            70,
+            60,
+            52,
+            45,
+            40
           ]
         }
-      ]
-    },
-    {
-      "id": "FLEXIBLEARMOR-T2-STA",
-      "nameKey": "SkillFlexibleArmorT2StaminaName",
+      ],
+      "descriptionKey": "SkillFlexibleArmorT2CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "FLEXIBLEARMOR-T2"
+    },
+    {
+      "id": "FLEXIBLEARMOR-T2-STA",
+      "nameKey": "SkillFlexibleArmorT2StaminaName",
       "effectKey": "SkillFlexibleArmorT2StaminaDesc",
       "metrics": [
         {
           "metricKey": "MetricStaminaCost",
           "unit": "Ausdauer",
-          "unitKey": "UnitStamina",
           "values": [
-            68,
-            62,
-            57,
-            53,
-            50
+            43,
+            37,
+            32,
+            28,
+            25
           ]
         }
-      ]
-    },
-    {
-      "id": "FLEXIBLEARMOR-T2-IMP",
-      "nameKey": "SkillFlexibleArmorT2ImpactName",
+      ],
+      "descriptionKey": "SkillFlexibleArmorT2StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "FLEXIBLEARMOR-T2"
+    },
+    {
+      "id": "FLEXIBLEARMOR-T2-IMP",
+      "nameKey": "SkillFlexibleArmorT2ImpactName",
       "effectKey": "SkillFlexibleArmorT2ImpactDesc",
       "metrics": [
         {
@@ -691,38 +731,47 @@
             20
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillFlexibleArmorT2ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T2",
+      "max": 5,
+      "gate": 1,
+      "parent": "FLEXIBLEARMOR-T2"
     },
     {
       "id": "FLEXIBLEARMOR-T2-WAY-1",
       "nameKey": "SkillFlexibleArmorT2Way1Name",
+      "effectKey": "SkillFlexibleArmorT2Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillFlexibleArmorT2Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillFlexibleArmorT2Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "FLEXIBLEARMOR-T2"
     },
     {
       "id": "FLEXIBLEARMOR-T2-WAY-2",
       "nameKey": "SkillFlexibleArmorT2Way2Name",
+      "effectKey": "SkillFlexibleArmorT2Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillFlexibleArmorT2Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillFlexibleArmorT2Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "FLEXIBLEARMOR-T2"
     },
     {
       "id": "FLEXIBLEARMOR-T3",
       "nameKey": "SkillFlexibleArmorT3Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T3",
-      "max": 1,
       "effectKey": "SkillFlexibleArmorT3Desc",
       "baseStaminaCost": 85,
-      "baseCooldownSeconds": 150,
+      "baseCooldownSeconds": 120,
       "evasionBonusPercent": 10,
       "damageBonusPercent": 30,
       "observedFollowupDurationSeconds": 13,
@@ -752,37 +801,43 @@
             ]
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillFlexibleArmorT3Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T3",
+      "max": 1,
+      "gate": 25,
+      "parent": null
     },
     {
       "id": "FLEXIBLEARMOR-T3-CD",
       "nameKey": "SkillFlexibleArmorT3CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T3",
-      "max": 5,
       "effectKey": "SkillFlexibleArmorT3CooldownDesc",
       "metrics": [
         {
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            129,
-            111,
-            96,
-            84,
-            75
+            106,
+            91,
+            78,
+            68,
+            60
           ]
         }
-      ]
-    },
-    {
-      "id": "FLEXIBLEARMOR-T3-STA",
-      "nameKey": "SkillFlexibleArmorT3StaminaName",
+      ],
+      "descriptionKey": "SkillFlexibleArmorT3CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "FLEXIBLEARMOR-T3"
+    },
+    {
+      "id": "FLEXIBLEARMOR-T3-STA",
+      "nameKey": "SkillFlexibleArmorT3StaminaName",
       "effectKey": "SkillFlexibleArmorT3StaminaDesc",
       "metrics": [
         {
@@ -797,15 +852,18 @@
             60
           ]
         }
-      ]
-    },
-    {
-      "id": "FLEXIBLEARMOR-T3-IMP",
-      "nameKey": "SkillFlexibleArmorT3ImpactName",
+      ],
+      "descriptionKey": "SkillFlexibleArmorT3StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "FLEXIBLEARMOR-T3"
+    },
+    {
+      "id": "FLEXIBLEARMOR-T3-IMP",
+      "nameKey": "SkillFlexibleArmorT3ImpactName",
       "effectKey": "SkillFlexibleArmorT3ImpactDesc",
       "metrics": [
         {
@@ -819,35 +877,44 @@
             30
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillFlexibleArmorT3ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T3",
+      "max": 5,
+      "gate": 1,
+      "parent": "FLEXIBLEARMOR-T3"
     },
     {
       "id": "FLEXIBLEARMOR-T3-WAY-1",
       "nameKey": "SkillFlexibleArmorT3Way1Name",
+      "effectKey": "SkillFlexibleArmorT3Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillFlexibleArmorT3Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillFlexibleArmorT3Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "FLEXIBLEARMOR-T3"
     },
     {
       "id": "FLEXIBLEARMOR-T3-WAY-2",
       "nameKey": "SkillFlexibleArmorT3Way2Name",
+      "effectKey": "SkillFlexibleArmorT3Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillFlexibleArmorT3Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillFlexibleArmorT3Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "FLEXIBLEARMOR-T3"
     },
     {
       "id": "FLEXIBLEARMOR-ULT",
       "nameKey": "SkillFlexibleArmorUltName",
-      "kind": "Ultimate",
-      "kindKey": "KindUltimate",
-      "tier": "ULT",
-      "max": 5,
       "effectKey": "SkillFlexibleArmorUltDesc",
       "requirementKey": "ConditionFullFlexibleArmor",
       "minimumArmorPieces": 7,
@@ -886,7 +953,14 @@
             10
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillFlexibleArmorUltDesc",
+      "kind": "Ultimate",
+      "kindKey": "KindUltimate",
+      "tier": "ULT",
+      "max": 5,
+      "gate": 45,
+      "parent": null
     }
   ],
   "levels": [
@@ -2524,81 +2598,6 @@
       "unit": "s"
     },
     {
-      "skillId": "FLEXIBLEARMOR-T2-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 86,
-      "unit": "s"
-    },
-    {
-      "skillId": "FLEXIBLEARMOR-T2-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 74,
-      "unit": "s"
-    },
-    {
-      "skillId": "FLEXIBLEARMOR-T2-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 64,
-      "unit": "s"
-    },
-    {
-      "skillId": "FLEXIBLEARMOR-T2-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 56,
-      "unit": "s"
-    },
-    {
-      "skillId": "FLEXIBLEARMOR-T2-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 50,
-      "unit": "s"
-    },
-    {
-      "skillId": "FLEXIBLEARMOR-T2-STA",
-      "rank": 1,
-      "metricKey": "MetricStaminaCost",
-      "value": 68,
-      "unit": "Ausdauer",
-      "unitKey": "UnitStamina"
-    },
-    {
-      "skillId": "FLEXIBLEARMOR-T2-STA",
-      "rank": 2,
-      "metricKey": "MetricStaminaCost",
-      "value": 62,
-      "unit": "Ausdauer",
-      "unitKey": "UnitStamina"
-    },
-    {
-      "skillId": "FLEXIBLEARMOR-T2-STA",
-      "rank": 3,
-      "metricKey": "MetricStaminaCost",
-      "value": 57,
-      "unit": "Ausdauer",
-      "unitKey": "UnitStamina"
-    },
-    {
-      "skillId": "FLEXIBLEARMOR-T2-STA",
-      "rank": 4,
-      "metricKey": "MetricStaminaCost",
-      "value": 53,
-      "unit": "Ausdauer",
-      "unitKey": "UnitStamina"
-    },
-    {
-      "skillId": "FLEXIBLEARMOR-T2-STA",
-      "rank": 5,
-      "metricKey": "MetricStaminaCost",
-      "value": 50,
-      "unit": "Ausdauer",
-      "unitKey": "UnitStamina"
-    },
-    {
       "skillId": "FLEXIBLEARMOR-T2-IMP",
       "rank": 1,
       "metricKey": "MetricExtraEffectDuration",
@@ -2631,41 +2630,6 @@
       "rank": 5,
       "metricKey": "MetricExtraEffectDuration",
       "value": 20,
-      "unit": "s"
-    },
-    {
-      "skillId": "FLEXIBLEARMOR-T3-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 129,
-      "unit": "s"
-    },
-    {
-      "skillId": "FLEXIBLEARMOR-T3-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 111,
-      "unit": "s"
-    },
-    {
-      "skillId": "FLEXIBLEARMOR-T3-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 96,
-      "unit": "s"
-    },
-    {
-      "skillId": "FLEXIBLEARMOR-T3-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 84,
-      "unit": "s"
-    },
-    {
-      "skillId": "FLEXIBLEARMOR-T3-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 75,
       "unit": "s"
     },
     {
@@ -2852,6 +2816,125 @@
       "metricKey": "EffectDuration",
       "value": 10,
       "unit": "s"
+    },
+    {
+      "skillId": "FLEXIBLEARMOR-T2-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 70
+    },
+    {
+      "skillId": "FLEXIBLEARMOR-T2-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FLEXIBLEARMOR-T2-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 52,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FLEXIBLEARMOR-T2-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 45,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FLEXIBLEARMOR-T2-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 40
+    },
+    {
+      "skillId": "FLEXIBLEARMOR-T3-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 106
+    },
+    {
+      "skillId": "FLEXIBLEARMOR-T3-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 91,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FLEXIBLEARMOR-T3-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 78,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FLEXIBLEARMOR-T3-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 68,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FLEXIBLEARMOR-T3-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60
+    },
+    {
+      "skillId": "FLEXIBLEARMOR-T2-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "unit": "Ausdauer",
+      "value": 43,
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FLEXIBLEARMOR-T2-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "unit": "Ausdauer",
+      "value": 37,
+      "noteKey": "NoteEstimatedPatchRank",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FLEXIBLEARMOR-T2-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "unit": "Ausdauer",
+      "value": 32,
+      "noteKey": "NoteEstimatedPatchRank",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FLEXIBLEARMOR-T2-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "unit": "Ausdauer",
+      "value": 28,
+      "noteKey": "NoteEstimatedPatchRank",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FLEXIBLEARMOR-T2-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "unit": "Ausdauer",
+      "value": 25,
+      "unitKey": "UnitStamina"
     }
   ],
   "iconVariants": {

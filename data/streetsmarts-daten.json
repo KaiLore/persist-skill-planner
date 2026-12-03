@@ -7,10 +7,6 @@
     {
       "id": "STREETSMARTS-P1",
       "nameKey": "SkillStreetSmartsP1Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 5,
       "effectKey": "SkillStreetSmartsP1Desc",
       "metrics": [
         {
@@ -29,15 +25,18 @@
             40
           ]
         }
-      ]
-    },
-    {
-      "id": "STREETSMARTS-P2",
-      "nameKey": "SkillStreetSmartsP2Name",
+      ],
+      "descriptionKey": "SkillStreetSmartsP1Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 0,
+      "parent": null
+    },
+    {
+      "id": "STREETSMARTS-P2",
+      "nameKey": "SkillStreetSmartsP2Name",
       "effectKey": "SkillStreetSmartsP2Desc",
       "metrics": [
         {
@@ -51,64 +50,76 @@
             25
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillStreetSmartsP2Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 5,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "STREETSMARTS-P3",
       "nameKey": "SkillStreetSmartsP3Name",
+      "effectKey": "SkillStreetSmartsP3Desc",
+      "metrics": [
+        {
+          "metricKey": "MetricTriggerCooldown",
+          "unit": "s",
+          "values": [
+            300.0,
+            240.0,
+            180.0,
+            120.0,
+            60.0
+          ]
+        }
+      ],
+      "hpBelowPercent": 25,
+      "debuffKey": "EffectDistracted",
+      "debuffDurationSeconds": 4,
+      "descriptionKey": "SkillStreetSmartsP3Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "effectKey": "SkillStreetSmartsP3Desc",
-      "unlockDisplayed": 16,
-      "metrics": [
-        {
-          "metricKey": "MetricDurabilityLossReduction",
-          "unit": "%",
-          "values": [
-            5,
-            10,
-            15,
-            20,
-            25
-          ]
-        }
-      ]
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "STREETSMARTS-P4",
       "nameKey": "SkillStreetSmartsP4Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 5,
       "effectKey": "SkillStreetSmartsP4Desc",
-      "unlockDisplayed": 16,
+      "unlockDisplayed": 10,
       "metrics": [
         {
           "metricKey": "MetricStaminaRegen",
           "unit": "%",
           "values": [
-            3,
-            6,
-            9,
-            12,
-            15
+            10,
+            20,
+            30,
+            40,
+            50
           ]
         }
-      ]
-    },
-    {
-      "id": "STREETSMARTS-P5",
-      "nameKey": "SkillStreetSmartsP5Name",
+      ],
+      "hpBelowPercent": 25,
+      "descriptionKey": "SkillStreetSmartsP4Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 10,
+      "parent": null
+    },
+    {
+      "id": "STREETSMARTS-P5",
+      "nameKey": "SkillStreetSmartsP5Name",
       "effectKey": "SkillStreetSmartsP5Desc",
       "requirementKey": "ConditionSkillIdle",
-      "unlockDisplayed": 31,
+      "unlockDisplayed": 20,
       "metrics": [
         {
           "metricKey": "MetricStaminaCostReduction",
@@ -132,15 +143,18 @@
             15
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillStreetSmartsP5Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 5,
+      "gate": 20,
+      "parent": null
     },
     {
       "id": "STREETSMARTS-T1",
       "nameKey": "SkillStreetSmartsT1Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T1",
-      "max": 1,
       "effectKey": "SkillStreetSmartsT1Desc",
       "baseStaminaCost": 65,
       "baseCooldownSeconds": 50,
@@ -151,17 +165,19 @@
         "impact": 4,
         "stamina": 5
       },
-      "descriptionKey": "SkillStreetSmartsT1Desc",
       "rangeMeters": 3.5,
-      "attackConeDegrees": 90
+      "attackConeDegrees": 90,
+      "descriptionKey": "SkillStreetSmartsT1Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T1",
+      "max": 1,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "STREETSMARTS-T1-CD",
       "nameKey": "SkillStreetSmartsT1CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T1",
-      "max": 5,
       "effectKey": "SkillStreetSmartsT1CooldownDesc",
       "metrics": [
         {
@@ -175,15 +191,18 @@
             25
           ]
         }
-      ]
-    },
-    {
-      "id": "STREETSMARTS-T1-STA",
-      "nameKey": "SkillStreetSmartsT1StaminaName",
+      ],
+      "descriptionKey": "SkillStreetSmartsT1CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "STREETSMARTS-T1"
+    },
+    {
+      "id": "STREETSMARTS-T1-STA",
+      "nameKey": "SkillStreetSmartsT1StaminaName",
       "effectKey": "SkillStreetSmartsT1StaminaDesc",
       "metrics": [
         {
@@ -198,15 +217,18 @@
             40
           ]
         }
-      ]
-    },
-    {
-      "id": "STREETSMARTS-T1-IMP",
-      "nameKey": "SkillStreetSmartsT1ImpactName",
+      ],
+      "descriptionKey": "SkillStreetSmartsT1StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "STREETSMARTS-T1"
+    },
+    {
+      "id": "STREETSMARTS-T1-IMP",
+      "nameKey": "SkillStreetSmartsT1ImpactName",
       "effectKey": "SkillStreetSmartsT1ImpactDesc",
       "metrics": [
         {
@@ -220,71 +242,86 @@
             7
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillStreetSmartsT1ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T1",
+      "max": 5,
+      "gate": 1,
+      "parent": "STREETSMARTS-T1"
     },
     {
       "id": "STREETSMARTS-T1-WAY-1",
       "nameKey": "SkillStreetSmartsT1Way1Name",
+      "effectKey": "SkillStreetSmartsT1Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillStreetSmartsT1Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillStreetSmartsT1Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "STREETSMARTS-T1"
     },
     {
       "id": "STREETSMARTS-T1-WAY-2",
       "nameKey": "SkillStreetSmartsT1Way2Name",
+      "effectKey": "SkillStreetSmartsT1Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillStreetSmartsT1Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillStreetSmartsT1Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "STREETSMARTS-T1"
     },
     {
       "id": "STREETSMARTS-T2",
       "nameKey": "SkillStreetSmartsT2Name",
+      "effectKey": "SkillStreetSmartsT2Desc",
+      "baseStaminaCost": 75,
+      "baseCooldownSeconds": 80,
+      "buffDurationSeconds": 15,
+      "damageBonusPercentPerMissingHpPercent": 0.5,
+      "unlockDisplayed": 10,
+      "descriptionKey": "SkillStreetSmartsT2Desc",
       "kind": "Aktiv",
       "kindKey": "KindActive",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillStreetSmartsT2Desc",
-      "baseStaminaCost": 75,
-      "baseCooldownSeconds": 100,
-      "buffDurationSeconds": 15,
-      "damageBonusPercentPerMissingHpPercent": 0.5,
-      "unlockDisplayed": 16
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "STREETSMARTS-T2-CD",
       "nameKey": "SkillStreetSmartsT2CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T2",
-      "max": 5,
       "effectKey": "SkillStreetSmartsT2CooldownDesc",
       "metrics": [
         {
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            86,
-            74,
-            64,
-            56,
-            50
+            70,
+            60,
+            52,
+            45,
+            40
           ]
         }
-      ]
-    },
-    {
-      "id": "STREETSMARTS-T2-STA",
-      "nameKey": "SkillStreetSmartsT2StaminaName",
+      ],
+      "descriptionKey": "SkillStreetSmartsT2CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "STREETSMARTS-T2"
+    },
+    {
+      "id": "STREETSMARTS-T2-STA",
+      "nameKey": "SkillStreetSmartsT2StaminaName",
       "effectKey": "SkillStreetSmartsT2StaminaDesc",
       "metrics": [
         {
@@ -299,15 +336,18 @@
             50
           ]
         }
-      ]
-    },
-    {
-      "id": "STREETSMARTS-T2-IMP",
-      "nameKey": "SkillStreetSmartsT2ImpactName",
+      ],
+      "descriptionKey": "SkillStreetSmartsT2StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "STREETSMARTS-T2"
+    },
+    {
+      "id": "STREETSMARTS-T2-IMP",
+      "nameKey": "SkillStreetSmartsT2ImpactName",
       "effectKey": "SkillStreetSmartsT2ImpactDesc",
       "metrics": [
         {
@@ -321,75 +361,90 @@
             30
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillStreetSmartsT2ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T2",
+      "max": 5,
+      "gate": 1,
+      "parent": "STREETSMARTS-T2"
     },
     {
       "id": "STREETSMARTS-T2-WAY-1",
       "nameKey": "SkillStreetSmartsT2Way1Name",
+      "effectKey": "SkillStreetSmartsT2Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillStreetSmartsT2Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillStreetSmartsT2Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "STREETSMARTS-T2"
     },
     {
       "id": "STREETSMARTS-T2-WAY-2",
       "nameKey": "SkillStreetSmartsT2Way2Name",
+      "effectKey": "SkillStreetSmartsT2Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillStreetSmartsT2Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillStreetSmartsT2Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "STREETSMARTS-T2"
     },
     {
       "id": "STREETSMARTS-T3",
       "nameKey": "SkillStreetSmartsT3Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T3",
-      "max": 1,
       "effectKey": "SkillStreetSmartsT3Desc",
       "baseStaminaCost": 85,
-      "baseCooldownSeconds": 150,
+      "baseCooldownSeconds": 120,
       "baseActiveWeaponDpsPercent": 400,
       "requirementKey": "ConditionMeleeWeapon",
       "debuffKey": "EffectVulnerable",
       "debuffDurationSeconds": 4,
-      "unlockDisplayed": 31,
+      "unlockDisplayed": 25,
       "rangeMeters": 3.5,
-      "attackConeDegrees": 90
+      "attackConeDegrees": 90,
+      "descriptionKey": "SkillStreetSmartsT3Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T3",
+      "max": 1,
+      "gate": 25,
+      "parent": null
     },
     {
       "id": "STREETSMARTS-T3-CD",
       "nameKey": "SkillStreetSmartsT3CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T3",
-      "max": 5,
       "effectKey": "SkillStreetSmartsT3CooldownDesc",
       "metrics": [
         {
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            129,
-            111,
-            96,
-            84,
-            75
+            106,
+            91,
+            78,
+            68,
+            60
           ]
         }
-      ]
-    },
-    {
-      "id": "STREETSMARTS-T3-STA",
-      "nameKey": "SkillStreetSmartsT3StaminaName",
+      ],
+      "descriptionKey": "SkillStreetSmartsT3CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "STREETSMARTS-T3"
+    },
+    {
+      "id": "STREETSMARTS-T3-STA",
+      "nameKey": "SkillStreetSmartsT3StaminaName",
       "effectKey": "SkillStreetSmartsT3StaminaDesc",
       "metrics": [
         {
@@ -404,15 +459,18 @@
             60
           ]
         }
-      ]
-    },
-    {
-      "id": "STREETSMARTS-T3-IMP",
-      "nameKey": "SkillStreetSmartsT3ImpactName",
+      ],
+      "descriptionKey": "SkillStreetSmartsT3StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "STREETSMARTS-T3"
+    },
+    {
+      "id": "STREETSMARTS-T3-IMP",
+      "nameKey": "SkillStreetSmartsT3ImpactName",
       "effectKey": "SkillStreetSmartsT3ImpactDesc",
       "metrics": [
         {
@@ -426,38 +484,47 @@
             650
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillStreetSmartsT3ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T3",
+      "max": 5,
+      "gate": 1,
+      "parent": "STREETSMARTS-T3"
     },
     {
       "id": "STREETSMARTS-T3-WAY-1",
       "nameKey": "SkillStreetSmartsT3Way1Name",
+      "effectKey": "SkillStreetSmartsT3Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillStreetSmartsT3Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillStreetSmartsT3Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "STREETSMARTS-T3"
     },
     {
       "id": "STREETSMARTS-T3-WAY-2",
       "nameKey": "SkillStreetSmartsT3Way2Name",
+      "effectKey": "SkillStreetSmartsT3Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillStreetSmartsT3Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillStreetSmartsT3Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "STREETSMARTS-T3"
     },
     {
       "id": "STREETSMARTS-ULT",
       "nameKey": "SkillStreetSmartsUltName",
-      "kind": "Ultimate",
-      "kindKey": "KindUltimate",
-      "tier": "ULT",
-      "max": 5,
       "effectKey": "SkillStreetSmartsUltDesc",
       "weaponDpsReferenceKey": "RuleBestWeaponDps",
-      "unlockDisplayed": 46,
+      "unlockDisplayed": 45,
       "metrics": [
         {
           "metricKey": "MetricStaminaCost",
@@ -504,7 +571,14 @@
             4
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillStreetSmartsUltDesc",
+      "kind": "Ultimate",
+      "kindKey": "KindUltimate",
+      "tier": "ULT",
+      "max": 5,
+      "gate": 45,
+      "parent": null
     }
   ],
   "levels": [
@@ -611,76 +685,6 @@
       "rank": 5,
       "metricKey": "MetricGatherSpeed",
       "value": 25,
-      "unit": "%"
-    },
-    {
-      "skillId": "STREETSMARTS-P3",
-      "rank": 1,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 5,
-      "unit": "%"
-    },
-    {
-      "skillId": "STREETSMARTS-P3",
-      "rank": 2,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 10,
-      "unit": "%"
-    },
-    {
-      "skillId": "STREETSMARTS-P3",
-      "rank": 3,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 15,
-      "unit": "%"
-    },
-    {
-      "skillId": "STREETSMARTS-P3",
-      "rank": 4,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 20,
-      "unit": "%"
-    },
-    {
-      "skillId": "STREETSMARTS-P3",
-      "rank": 5,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 25,
-      "unit": "%"
-    },
-    {
-      "skillId": "STREETSMARTS-P4",
-      "rank": 1,
-      "metricKey": "MetricStaminaRegen",
-      "value": 3,
-      "unit": "%"
-    },
-    {
-      "skillId": "STREETSMARTS-P4",
-      "rank": 2,
-      "metricKey": "MetricStaminaRegen",
-      "value": 6,
-      "unit": "%"
-    },
-    {
-      "skillId": "STREETSMARTS-P4",
-      "rank": 3,
-      "metricKey": "MetricStaminaRegen",
-      "value": 9,
-      "unit": "%"
-    },
-    {
-      "skillId": "STREETSMARTS-P4",
-      "rank": 4,
-      "metricKey": "MetricStaminaRegen",
-      "value": 12,
-      "unit": "%"
-    },
-    {
-      "skillId": "STREETSMARTS-P4",
-      "rank": 5,
-      "metricKey": "MetricStaminaRegen",
-      "value": 15,
       "unit": "%"
     },
     {
@@ -864,41 +868,6 @@
       "unit": "s"
     },
     {
-      "skillId": "STREETSMARTS-T2-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 86,
-      "unit": "s"
-    },
-    {
-      "skillId": "STREETSMARTS-T2-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 74,
-      "unit": "s"
-    },
-    {
-      "skillId": "STREETSMARTS-T2-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 64,
-      "unit": "s"
-    },
-    {
-      "skillId": "STREETSMARTS-T2-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 56,
-      "unit": "s"
-    },
-    {
-      "skillId": "STREETSMARTS-T2-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 50,
-      "unit": "s"
-    },
-    {
       "skillId": "STREETSMARTS-T2-STA",
       "rank": 1,
       "metricKey": "MetricStaminaCost",
@@ -971,41 +940,6 @@
       "rank": 5,
       "metricKey": "EffectDuration",
       "value": 30,
-      "unit": "s"
-    },
-    {
-      "skillId": "STREETSMARTS-T3-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 129,
-      "unit": "s"
-    },
-    {
-      "skillId": "STREETSMARTS-T3-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 111,
-      "unit": "s"
-    },
-    {
-      "skillId": "STREETSMARTS-T3-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 96,
-      "unit": "s"
-    },
-    {
-      "skillId": "STREETSMARTS-T3-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 84,
-      "unit": "s"
-    },
-    {
-      "skillId": "STREETSMARTS-T3-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 75,
       "unit": "s"
     },
     {
@@ -1227,6 +1161,155 @@
       "metricKey": "MetricStunned",
       "value": 4,
       "unit": "s"
+    },
+    {
+      "skillId": "STREETSMARTS-T2-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 70
+    },
+    {
+      "skillId": "STREETSMARTS-T2-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "STREETSMARTS-T2-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 52,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "STREETSMARTS-T2-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 45,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "STREETSMARTS-T2-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 40
+    },
+    {
+      "skillId": "STREETSMARTS-T3-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 106
+    },
+    {
+      "skillId": "STREETSMARTS-T3-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 91,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "STREETSMARTS-T3-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 78,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "STREETSMARTS-T3-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 68,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "STREETSMARTS-T3-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60
+    },
+    {
+      "skillId": "STREETSMARTS-P3",
+      "rank": 1,
+      "metricKey": "MetricTriggerCooldown",
+      "unit": "s",
+      "value": 300.0
+    },
+    {
+      "skillId": "STREETSMARTS-P3",
+      "rank": 2,
+      "metricKey": "MetricTriggerCooldown",
+      "unit": "s",
+      "value": 240.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "STREETSMARTS-P3",
+      "rank": 3,
+      "metricKey": "MetricTriggerCooldown",
+      "unit": "s",
+      "value": 180.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "STREETSMARTS-P3",
+      "rank": 4,
+      "metricKey": "MetricTriggerCooldown",
+      "unit": "s",
+      "value": 120.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "STREETSMARTS-P3",
+      "rank": 5,
+      "metricKey": "MetricTriggerCooldown",
+      "unit": "s",
+      "value": 60.0
+    },
+    {
+      "skillId": "STREETSMARTS-P4",
+      "rank": 1,
+      "metricKey": "MetricStaminaRegen",
+      "unit": "%",
+      "value": 10
+    },
+    {
+      "skillId": "STREETSMARTS-P4",
+      "rank": 2,
+      "metricKey": "MetricStaminaRegen",
+      "unit": "%",
+      "value": 20
+    },
+    {
+      "skillId": "STREETSMARTS-P4",
+      "rank": 3,
+      "metricKey": "MetricStaminaRegen",
+      "unit": "%",
+      "value": 30
+    },
+    {
+      "skillId": "STREETSMARTS-P4",
+      "rank": 4,
+      "metricKey": "MetricStaminaRegen",
+      "unit": "%",
+      "value": 40
+    },
+    {
+      "skillId": "STREETSMARTS-P4",
+      "rank": 5,
+      "metricKey": "MetricStaminaRegen",
+      "unit": "%",
+      "value": 50
     }
   ],
   "iconVariants": {

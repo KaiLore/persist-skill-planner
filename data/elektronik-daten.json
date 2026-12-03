@@ -7,10 +7,6 @@
     {
       "id": "ELECTRONICS-P1",
       "nameKey": "SkillElectronicsP1Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 10,
       "effectKey": "SkillElectronicsP1Desc",
       "metrics": [
         {
@@ -29,15 +25,18 @@
             40
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillElectronicsP1Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 10,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "ELECTRONICS-P2",
       "nameKey": "SkillElectronicsP2Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 5,
       "effectKey": "SkillElectronicsP2Desc",
       "metrics": [
         {
@@ -51,42 +50,50 @@
             25
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillElectronicsP2Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 5,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "ELECTRONICS-P3",
       "nameKey": "SkillElectronicsP3Name",
+      "effectKey": "SkillElectronicsP3Desc",
+      "metrics": [
+        {
+          "metricKey": "MetricShieldHpRatio",
+          "unit": "%",
+          "values": [
+            3.0,
+            7.25,
+            11.5,
+            15.75,
+            20.0
+          ]
+        }
+      ],
+      "hpBelowPercent": 25,
+      "buffDurationSeconds": 10,
+      "triggerCooldownSeconds": 60,
+      "descriptionKey": "SkillElectronicsP3Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "effectKey": "SkillElectronicsP3Desc",
-      "unlockDisplayed": 16,
-      "metrics": [
-        {
-          "metricKey": "MetricDurabilityLossReduction",
-          "unit": "%",
-          "values": [
-            5,
-            10,
-            15,
-            20,
-            25
-          ]
-        }
-      ]
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "ELECTRONICS-P4",
       "nameKey": "SkillElectronicsP4Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 5,
       "effectKey": "SkillElectronicsP4Desc",
       "triggerCooldownSeconds": 5,
       "weaponDpsReferenceKey": "RuleBestWeaponDps",
-      "unlockDisplayed": 16,
+      "unlockDisplayed": 10,
       "metrics": [
         {
           "metricKey": "MetricBestWeaponDamage",
@@ -99,18 +106,21 @@
             75
           ]
         }
-      ]
-    },
-    {
-      "id": "ELECTRONICS-P5",
-      "nameKey": "SkillElectronicsP5Name",
+      ],
+      "descriptionKey": "SkillElectronicsP4Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 10,
+      "parent": null
+    },
+    {
+      "id": "ELECTRONICS-P5",
+      "nameKey": "SkillElectronicsP5Name",
       "effectKey": "SkillElectronicsP5Desc",
       "durationIncreasePercent": 20,
-      "unlockDisplayed": 31,
+      "unlockDisplayed": 20,
       "metrics": [
         {
           "metricKey": "MetricDebuffExtensionChance",
@@ -123,15 +133,18 @@
             100
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillElectronicsP5Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 5,
+      "gate": 20,
+      "parent": null
     },
     {
       "id": "ELECTRONICS-T1",
       "nameKey": "SkillElectronicsT1Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T1",
-      "max": 1,
       "effectKey": "SkillElectronicsT1Desc",
       "baseStaminaCost": 65,
       "baseCooldownSeconds": 50,
@@ -145,15 +158,17 @@
       "debuffKey": "EffectDisgusted",
       "debuffDurationSeconds": 4,
       "requirementKey": "ConditionRangedWeapon",
-      "descriptionKey": "SkillElectronicsT1Desc"
+      "descriptionKey": "SkillElectronicsT1Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T1",
+      "max": 1,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "ELECTRONICS-T1-CD",
       "nameKey": "SkillElectronicsT1CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T1",
-      "max": 5,
       "effectKey": "SkillElectronicsT1CooldownDesc",
       "metrics": [
         {
@@ -167,15 +182,18 @@
             25
           ]
         }
-      ]
-    },
-    {
-      "id": "ELECTRONICS-T1-STA",
-      "nameKey": "SkillElectronicsT1StaminaName",
+      ],
+      "descriptionKey": "SkillElectronicsT1CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "ELECTRONICS-T1"
+    },
+    {
+      "id": "ELECTRONICS-T1-STA",
+      "nameKey": "SkillElectronicsT1StaminaName",
       "effectKey": "SkillElectronicsT1StaminaDesc",
       "metrics": [
         {
@@ -190,15 +208,18 @@
             40
           ]
         }
-      ]
-    },
-    {
-      "id": "ELECTRONICS-T1-IMP",
-      "nameKey": "SkillElectronicsT1ImpactName",
+      ],
+      "descriptionKey": "SkillElectronicsT1StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "ELECTRONICS-T1"
+    },
+    {
+      "id": "ELECTRONICS-T1-IMP",
+      "nameKey": "SkillElectronicsT1ImpactName",
       "effectKey": "SkillElectronicsT1ImpactDesc",
       "metrics": [
         {
@@ -212,56 +233,65 @@
             200
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillElectronicsT1ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T1",
+      "max": 5,
+      "gate": 1,
+      "parent": "ELECTRONICS-T1"
     },
     {
       "id": "ELECTRONICS-T1-WAY-1",
       "nameKey": "SkillElectronicsT1Way1Name",
+      "effectKey": "SkillElectronicsT1Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillElectronicsT1Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillElectronicsT1Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "ELECTRONICS-T1"
     },
     {
       "id": "ELECTRONICS-T1-WAY-2",
       "nameKey": "SkillElectronicsT1Way2Name",
+      "effectKey": "SkillElectronicsT1Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillElectronicsT1Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillElectronicsT1Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "ELECTRONICS-T1"
     },
     {
       "id": "ELECTRONICS-T2",
       "nameKey": "SkillElectronicsT2Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T2",
-      "max": 1,
       "effectKey": "SkillElectronicsT2Desc",
       "baseStaminaCost": 75,
       "baseCooldownSeconds": 180,
-      "baseHealingPercent": 2.5,
-      "observedCooldownSeconds": 111,
-      "observedHealingPercent": 5,
-      "radiusMeters": 5,
+      "baseHealingPercent": 2,
+      "radiusMeters": 8,
       "tickIntervalSeconds": 1,
       "objectDurationSeconds": 10,
       "objectHpPercentOwnerMaxHp": 10,
       "healingBasisKey": "LabelMaxHp",
-      "unlockDisplayed": 16,
-      "descriptionKey": "SkillElectronicsT2Desc"
+      "unlockDisplayed": 10,
+      "descriptionKey": "SkillElectronicsT2Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T2",
+      "max": 1,
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "ELECTRONICS-T2-CD",
       "nameKey": "SkillElectronicsT2CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T2",
-      "max": 5,
       "effectKey": "SkillElectronicsT2CooldownDesc",
       "metrics": [
         {
@@ -275,15 +305,18 @@
             90
           ]
         }
-      ]
-    },
-    {
-      "id": "ELECTRONICS-T2-STA",
-      "nameKey": "SkillElectronicsT2StaminaName",
+      ],
+      "descriptionKey": "SkillElectronicsT2CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "ELECTRONICS-T2"
+    },
+    {
+      "id": "ELECTRONICS-T2-STA",
+      "nameKey": "SkillElectronicsT2StaminaName",
       "effectKey": "SkillElectronicsT2StaminaDesc",
       "metrics": [
         {
@@ -298,92 +331,110 @@
             50
           ]
         }
-      ]
-    },
-    {
-      "id": "ELECTRONICS-T2-IMP",
-      "nameKey": "SkillElectronicsT2ImpactName",
+      ],
+      "descriptionKey": "SkillElectronicsT2StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "ELECTRONICS-T2"
+    },
+    {
+      "id": "ELECTRONICS-T2-IMP",
+      "nameKey": "SkillElectronicsT2ImpactName",
       "effectKey": "SkillElectronicsT2ImpactDesc",
       "metrics": [
         {
           "metricKey": "MetricPulseHealing",
           "unit": "%",
           "values": [
-            3,
-            3.5,
-            4,
-            4.5,
-            5
+            2.4,
+            2.8,
+            3.2,
+            3.6,
+            4
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillElectronicsT2ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T2",
+      "max": 5,
+      "gate": 1,
+      "parent": "ELECTRONICS-T2"
     },
     {
       "id": "ELECTRONICS-T2-WAY-1",
       "nameKey": "SkillElectronicsT2Way1Name",
+      "effectKey": "SkillElectronicsT2Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillElectronicsT2Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillElectronicsT2Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "ELECTRONICS-T2"
     },
     {
       "id": "ELECTRONICS-T2-WAY-2",
       "nameKey": "SkillElectronicsT2Way2Name",
+      "effectKey": "SkillElectronicsT2Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillElectronicsT2Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillElectronicsT2Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "ELECTRONICS-T2"
     },
     {
       "id": "ELECTRONICS-T3",
       "nameKey": "SkillElectronicsT3Name",
+      "effectKey": "SkillElectronicsT3Desc",
+      "baseStaminaCost": 85,
+      "baseCooldownSeconds": 120,
+      "buffDurationSeconds": 20,
+      "unlockDisplayed": 25,
+      "descriptionKey": "SkillElectronicsT3Desc",
       "kind": "Aktiv",
       "kindKey": "KindActive",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillElectronicsT3Desc",
-      "baseStaminaCost": 85,
-      "baseCooldownSeconds": 150,
-      "buffDurationSeconds": 20,
-      "unlockDisplayed": 31
+      "gate": 25,
+      "parent": null
     },
     {
       "id": "ELECTRONICS-T3-CD",
       "nameKey": "SkillElectronicsT3CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T3",
-      "max": 5,
       "effectKey": "SkillElectronicsT3CooldownDesc",
       "metrics": [
         {
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            129,
-            111,
-            96,
-            84,
-            75
+            106,
+            91,
+            78,
+            68,
+            60
           ]
         }
-      ]
-    },
-    {
-      "id": "ELECTRONICS-T3-STA",
-      "nameKey": "SkillElectronicsT3StaminaName",
+      ],
+      "descriptionKey": "SkillElectronicsT3CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "ELECTRONICS-T3"
+    },
+    {
+      "id": "ELECTRONICS-T3-STA",
+      "nameKey": "SkillElectronicsT3StaminaName",
       "effectKey": "SkillElectronicsT3StaminaDesc",
       "metrics": [
         {
@@ -398,15 +449,18 @@
             60
           ]
         }
-      ]
-    },
-    {
-      "id": "ELECTRONICS-T3-IMP",
-      "nameKey": "SkillElectronicsT3ImpactName",
+      ],
+      "descriptionKey": "SkillElectronicsT3StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "ELECTRONICS-T3"
+    },
+    {
+      "id": "ELECTRONICS-T3-IMP",
+      "nameKey": "SkillElectronicsT3ImpactName",
       "effectKey": "SkillElectronicsT3ImpactDesc",
       "metrics": [
         {
@@ -420,38 +474,47 @@
             40
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillElectronicsT3ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T3",
+      "max": 5,
+      "gate": 1,
+      "parent": "ELECTRONICS-T3"
     },
     {
       "id": "ELECTRONICS-T3-WAY-1",
       "nameKey": "SkillElectronicsT3Way1Name",
+      "effectKey": "SkillElectronicsT3Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillElectronicsT3Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillElectronicsT3Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "ELECTRONICS-T3"
     },
     {
       "id": "ELECTRONICS-T3-WAY-2",
       "nameKey": "SkillElectronicsT3Way2Name",
+      "effectKey": "SkillElectronicsT3Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillElectronicsT3Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillElectronicsT3Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "ELECTRONICS-T3"
     },
     {
       "id": "ELECTRONICS-ULT",
       "nameKey": "SkillElectronicsUltName",
-      "kind": "Ultimate",
-      "kindKey": "KindUltimate",
-      "tier": "ULT",
-      "max": 5,
       "effectKey": "SkillElectronicsUltDesc",
       "weaponDpsReferenceKey": "RuleBestWeaponDps",
-      "unlockDisplayed": 46,
+      "unlockDisplayed": 45,
       "metrics": [
         {
           "metricKey": "MetricStaminaCost",
@@ -509,7 +572,14 @@
             7
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillElectronicsUltDesc",
+      "kind": "Ultimate",
+      "kindKey": "KindUltimate",
+      "tier": "ULT",
+      "max": 5,
+      "gate": 45,
+      "parent": null
     }
   ],
   "levels": [
@@ -615,41 +685,6 @@
       "skillId": "ELECTRONICS-P2",
       "rank": 5,
       "metricKey": "MetricGatherSpeed",
-      "value": 25,
-      "unit": "%"
-    },
-    {
-      "skillId": "ELECTRONICS-P3",
-      "rank": 1,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 5,
-      "unit": "%"
-    },
-    {
-      "skillId": "ELECTRONICS-P3",
-      "rank": 2,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 10,
-      "unit": "%"
-    },
-    {
-      "skillId": "ELECTRONICS-P3",
-      "rank": 3,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 15,
-      "unit": "%"
-    },
-    {
-      "skillId": "ELECTRONICS-P3",
-      "rank": 4,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 20,
-      "unit": "%"
-    },
-    {
-      "skillId": "ELECTRONICS-P3",
-      "rank": 5,
-      "metricKey": "MetricDurabilityLossReduction",
       "value": 25,
       "unit": "%"
     },
@@ -909,76 +944,6 @@
       "unitKey": "UnitStamina"
     },
     {
-      "skillId": "ELECTRONICS-T2-IMP",
-      "rank": 1,
-      "metricKey": "MetricPulseHealing",
-      "value": 3,
-      "unit": "%"
-    },
-    {
-      "skillId": "ELECTRONICS-T2-IMP",
-      "rank": 2,
-      "metricKey": "MetricPulseHealing",
-      "value": 3.5,
-      "unit": "%"
-    },
-    {
-      "skillId": "ELECTRONICS-T2-IMP",
-      "rank": 3,
-      "metricKey": "MetricPulseHealing",
-      "value": 4,
-      "unit": "%"
-    },
-    {
-      "skillId": "ELECTRONICS-T2-IMP",
-      "rank": 4,
-      "metricKey": "MetricPulseHealing",
-      "value": 4.5,
-      "unit": "%"
-    },
-    {
-      "skillId": "ELECTRONICS-T2-IMP",
-      "rank": 5,
-      "metricKey": "MetricPulseHealing",
-      "value": 5,
-      "unit": "%"
-    },
-    {
-      "skillId": "ELECTRONICS-T3-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 129,
-      "unit": "s"
-    },
-    {
-      "skillId": "ELECTRONICS-T3-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 111,
-      "unit": "s"
-    },
-    {
-      "skillId": "ELECTRONICS-T3-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 96,
-      "unit": "s"
-    },
-    {
-      "skillId": "ELECTRONICS-T3-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 84,
-      "unit": "s"
-    },
-    {
-      "skillId": "ELECTRONICS-T3-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 75,
-      "unit": "s"
-    },
-    {
       "skillId": "ELECTRONICS-T3-STA",
       "rank": 1,
       "metricKey": "MetricStaminaCost",
@@ -1232,6 +1197,120 @@
       "metricKey": "MetricDisgusted",
       "value": 7,
       "unit": "s"
+    },
+    {
+      "skillId": "ELECTRONICS-T3-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 106
+    },
+    {
+      "skillId": "ELECTRONICS-T3-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 91,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "ELECTRONICS-T3-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 78,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "ELECTRONICS-T3-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 68,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "ELECTRONICS-T3-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60
+    },
+    {
+      "skillId": "ELECTRONICS-P3",
+      "rank": 1,
+      "metricKey": "MetricShieldHpRatio",
+      "unit": "%",
+      "value": 3.0
+    },
+    {
+      "skillId": "ELECTRONICS-P3",
+      "rank": 2,
+      "metricKey": "MetricShieldHpRatio",
+      "unit": "%",
+      "value": 7.25,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "ELECTRONICS-P3",
+      "rank": 3,
+      "metricKey": "MetricShieldHpRatio",
+      "unit": "%",
+      "value": 11.5,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "ELECTRONICS-P3",
+      "rank": 4,
+      "metricKey": "MetricShieldHpRatio",
+      "unit": "%",
+      "value": 15.75,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "ELECTRONICS-P3",
+      "rank": 5,
+      "metricKey": "MetricShieldHpRatio",
+      "unit": "%",
+      "value": 20.0
+    },
+    {
+      "skillId": "ELECTRONICS-T2-IMP",
+      "rank": 1,
+      "metricKey": "MetricPulseHealing",
+      "unit": "%",
+      "value": 2.4
+    },
+    {
+      "skillId": "ELECTRONICS-T2-IMP",
+      "rank": 2,
+      "metricKey": "MetricPulseHealing",
+      "unit": "%",
+      "value": 2.8,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "ELECTRONICS-T2-IMP",
+      "rank": 3,
+      "metricKey": "MetricPulseHealing",
+      "unit": "%",
+      "value": 3.2,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "ELECTRONICS-T2-IMP",
+      "rank": 4,
+      "metricKey": "MetricPulseHealing",
+      "unit": "%",
+      "value": 3.6,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "ELECTRONICS-T2-IMP",
+      "rank": 5,
+      "metricKey": "MetricPulseHealing",
+      "unit": "%",
+      "value": 4
     }
   ],
   "iconVariants": {

@@ -17,7 +17,7 @@ g.createPlanner=function(D,translate=(key)=>key){
   const pending=t.nodes.filter(n=>p[n.id]>0),bought={};let progress=true;
   while(pending.length&&progress){progress=false;for(let i=pending.length-1;i>=0;i--){const n=pending[i];
    if(n.parent){if(!bought[n.parent])continue;if(n.kind==='Way'&&t.nodes.filter(x=>x.id===n.parent||(x.parent===n.parent&&x.kind==='Enhancer')).reduce((a,x)=>a+(bought[x.id]||0),0)<11)continue;}
-   else if(s.caps[tree]<(n.kind==='Ultimate'?50:n.gate))continue;
+   else if(sum(bought)<(n.gate||0))continue;
    bought[n.id]=p[n.id];pending.splice(i,1);progress=true;
   }}
   return pending.map(n=>n.id);
@@ -46,9 +46,9 @@ g.createPlanner=function(D,translate=(key)=>key){
  }
  function change(s,tree,id,delta){const next=JSON.parse(JSON.stringify(s));const t=ts[tree],n=t?.nodes.find(x=>x.id===id);if(!n)return {error:fail('ErrUnknownSkill')};const p=next.points[tree]||={};p[id]=(p[id]||0)+delta;
   if(n.kind==='Way'&&delta>0)for(const x of t.nodes)if(x.kind==='Way'&&x.parent===n.parent&&x.id!==id)p[x.id]=0;
-  const previousCap=next.caps[tree],base=n.parent?t.nodes.find(x=>x.id===n.parent):n;
-  if(delta>0)next.caps[tree]=Math.max(previousCap,10,Math.ceil(sum(p)/5)*5,base.kind==='Ultimate'?50:Math.ceil((base.gate||0)/5)*5);
-  if(delta<0)next.caps[tree]=Math.max(10,Math.ceil(sum(p)/5)*5,...t.nodes.filter(x=>p[x.id]>0).map(x=>{const root=x.parent?t.nodes.find(y=>y.id===x.parent):x;return root.kind==='Ultimate'?50:Math.ceil((root.gate||0)/5)*5;}));
+  const previousCap=next.caps[tree];
+  if(delta>0)next.caps[tree]=Math.max(previousCap,10,Math.ceil(sum(p)/5)*5);
+  if(delta<0)next.caps[tree]=Math.max(10,Math.ceil(sum(p)/5)*5);
   let error=validate(next,true);if(!error&&delta>0){const before=invalidSkills(s,tree),after=invalidSkills(next,tree);if(after.includes(id)||after.some(x=>!before.includes(x)))error=fail('ErrSkillGate',{tree:t.name,skill:n.name});}return error?{error}:{state:next,badge:next.caps[tree]>previousCap?{kind:next.caps[tree]===50?'ultimate':'regular',from:previousCap,to:next.caps[tree]}:null};}
  function effectiveSkill(s,tree,id){
   const t=ts[tree],n=t?.nodes.find(x=>x.id===id);if(!n)return null;
@@ -64,6 +64,7 @@ g.createPlanner=function(D,translate=(key)=>key){
   return {params,values,impactRank,missingImpact:impactRank>0&&(n.effectiveEffectsMissing||values.some(v=>v.missing))};
  }
  function buildFilename(s){const clean=value=>String(value||'').normalize('NFC').replace(/[<>:"/\\|?*\u0000-\u001f\u007f]/g,'-').trim().replace(/[. ]+$/g,'').replace(/^-+|-+$/g,'');const character=clean(s.characterName)||fail('DefaultCharName'),family=clean(s.familyName);let name=family?family+'-'+character:character;if(/^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/i.test(name))name='_'+name;return name+'.json';}
- function parse(raw){raw=JSON.parse(JSON.stringify(raw));if(raw?.perks&&Object.hasOwn(raw.perks,'PERK-15')&&Number.isInteger(raw.perks['PERK-15'])&&raw.perks['PERK-15']>=0&&raw.perks['PERK-15']<=3)delete raw.perks['PERK-15'];const e=validate(raw,true);if(e)throw Error(e);return JSON.parse(JSON.stringify(raw));}
- return {invalidSkills,fresh,sum,earned,usage,requiredLevel,treeUsage,perkPoints,perkRequired,perkTotal,planLevel,validate,change,parse,buildFilename,effectiveSkill};
+ function adjustedRanks(raw){return D.trees.flatMap(t=>t.nodes.filter(n=>((n.id.endsWith('-P1')&&n.max===10&&['ASSAULTRIFLES','MACHINEGUNS','PISTOLS','REVOLVERS','RIFLES','SHOTGUNS','SUBMACHINEGUNS','AXES','HAMMERS','KNIVES','SWORDS'].includes(t.id))||n.id==='FIRSTAID-P3')&&Number.isInteger(raw?.points?.[t.id]?.[n.id])&&raw.points[t.id][n.id]>n.max&&raw.points[t.id][n.id]<=(n.id==='FIRSTAID-P3'?10:15)).map(n=>({tree:t.id,id:n.id,max:n.max})));}
+ function parse(raw){raw=JSON.parse(JSON.stringify(raw));for(const n of adjustedRanks(raw))raw.points[n.tree][n.id]=n.max;if(raw?.perks&&Object.hasOwn(raw.perks,'PERK-15')&&Number.isInteger(raw.perks['PERK-15'])&&raw.perks['PERK-15']>=0&&raw.perks['PERK-15']<=3)delete raw.perks['PERK-15'];const e=validate(raw,true);if(e)throw Error(e);return JSON.parse(JSON.stringify(raw));}
+ return {adjustedRanks,invalidSkills,fresh,sum,earned,usage,requiredLevel,treeUsage,perkPoints,perkRequired,perkTotal,planLevel,validate,change,parse,buildFilename,effectiveSkill};
 };})(globalThis);

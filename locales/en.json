@@ -4,7 +4,7 @@
   "label": "English",
   "texts": {
     "LabelLanguage": "Language",
-    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.14.8",
+    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.15.0",
     "TitleCharPlanner": "Character & Skill Planner",
     "HintTreeCount": "25 trees · weapons, professions, armor, and miscellaneous · offline",
     "LabelCharakterUndBadges": "Character and Badges",
@@ -65,10 +65,10 @@
     "HintOpenOffline": "To plan, download this HTML file and open it in a browser. If this text is not replaced, the preview is not executing JavaScript.",
     "TitleWeaponSpecials": "Weapon specials",
     "WeaponSpecialsSource": "Base values from German in-game tooltips, confirmed by the player on 27 October 2026 (0.7.0.0). Skill improvements are not included here. English descriptions are translations.",
-    "HintSkillInteractionDetail": "Left-click: +1 · Right-click: −1 · Clicking a higher-tier skill automatically increases the planned tree level and badge requirement. Ultimate requires tree level 50 with seven regular badges and one Ultimate Badge. Ways still require eleven invested branch points. Tree colors by minimum character level: White ≤20 · Blue ≤40 · Purple ≤60 · Gold >60 · Keyboard: Enter / Space +1, Minus / Delete −1. Skill information is shown on hover or focus.",
+    "HintSkillInteractionDetail": "Left-click: +1 · Right-click: −1 · Passives unlock at 0/10/20 spent tree points, actives at 0/10/25, and Ultimate at 45. Ways require eleven invested branch points. Further allocation automatically expands full point budgets using badges. Hold Ctrl for effect explanations.",
     "ReqWay": "11 points in skill",
     "ReqBase": "Base required",
-    "ReqGate": "Tree level {count}",
+    "ReqGate": "{count} spent points",
     "ReqStart": "From start",
     "SkillRankLabel": "{name}, Rank {rank} of {max}",
     "WarnSkillPrerequisites": "Prerequisites not met. This skill is unavailable in this plan. Restore the required points or remove the skill. Dependent enhancers and Ways also require valid prerequisites.",
@@ -121,15 +121,16 @@
     "SourceUserReadout": "Observed in game",
 
     "TitleSources": "Sources and rules",
-    "PatchDataStatus": "Data version: game patch 0.7.0.7. Melee ranges and attack arcs from 0.7.0.6 are included. Estimated intermediate ranks from earlier range-only patch notes are marked with ≈.",
+    "PatchDataStatus": "Data version: game patch 0.7.0.8. Unlocks use spent skill points. Rank progressions not fully specified in patch notes are marked as estimates with ≈.",
+    "RulePatchExtras": "Patch 0.7.0.8: Survival weapon damage per bonus level is 3/4/5/6/7%. Critical damage and headshot damage perks total 8/13/16%. Medical base application time is 1 s; medical base healing increases by 20%. Offensive equipment mods and food buffs have also changed. Mods (T1/T2/T3): Lethal critical damage 2/4/8%, Davidic weapon damage vs elites/bosses 4/8/16%, Predator vs non-elite animals 5/10/20%, Ruthless vs non-elite NPCs 4/8/16%, Homicidal vs players 3/6/12%. Food: weapon damage 5/10/20%, critical chance 3/6/12%.",
     "PatchCombatRules": "Game patch 0.7.0.0: damage bonuses add within the same keyword bucket and multiply between buckets. This planner does not calculate complete combat damage. Bleeding, fire and poison bypass shields. Accuracy affects spread and camera recoil; the old recoil stat has been removed. Weapon specials are separate: all shotguns have Scattershot (projectiles spread in a cone) and knockback against NPCs; swords have Riposte and Momentum. Skills based on active weapon DPS use the Character Menu value with the required weapon drawn, rather than the item tooltip DPS. Check buffs in the Character Menu.",
-    "RuleMeleeGeometry": "Since 0.7.0.6, melee weapons have a 90° attack cone. Normal melee skill attacks use a range of 3.5 m and a narrow 90° arc. Hurricane Blade and Berserker Spirit use a wide 180° arc; Bringing the Pain hits around you (360°). Curare Curse hits around you (360°) with melee weapons. Resurrection, No One Left Behind and Suppressive Fire have a 3.5 m range. Following the bugfix, Titan Turret benefits from +25% damage against Vulnerable targets.",
+    "RuleMeleeGeometry": "Since 0.7.0.6, melee weapons have a 90° attack cone. Normal melee skill attacks use a range of 3.5 m and a narrow 90° arc. Hurricane Blade and Berserker Spirit use a wide 180° arc; Bringing the Pain hits around you (360°). Curare Curse hits around you (360°) with melee weapons. Resurrection and Suppressive Fire have a 3.5 m range. Since 0.7.0.8, No One Left Behind affects party members within 8 m. Following the bugfix, Titan Turret benefits from +25% damage against Vulnerable targets.",
     "RuleBestWeaponDpsDetail": "Since 0.7.0.1, Titan Turret, Fungal Fallout, Battlefield Bulwark, Electric Field, Overcharge and Anarchist’s Revolution use the highest base DPS of the character’s weapons. Weapon-specific bonuses such as backstab, critical damage and weapon identity damage do not apply. This is a different reference from boosted active weapon DPS.",
     "SourcePlannerCredits": "Unofficial community planner for Persist Online. Based on Skill Planner 1.0 by Avalon [Westwood] (NA), 2026-05-05; current skill values from in-game tooltips and observations from October 2026. The game is in development and values may change.",
     "TitleCharacterBadges": "Character level and badges",
     "RuleBadgeProgression": "Starting at character level 10, each level grants one regular badge. At levels 45, 55, 65, 75, and 85, an Ultimate Badge is granted instead. Silver stars represent regular badges, gold stars represent Ultimate Badges. Each regular badge extends a tree by five levels from 10 to 45; an Ultimate Badge unlocks levels 46–50. Tree XP must be earned independently of character level.",
-    "NoteTreeLevelUnlock": "You don't have to spend points in a tree to unlock higher-tier skills. It is possible to level a tree to 50 without spending any skill points. Badges increase the tree level independently of point allocation. However, you must invest points in the respective skills to unlock Way switches and receive their bonuses.",
-    "RuleTierUnlockCounting": "Unlocks depend on tree level: T2 and its corresponding passive at 16, T3 and its corresponding passive at 31, and Ultimate at 50. No allocated skill points are required.",
+    "NoteTreeLevelUnlock": "Badges increase tree level and the available point budget. Since 0.7.0.8, higher tiers unlock through spent skill points. Ways still require eleven points invested in the relevant skill branch.",
+    "RuleTierUnlockCounting": "Unlocks count skill points already spent in the tree. Passives require 0 / 10 / 20 points, actives 0 / 10 / 25 points, and Ultimate 45 points. Raising the tree level alone does not meet these requirements.",
     "RuleLevelLock": "With 'Limit to character level' enabled, badge and perk spending is restricted to the selected character level. Without the lock, you can freely plan ahead; the required character level is displayed. A plan that already exceeds the limit must be reduced before enabling the lock or the character level must be increased.",
     "TitlePlanAndReset": "Planning and reset",
     "RulePlanAndReset": "Each tree level grants one skill point. Refunding skill points automatically reduces the planned tree level and badge requirement to the level needed by the remaining skills. You can also plan the tree level independently of point allocation using the selector at the skill tree. Since game patch 0.7.0.0, Amnesia Pills can also refund badges invested in the selected skill tree. Automatic reductions here describe planning, not the complete in-game reset process.",
@@ -199,6 +200,7 @@
     "MsgBuildLinkLoaded": "Build loaded from URL.",
     "MsgBuildLinkRejected": "Invalid or unsupported build link. Your existing build has been kept.",
     "ErrBuildLink": "Invalid or unsupported build link.",
+    "MsgBuildAdjusted": "Build loaded. Ranks above the new caps were reduced, returning those points to the available budget.",
 
     "TreeAssaultRifleName": "Assault Rifles",
 
@@ -206,7 +208,7 @@
     "SkillAssaultRifleP1Desc": "Increases damage while an assault rifle is active.",
 
     "SkillAssaultRifleP2Name": "Emergency Reload",
-    "SkillAssaultRifleP2Desc": "Increases reload speed while an assault rifle is active.",
+    "SkillAssaultRifleP2Desc": "Reduces reload time while the matching weapon is active.",
 
     "SkillAssaultRifleP3Name": "Regular Function Checks",
     "SkillAssaultRifleP3Desc": "Reduces durability loss when firing an active assault rifle.",
@@ -228,7 +230,7 @@
     "SkillAssaultRifleT1ImpactDesc": "Improves damage bonus.",
 
     "SkillAssaultRifleT1Way1Name": "Way of the Unfading",
-    "SkillAssaultRifleT1Way1Desc": "Extends the status effect by 2 s.",
+    "SkillAssaultRifleT1Way1Desc": "Extends the status effect by 3 s.",
 
     "SkillAssaultRifleT1Way2Name": "Way of the Berserker",
     "SkillAssaultRifleT1Way2Desc": "Additionally grants +25% damage.",
@@ -282,7 +284,7 @@
     "SkillMachineGunP1Desc": "Increases damage while a machine gun is active.",
 
     "SkillMachineGunP2Name": "Strategic Hand Positioning",
-    "SkillMachineGunP2Desc": "Increases reload speed while a machine gun is active.",
+    "SkillMachineGunP2Desc": "Reduces reload time while the matching weapon is active.",
 
     "SkillMachineGunP3Name": "Part Replacement",
     "SkillMachineGunP3Desc": "Reduces durability loss when firing an active machine gun.",
@@ -358,7 +360,7 @@
     "SkillPistolP1Desc": "Increases damage while a pistol is active.",
 
     "SkillPistolP2Name": "Rapid Mag Swap",
-    "SkillPistolP2Desc": "Increases reload speed while a pistol is active.",
+    "SkillPistolP2Desc": "Reduces reload time while the matching weapon is active.",
 
     "SkillPistolP3Name": "Thorough Inspection",
     "SkillPistolP3Desc": "Reduces durability loss when firing an active pistol.",
@@ -434,7 +436,7 @@
     "SkillRevolverP1Desc": "Increases damage while a revolver is active.",
 
     "SkillRevolverP2Name": "Nimble Touch",
-    "SkillRevolverP2Desc": "Increases reload speed while a revolver is active.",
+    "SkillRevolverP2Desc": "Reduces reload time while the matching weapon is active.",
 
     "SkillRevolverP3Name": "Field Repair",
     "SkillRevolverP3Desc": "Reduces durability loss when firing an active revolver.",
@@ -500,7 +502,7 @@
     "SkillRevolverT3Way2Desc": "Hits inflict Dazed for 3 s.",
 
     "SkillRevolverUltName": "Furious Fanning",
-    "SkillRevolverUltDesc": "On the next hit: instantly reloads if necessary, automatically fires until the magazine is empty, sets fire rate to 0.1 s between shots, increases damage based on rank, and applies Paralysis for 4 s. Instantly reloads again when the ability ends. The recoil stat was removed in 0.7.0.0; possible accuracy value changes have not yet been verified.",
+    "SkillRevolverUltDesc": "Fires 6 shots without consuming ammunition. Grants rank-based +50–130% weapon damage and +100% accuracy. After the skill, instantly reloads only if the magazine is empty. Hits apply Paralysis for 4 s.",
 
     "LabelTreeRevolverName": "Revolver",
 
@@ -510,7 +512,7 @@
     "SkillRifleP1Desc": "Increases damage while a rifle is active.",
 
     "SkillRifleP2Name": "Muscle Memory",
-    "SkillRifleP2Desc": "Increases reload speed while a rifle is active.",
+    "SkillRifleP2Desc": "Reduces reload time while the matching weapon is active.",
 
     "SkillRifleP3Name": "Proper Technique",
     "SkillRifleP3Desc": "Reduces durability loss when firing an active rifle.",
@@ -586,7 +588,7 @@
     "SkillShotgunP1Desc": "Increases damage while a shotgun is active.",
 
     "SkillShotgunP2Name": "Quick Fingers",
-    "SkillShotgunP2Desc": "Increases reload speed while a shotgun is active.",
+    "SkillShotgunP2Desc": "Reduces reload time while the matching weapon is active.",
 
     "SkillShotgunP3Name": "Barrel Cleaning",
     "SkillShotgunP3Desc": "Reduces durability loss when firing an active shotgun.",
@@ -662,7 +664,7 @@
     "SkillSubmachineGunP1Desc": "Increases damage while a submachine gun is active.",
 
     "SkillSubmachineGunP2Name": "Economic Movement",
-    "SkillSubmachineGunP2Desc": "Increases reload speed while a submachine gun is active.",
+    "SkillSubmachineGunP2Desc": "Reduces reload time while the matching weapon is active.",
 
     "SkillSubmachineGunP3Name": "Friction Point Lubrication",
     "SkillSubmachineGunP3Desc": "Reduces durability loss when firing an active submachine gun.",
@@ -1047,11 +1049,11 @@
     "SkillFishingP3Name": "Fisher’s Maintenance",
     "SkillFishingP3Desc": "Reduces fishing rod durability loss.",
 
-    "SkillFishingP4Name": "Skillful Swimming",
-    "SkillFishingP4Desc": "Increases swimming speed and dive duration.",
-
     "SkillFishingP5Name": "Rainproof",
-    "SkillFishingP5Desc": "Increases stamina regeneration during rain or storms while outdoors.",
+    "SkillFishingP5Desc": "Grants weapon damage while you suffer from at least two debuffs.",
+
+    "SkillFishingP4Name": "Skillful Swimming",
+    "SkillFishingP4Desc": "Increases swimming speed.",
 
     "SkillFishingT1Name": "Rotten Fish Slap",
     "SkillFishingT1Desc": "Melee ability with no direct damage. Applies Disgusted for 3 s, Dazed for 1 s, and Traumatized for 1 s. Base: 65 stamina, 50 s cooldown.",
@@ -1122,7 +1124,7 @@
     "SkillConstructionP2Desc": "When harvesting with shovels",
 
     "SkillConstructionP3Name": "Builder’s Maintenance",
-    "SkillConstructionP3Desc": "When harvesting with shovels",
+    "SkillConstructionP3Desc": "Permanently grants damage reduction rating.",
 
     "SkillConstructionP4Name": "Emergency Dash",
     "SkillConstructionP4Desc": "Enables a sprint; stamina cost and cooldown decrease with rank. No sprint duration or movement speed specified.",
@@ -1201,7 +1203,7 @@
     "SkillMiningP2Desc": "When harvesting with pickaxes",
 
     "SkillMiningP3Name": "Miner’s Maintenance",
-    "SkillMiningP3Desc": "When harvesting with pickaxes",
+    "SkillMiningP3Desc": "Permanently reduces skill stamina costs.",
 
     "SkillMiningP4Name": "Tunnel Rat",
     "SkillMiningP4Desc": "While crouching. The recoil stat was removed in 0.7.0.0; possible accuracy value changes have not yet been verified.",
@@ -1229,8 +1231,8 @@
     "SkillMiningT1WayGHOSTDesc": "Grants +30% dodge for 3 seconds. Dodge: chance to completely negate damage from all attacks except abilities.",
 
     "SkillMiningT2Name": "Glück Auf",
-    "SkillMiningT2Desc": "Removes all physical debuffs and heals 25% of missing HP.",
-    "SkillMiningT2EffectiveDesc": "Removes all physical debuffs and heals {effect0}% of missing HP.",
+    "SkillMiningT2Desc": "Requires an active physical debuff. Removes all physical debuffs and heals 20% of missing HP.",
+    "SkillMiningT2EffectiveDesc": "Requires an active physical debuff. Removes all physical debuffs and heals {effect0}% of missing HP.",
 
     "SkillMiningT2CooldownName": "Cooldown Enhancer",
     "SkillMiningT2CooldownDesc": "",
@@ -1289,8 +1291,8 @@
     "SkillBotanyP5Desc": "Increased chance for your own buffs and status effects to gain +20% duration when applied. Rank increases the chance, not the duration bonus itself.",
 
     "SkillBotanyT1Name": "Inner Focus",
-    "SkillBotanyT1Desc": "Blocks the next incoming mental debuff for an initial 15 s. The effect ends once a mental debuff has been blocked.",
-    "SkillBotanyT1EffectiveDesc": "Blocks the next incoming mental debuff for an initial {effect0} s. The effect ends once a mental debuff has been blocked.",
+    "SkillBotanyT1Desc": "Blocks two mental debuffs for 15 s.",
+    "SkillBotanyT1EffectiveDesc": "Blocks two mental debuffs for {effect0} s.",
 
     "SkillBotanyT1CooldownName": "Cooldown Enhancer",
     "SkillBotanyT1CooldownDesc": "",
@@ -1302,10 +1304,10 @@
     "SkillBotanyT1ImpactDesc": "",
 
     "SkillBotanyT1WayUNFADINGName": "Way of the Unfading",
-    "SkillBotanyT1WayUNFADINGDesc": "+20 seconds status effect duration.",
+    "SkillBotanyT1WayUNFADINGDesc": "Extends the status effect by 40 s.",
 
-    "SkillBotanyT1WaySTOICName": "Way of the Stoic",
-    "SkillBotanyT1WaySTOICDesc": "Blocks one additional mental debuff.",
+    "SkillBotanyT1WaySTOICName": "Way of the Unshaken",
+    "SkillBotanyT1WaySTOICDesc": "Blocks two additional mental debuffs.",
 
     "SkillBotanyT2Name": "Blinding Powder",
     "SkillBotanyT2Desc": "Deals no damage; all targets in range are Blinded (3 s).",
@@ -1362,7 +1364,7 @@
     "SkillThieveryP3Desc": "Reduces durability loss when harvesting with lockpicks.",
 
     "SkillThieveryP4Name": "Cat-like Agility",
-    "SkillThieveryP4Desc": "Increases climbing speed and jump height.",
+    "SkillThieveryP4Desc": "Increases jump height. Grants Haste for 10 s after harvesting with any tool.",
 
     "SkillThieveryP5Name": "Steady Hands",
     "SkillThieveryP5Desc": "Requires an active ranged weapon. Increases shooting accuracy.",
@@ -1438,7 +1440,7 @@
     "SkillElectronicsP2Desc": "Increases gathering speed when harvesting with screwdrivers.",
 
     "SkillElectronicsP3Name": "Electrician's Maintenance",
-    "SkillElectronicsP3Desc": "Reduces durability loss when harvesting with screwdrivers.",
+    "SkillElectronicsP3Desc": "When your HP drops below 25%, gain a shield based on maximum HP for 10 s. Can trigger once every 60 s.",
 
     "SkillElectronicsP4Name": "Electric Field",
     "SkillElectronicsP4Desc": "When hit by a melee attack, you deal damage based on your best base weapon DPS to the attacker. This damage cannot be dodged or reduced. Can trigger at most once every 5 s. Since 0.7.0.1, damage uses the highest base DPS across primary and secondary weapons; weapon-specific bonuses such as backstab, critical damage and weapon identity damage do not apply.",
@@ -1466,8 +1468,8 @@
     "SkillElectronicsT1Way2Desc": "Additionally +50% active weapon DPS.",
 
     "SkillElectronicsT2Name": "MedPulse Unit",
-    "SkillElectronicsT2Desc": "Creates a MedPulse Unit. Every second, a pulse heals you and group or guild members within 5 m for an initial 2.5% of maximum HP. The unit has 10% of your maximum HP and disappears after 10 s. Base cost: 75 stamina; base cooldown: 180 s.",
-    "SkillElectronicsT2EffectiveDesc": "Creates a MedPulse Unit. Every second, a pulse heals you and group or guild members within 5 m for an initial {effect0}% of maximum HP. The unit has 10% of your maximum HP and disappears after 10 s. Base cost: 75 stamina; base cooldown: 180 s.",
+    "SkillElectronicsT2Desc": "Creates a MedPulse Unit. Every second, a pulse heals you and group and guild members within 8 m for 2% maximum HP. The unit has 10% of your maximum HP and disappears after 10 s.",
+    "SkillElectronicsT2EffectiveDesc": "Creates a MedPulse Unit. Every second, a pulse heals you and group and guild members within 8 m for {effect0}% maximum HP. The unit has 10% of your maximum HP and disappears after 10 s.",
 
     "SkillElectronicsT2CooldownName": "Cooldown Enhancer",
     "SkillElectronicsT2CooldownDesc": "Improves cooldown.",
@@ -1482,7 +1484,7 @@
     "SkillElectronicsT2Way1Desc": "Extends the MedPulse Unit's lifetime by 10 s (base 10 s, total 20 s).",
 
     "SkillElectronicsT2Way2Name": "Way of the Nurturer",
-    "SkillElectronicsT2Way2Desc": "If destroyed by an enemy, the unit heals 25% maximum HP of all group and guild members within 5 m, including yourself.",
+    "SkillElectronicsT2Way2Desc": "When the unit disappears, it heals you and group and guild members within 8 m for 20% maximum HP.",
 
     "SkillElectronicsT3Name": "Thermal Imaging Camera",
     "SkillElectronicsT3Desc": "Grants a status effect for 20 s: players and non-player targets in the area are marked and easier to see, even through walls, cover, or obstacles.",
@@ -1517,10 +1519,10 @@
     "SkillWoodworkingP2Desc": "Increases gathering speed when harvesting with axes.",
 
     "SkillWoodworkingP3Name": "Lumberjack’s Maintenance",
-    "SkillWoodworkingP3Desc": "Reduces durability loss when harvesting with axes.",
+    "SkillWoodworkingP3Desc": "Permanently grants critical chance against animals and mutants.",
 
     "SkillWoodworkingP4Name": "Under Open Skies",
-    "SkillWoodworkingP4Desc": "Increases stamina regeneration while outdoors.",
+    "SkillWoodworkingP4Desc": "Grants evasion rating outside buildings.",
 
     "SkillWoodworkingP5Name": "Gymnastics",
     "SkillWoodworkingP5Desc": "Increases the dodge rating bonus.",
@@ -1596,10 +1598,10 @@
     "SkillHuntingP2Desc": "Increases gathering speed when harvesting with knives.",
 
     "SkillHuntingP3Name": "Ranger’s Maintenance",
-    "SkillHuntingP3Desc": "Reduces durability loss when harvesting with knives.",
+    "SkillHuntingP3Desc": "Permanently grants evasion rating against animals and mutants.",
 
-    "SkillHuntingP4Name": "Animal Anatomy",
-    "SkillHuntingP4Desc": "Increases critical damage against animals.",
+    "SkillHuntingP4Name": "Creature Anatomy",
+    "SkillHuntingP4Desc": "Increases critical damage against animals and mutants.",
 
     "SkillHuntingP5Name": "Stalking Your Prey",
     "SkillHuntingP5Desc": "Requires an active ranged weapon and a position outside the target's line of sight. Increases critical hit chance and critical damage.",
@@ -1675,7 +1677,7 @@
     "SkillMechanicsP2Desc": "Increases gathering speed when harvesting with wrenches.",
 
     "SkillMechanicsP3Name": "Mechanic’s Maintenance",
-    "SkillMechanicsP3Desc": "Reduces durability loss when harvesting with wrenches.",
+    "SkillMechanicsP3Desc": "Permanently reduces skill cooldowns.",
 
     "SkillMechanicsP4Name": "Resolute Resilience",
     "SkillMechanicsP4Desc": "Increases resistance. The exact calculation of this value is not explained in the displayed tooltip.",
@@ -1754,10 +1756,10 @@
     "SkillStreetSmartsP2Desc": "Increases gathering speed when harvesting with crowbars.",
 
     "SkillStreetSmartsP3Name": "Urban Outcast’s Maintenance",
-    "SkillStreetSmartsP3Desc": "Reduces durability loss when harvesting with crowbars.",
+    "SkillStreetSmartsP3Desc": "While below 25% HP, hits apply Distracted for 4 s. Trigger cooldown depends on rank.",
 
     "SkillStreetSmartsP4Name": "Taking Shelter",
-    "SkillStreetSmartsP4Desc": "Increases stamina regeneration while inside buildings.",
+    "SkillStreetSmartsP4Desc": "Grants increased stamina regeneration while below 25% HP.",
 
     "SkillStreetSmartsP5Name": "Inner Vandal",
     "SkillStreetSmartsP5Desc": "If more than 10 s have passed since the last ability used: reduces stamina cost and cooldown of the next ability used.",
@@ -1864,8 +1866,8 @@
     "SkillFlexibleArmorT1Way2Desc": "+5% damage.",
 
     "SkillFlexibleArmorT2Name": "Negating Ward",
-    "SkillFlexibleArmorT2Desc": "Blocks the next incoming mental or physical debuff. The base duration depends on the number of flexible pieces worn. After one block, the barrier is consumed.",
-    "SkillFlexibleArmorT2EffectiveDesc": "Blocks the next incoming mental or physical debuff. The base duration depends on the number of flexible pieces worn. After one block, the barrier is consumed. Status effect duration: {effect0} s.",
+    "SkillFlexibleArmorT2Desc": "Blocks the next mental or physical debuff. Base duration depends on flexible armor pieces worn. The barrier is consumed after one block. Stamina is refunded if no debuff was blocked.",
+    "SkillFlexibleArmorT2EffectiveDesc": "Blocks the next mental or physical debuff. Base duration depends on flexible armor pieces worn. The barrier is consumed after one block. Stamina is refunded if no debuff was blocked.",
 
     "SkillFlexibleArmorT2CooldownName": "Cooldown Enhancer",
     "SkillFlexibleArmorT2CooldownDesc": "Improves cooldown.",
@@ -1946,8 +1948,8 @@
     "SkillSturdyArmorT1Way2Desc": "Stamina cost is refunded after using the ability.",
 
     "SkillSturdyArmorT2Name": "Snap Out Of It!",
-    "SkillSturdyArmorT2Desc": "Grants a status effect with −50% duration of mental and physical debuffs. Base duration depends on the number of sturdy armor pieces worn according to the table.",
-    "SkillSturdyArmorT2EffectiveDesc": "Grants a status effect with −50% duration of mental and physical debuffs. Base duration depends on the number of sturdy armor pieces worn according to the table. Increased status effect duration according to tooltip: {effect0} s.",
+    "SkillSturdyArmorT2Desc": "Reduces physical, mental and elemental debuff duration by 50%. Base duration depends on sturdy armor pieces worn. Stamina is refunded if the effect did not trigger.",
+    "SkillSturdyArmorT2EffectiveDesc": "Reduces physical, mental and elemental debuff duration by 50%. Base duration depends on sturdy armor pieces worn. Stamina is refunded if the effect did not trigger.",
 
     "SkillSturdyArmorT2CooldownName": "Cooldown Enhancer",
     "SkillSturdyArmorT2CooldownDesc": "Improves cooldown.",
@@ -1959,10 +1961,10 @@
     "SkillSturdyArmorT2ImpactDesc": "Improves increased status effect duration according to tooltip.",
 
     "SkillSturdyArmorT2Way1Name": "Way of the Colossus",
-    "SkillSturdyArmorT2Way1Desc": "Additionally −25% duration of physical debuffs.",
+    "SkillSturdyArmorT2Way1Desc": "Additionally reduces physical and elemental debuff duration by 25%.",
 
     "SkillSturdyArmorT2Way2Name": "Way of the Unshaken",
-    "SkillSturdyArmorT2Way2Desc": "Additionally −25% duration of mental debuffs.",
+    "SkillSturdyArmorT2Way2Desc": "Additionally reduces mental and elemental debuff duration by 25%.",
 
     "SkillSturdyArmorT3Name": "Reverse Gambit",
     "SkillSturdyArmorT3Desc": "Grants +10% damage reduction and +100% stamina regeneration. Base duration depends on the number of sturdy armor pieces worn according to the table. Afterwards, a follow-up effect applies −20% damage reduction; displayed follow-up duration with seven pieces: 13 s.",
@@ -2000,7 +2002,7 @@
     "SkillEnduranceP3Desc": "Increases the height you can fall without taking damage.",
 
     "SkillEnduranceP4Name": "Plyometrics",
-    "SkillEnduranceP4Desc": "Reduces stamina costs while sprinting or jumping.",
+    "SkillEnduranceP4Desc": "Reduces stamina costs while sprinting.",
 
     "SkillEnduranceT1Name": "Marathon Lungs",
     "SkillEnduranceT1Desc": "Grants a status effect for an initial 8 s: sprinting costs no stamina. Base cost: 20 stamina; base cooldown: 35 s.",
@@ -2068,17 +2070,20 @@
     "SkillFirstAidP1Desc": "Increases healing from medical consumables.",
 
     "SkillFirstAidP2Name": "First Responder",
-    "SkillFirstAidP2Desc": "Increases the application speed of medical consumables.",
+    "SkillFirstAidP2Desc": "Reduces the application time of medical consumables. Their base application time is 1 s.",
 
     "SkillFirstAidP3Name": "Trained Body",
     "SkillFirstAidP3Desc": "Increases maximum HP.",
+
+    "SkillFirstAidP5Name": "What Doesn’t Kill You",
+    "SkillFirstAidP5Desc": "Heals 1–5% of maximum HP when a debuff ends. Removing a debuff with a skill does not trigger the healing.",
 
     "SkillFirstAidP4Name": "Field Routine",
     "SkillFirstAidP4Desc": "Chance to double the effect of medical consumables.",
 
     "SkillFirstAidT1Name": "Focus Serum",
-    "SkillFirstAidT1Desc": "Grants a 5% chance to block debuffs for 30 s.",
-    "SkillFirstAidT1EffectiveDesc": "Grants a {effect0}% chance to block debuffs for 30 s.",
+    "SkillFirstAidT1Desc": "Grants a 5% chance to block debuffs for 45 s.",
+    "SkillFirstAidT1EffectiveDesc": "Grants a {effect0}% chance to block debuffs for 45 s.",
 
     "SkillFirstAidT1CooldownName": "Cooldown Enhancer",
     "SkillFirstAidT1CooldownDesc": "Improves cooldown.",
@@ -2090,14 +2095,14 @@
     "SkillFirstAidT1ImpactDesc": "Improves debuff block chance.",
 
     "SkillFirstAidT1Way1Name": "Way of the Painbearer",
-    "SkillFirstAidT1Way1Desc": "When a debuff is blocked, 10% of maximum HP is restored.",
+    "SkillFirstAidT1Way1Desc": "Blocking a debuff heals 10% of your missing HP.",
 
     "SkillFirstAidT1Way2Name": "Way of the Relentless",
     "SkillFirstAidT1Way2Desc": "When a debuff is blocked, 10 stamina is restored.",
 
     "SkillFirstAidT2Name": "Give’em Hell",
-    "SkillFirstAidT2Desc": "Grants you and group members +5% damage for 20 s.",
-    "SkillFirstAidT2EffectiveDesc": "Grants you and group members +{effect0}% damage for 20 s.",
+    "SkillFirstAidT2Desc": "Grants you and group members +10% weapon damage for 10 s.",
+    "SkillFirstAidT2EffectiveDesc": "Grants you and group members +{effect0}% weapon damage for 10 s.",
 
     "SkillFirstAidT2CooldownName": "Cooldown Enhancer",
     "SkillFirstAidT2CooldownDesc": "Improves cooldown.",
@@ -2109,14 +2114,14 @@
     "SkillFirstAidT2ImpactDesc": "Improves damage bonus.",
 
     "SkillFirstAidT2Way1Name": "Way of the Unfading",
-    "SkillFirstAidT2Way1Desc": "Extends the status effect by 15 s.",
+    "SkillFirstAidT2Way1Desc": "Extends the status effect by 5 s.",
 
-    "SkillFirstAidT2Way2Name": "Way of the Hunter",
-    "SkillFirstAidT2Way2Desc": "Additionally grants +10% critical hit chance.",
+    "SkillFirstAidT2Way2Name": "Way of the Nurturer",
+    "SkillFirstAidT2Way2Desc": "Additionally grants you and group members +2% regeneration.",
 
     "SkillFirstAidT3Name": "No One Left Behind",
-    "SkillFirstAidT3Desc": "Removes all physical debuffs, heals 20% of maximum HP, and grants +5% regeneration for 10 s. The tooltip does not explain the calculation basis of the regeneration.",
-    "SkillFirstAidT3EffectiveDesc": "Removes all physical debuffs, heals {effect0}% of maximum HP, and grants +5% regeneration for 10 s. The tooltip does not explain the calculation basis of the regeneration.",
+    "SkillFirstAidT3Desc": "Grants you and group members within 8 m a shield equal to 10% maximum HP for 6 s. Grants +5% regeneration while the shield is active.",
+    "SkillFirstAidT3EffectiveDesc": "Grants you and group members within 8 m a shield equal to {effect0}% maximum HP for 6 s. Grants +5% regeneration while the shield is active.",
 
     "SkillFirstAidT3CooldownName": "Cooldown Enhancer",
     "SkillFirstAidT3CooldownDesc": "Improves cooldown.",
@@ -2125,13 +2130,13 @@
     "SkillFirstAidT3StaminaDesc": "Improves stamina cost.",
 
     "SkillFirstAidT3ImpactName": "Impact Enhancer",
-    "SkillFirstAidT3ImpactDesc": "Improves healing based on maximum HP.",
+    "SkillFirstAidT3ImpactDesc": "Increases the shield as a share of maximum HP.",
 
-    "SkillFirstAidT3Way1Name": "Way of the Benevolent",
-    "SkillFirstAidT3Way1Desc": "The skill also affects all group members.",
+    "SkillFirstAidT3Way1Name": "Way of the Physician",
+    "SkillFirstAidT3Way1Desc": "Removes physical and elemental debuffs from you and group members within 8 m.",
 
-    "SkillFirstAidT3Way2Name": "Way of the Unshaken",
-    "SkillFirstAidT3Way2Desc": "Also removes all mental debuffs. Can be used even while affected by debuffs that would normally prevent skill use.",
+    "SkillFirstAidT3Way2Name": "Way of the Consoler",
+    "SkillFirstAidT3Way2Desc": "Removes mental and elemental debuffs from you and group members within 8 m. Usable while skills are locked.",
 
     "SkillFirstAidUltName": "Resurrection",
     "SkillFirstAidUltDesc": "Revives a dead player within 3.5 m who does not have the Revived status effect. Restores HP and stamina proportionally to their respective maximum values and grants the target the non-removable Revived status for 300 s.",
@@ -2188,6 +2193,7 @@
     "MetricConfusedDuration": "Confused duration",
     "MetricCooldown": "Cooldown",
     "MetricCooldownReduction": "Reduced cooldown",
+    "MetricCreatureCritDamage": "Critical damage vs animals and mutants",
     "MetricCrippleDuration": "Crippled duration",
     "MetricCrippled": "Crippled",
     "MetricCrippledDuration": "Crippled duration",
@@ -2239,6 +2245,7 @@
     "MetricLifetime": "Lifetime",
     "MetricMaxHp": "Maximum HP",
     "MetricMaxHpHealing": "Healing based on maximum HP",
+    "MetricMedicalUseTimeReduction": "Medical application time reduction",
     "MetricMentalDebuffBlockChance": "Chance to block mental debuffs",
     "MetricMissingHpHealing": "Healing based on missing HP",
     "MetricMoveSpeed": "Moving Speed",
@@ -2255,6 +2262,7 @@
     "MetricReductionRatingPerStack": "Damage reduction value per stack",
     "MetricRegeneration": "Regeneration",
     "MetricReloadSpeed": "Reload speed",
+    "MetricReloadTimeReduction": "Reload time reduction",
     "MetricResistance": "Resistance",
     "MetricRiposteDamage": "Riposte damage",
     "MetricRootChance": "Chance to inflict Paralysis",
@@ -2262,9 +2270,12 @@
     "MetricShieldBreakDamage": "Damage bonus after enemy shield break",
     "MetricShieldHpRatio": "Shield based on own maximum HP",
     "MetricShootingAccuracy": "Shooting accuracy",
+    "MetricSkillCooldownPercent": "Skill cooldown reduction",
     "MetricSkillCooldownReduction": "Cooldown reduction for active abilities",
+    "MetricSkillStaminaReduction": "Skill stamina cost reduction",
     "MetricSprintJumpCostReduction": "Reduced stamina cost while sprinting or jumping",
     "MetricSprintStaminaCost": "Stamina regeneration while sprinting",
+    "MetricSprintStaminaReduction": "Sprint stamina cost reduction",
     "MetricStaminaCost": "Stamina cost",
     "MetricStaminaCostReduction": "Reduced stamina cost",
     "MetricStaminaRegen": "Stamina regeneration",
@@ -2273,6 +2284,7 @@
     "MetricSwimSpeed": "Swimming speed",
     "MetricTooltipEffectDuration": "Increased status effect duration according to tooltip",
     "MetricTraumatizedDuration": "Traumatized duration",
+    "MetricTriggerCooldown": "Trigger cooldown",
     "MetricTurretDps": "Turret DPS based on best base weapon DPS",
     "MetricUnseenCritDamage": "Critical damage outside line of sight",
     "MetricUseSpeed": "Application speed",
@@ -2431,6 +2443,7 @@
     "PlanRequiredLevel": "Required character level: {level}",
     "PlanTooManyUltimates": "The plan requires more than five Ultimate badges; confirmed awards are at 45, 55, 65, 75 and 85.",
     "SourceSharedBaseValues": "Shared base values of active skills",
+    "StatusPatchConfirmed": "Confirmed by patch 0.7.0.8",
     "TitleKnownIssues": "Known issues",
     "TitlePlanner": "Persist Online – Character & Skill Planner",
     "TreeConfusedDesc": "Prevents the use of active abilities.",
@@ -2508,7 +2521,7 @@
       "id": "ui.messages",
       "title": "Feedback and errors",
       "firstKey": "DefaultCharName",
-      "lastKey": "ErrBuildLink"
+      "lastKey": "MsgBuildAdjusted"
     },
     {
       "id": "tree.ASSAULTRIFLES",

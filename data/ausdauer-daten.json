@@ -7,10 +7,6 @@
     {
       "id": "ENDURANCE-P1",
       "nameKey": "SkillEnduranceP1Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 15,
       "effectKey": "SkillEnduranceP1Desc",
       "metrics": [
         {
@@ -35,15 +31,18 @@
             45
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillEnduranceP1Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 15,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "ENDURANCE-P2",
       "nameKey": "SkillEnduranceP2Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 5,
       "effectKey": "SkillEnduranceP2Desc",
       "metrics": [
         {
@@ -57,17 +56,20 @@
             20
           ]
         }
-      ]
-    },
-    {
-      "id": "ENDURANCE-P3",
-      "nameKey": "SkillEnduranceP3Name",
+      ],
+      "descriptionKey": "SkillEnduranceP2Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 0,
+      "parent": null
+    },
+    {
+      "id": "ENDURANCE-P3",
+      "nameKey": "SkillEnduranceP3Name",
       "effectKey": "SkillEnduranceP3Desc",
-      "unlockDisplayed": 16,
+      "unlockDisplayed": 10,
       "metrics": [
         {
           "metricKey": "MetricSafeFallHeight",
@@ -80,38 +82,44 @@
             100
           ]
         }
-      ]
-    },
-    {
-      "id": "ENDURANCE-P4",
-      "nameKey": "SkillEnduranceP4Name",
+      ],
+      "descriptionKey": "SkillEnduranceP3Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 10,
+      "parent": null
+    },
+    {
+      "id": "ENDURANCE-P4",
+      "nameKey": "SkillEnduranceP4Name",
       "effectKey": "SkillEnduranceP4Desc",
-      "unlockDisplayed": 31,
+      "unlockDisplayed": 20,
       "metrics": [
         {
-          "metricKey": "MetricSprintJumpCostReduction",
+          "metricKey": "MetricSprintStaminaReduction",
           "unit": "%",
           "values": [
-            5,
-            10,
-            15,
-            20,
-            25
+            8,
+            16,
+            24,
+            32,
+            40
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillEnduranceP4Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 5,
+      "gate": 20,
+      "parent": null
     },
     {
       "id": "ENDURANCE-T1",
       "nameKey": "SkillEnduranceT1Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T1",
-      "max": 1,
       "effectKey": "SkillEnduranceT1Desc",
       "baseStaminaCost": 20,
       "baseCooldownSeconds": 35,
@@ -123,15 +131,17 @@
         "stamina": 0,
         "impact": 2
       },
-      "descriptionKey": "SkillEnduranceT1Desc"
+      "descriptionKey": "SkillEnduranceT1Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T1",
+      "max": 1,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "ENDURANCE-T1-CD",
       "nameKey": "SkillEnduranceT1CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T1",
-      "max": 5,
       "effectKey": "SkillEnduranceT1CooldownDesc",
       "metrics": [
         {
@@ -145,15 +155,18 @@
             10
           ]
         }
-      ]
-    },
-    {
-      "id": "ENDURANCE-T1-STA",
-      "nameKey": "SkillEnduranceT1StaminaName",
+      ],
+      "descriptionKey": "SkillEnduranceT1CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "ENDURANCE-T1"
+    },
+    {
+      "id": "ENDURANCE-T1-STA",
+      "nameKey": "SkillEnduranceT1StaminaName",
       "effectKey": "SkillEnduranceT1StaminaDesc",
       "metrics": [
         {
@@ -168,15 +181,18 @@
             0
           ]
         }
-      ]
-    },
-    {
-      "id": "ENDURANCE-T1-IMP",
-      "nameKey": "SkillEnduranceT1ImpactName",
+      ],
+      "descriptionKey": "SkillEnduranceT1StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "ENDURANCE-T1"
+    },
+    {
+      "id": "ENDURANCE-T1-IMP",
+      "nameKey": "SkillEnduranceT1ImpactName",
       "effectKey": "SkillEnduranceT1ImpactDesc",
       "metrics": [
         {
@@ -190,49 +206,61 @@
             13
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillEnduranceT1ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T1",
+      "max": 5,
+      "gate": 1,
+      "parent": "ENDURANCE-T1"
     },
     {
       "id": "ENDURANCE-T1-WAY-1",
       "nameKey": "SkillEnduranceT1Way1Name",
+      "effectKey": "SkillEnduranceT1Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillEnduranceT1Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillEnduranceT1Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "ENDURANCE-T1"
     },
     {
       "id": "ENDURANCE-T1-WAY-2",
       "nameKey": "SkillEnduranceT1Way2Name",
+      "effectKey": "SkillEnduranceT1Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillEnduranceT1Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillEnduranceT1Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "ENDURANCE-T1"
     },
     {
       "id": "ENDURANCE-T2",
       "nameKey": "SkillEnduranceT2Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T2",
-      "max": 1,
       "effectKey": "SkillEnduranceT2Desc",
       "baseStaminaCost": 50,
       "baseCooldownSeconds": 390,
       "radiusMeters": 20,
       "buffDurationSeconds": 5,
-      "unlockDisplayed": 16
+      "unlockDisplayed": 10,
+      "descriptionKey": "SkillEnduranceT2Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T2",
+      "max": 1,
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "ENDURANCE-T2-CD",
       "nameKey": "SkillEnduranceT2CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T2",
-      "max": 5,
       "effectKey": "SkillEnduranceT2CooldownDesc",
       "metrics": [
         {
@@ -246,15 +274,18 @@
             90
           ]
         }
-      ]
-    },
-    {
-      "id": "ENDURANCE-T2-STA",
-      "nameKey": "SkillEnduranceT2StaminaName",
+      ],
+      "descriptionKey": "SkillEnduranceT2CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "ENDURANCE-T2"
+    },
+    {
+      "id": "ENDURANCE-T2-STA",
+      "nameKey": "SkillEnduranceT2StaminaName",
       "effectKey": "SkillEnduranceT2StaminaDesc",
       "metrics": [
         {
@@ -269,15 +300,18 @@
             25
           ]
         }
-      ]
-    },
-    {
-      "id": "ENDURANCE-T2-IMP",
-      "nameKey": "SkillEnduranceT2ImpactName",
+      ],
+      "descriptionKey": "SkillEnduranceT2StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "ENDURANCE-T2"
+    },
+    {
+      "id": "ENDURANCE-T2-IMP",
+      "nameKey": "SkillEnduranceT2ImpactName",
       "effectKey": "SkillEnduranceT2ImpactDesc",
       "metrics": [
         {
@@ -291,50 +325,62 @@
             10
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillEnduranceT2ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T2",
+      "max": 5,
+      "gate": 1,
+      "parent": "ENDURANCE-T2"
     },
     {
       "id": "ENDURANCE-T2-WAY-1",
       "nameKey": "SkillEnduranceT2Way1Name",
+      "effectKey": "SkillEnduranceT2Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillEnduranceT2Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillEnduranceT2Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "ENDURANCE-T2"
     },
     {
       "id": "ENDURANCE-T2-WAY-2",
       "nameKey": "SkillEnduranceT2Way2Name",
+      "effectKey": "SkillEnduranceT2Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillEnduranceT2Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillEnduranceT2Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "ENDURANCE-T2"
     },
     {
       "id": "ENDURANCE-T3",
       "nameKey": "SkillEnduranceT3Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T3",
-      "max": 1,
       "effectKey": "SkillEnduranceT3Desc",
       "baseStaminaCost": 25,
       "baseCooldownSeconds": 900,
       "buffDurationSeconds": 5,
       "maxStaminaBonus": 50,
       "staminaGranted": 50,
-      "unlockDisplayed": 31
+      "unlockDisplayed": 25,
+      "descriptionKey": "SkillEnduranceT3Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T3",
+      "max": 1,
+      "gate": 25,
+      "parent": null
     },
     {
       "id": "ENDURANCE-T3-CD",
       "nameKey": "SkillEnduranceT3CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T3",
-      "max": 5,
       "effectKey": "SkillEnduranceT3CooldownDesc",
       "metrics": [
         {
@@ -348,15 +394,18 @@
             300
           ]
         }
-      ]
-    },
-    {
-      "id": "ENDURANCE-T3-STA",
-      "nameKey": "SkillEnduranceT3StaminaName",
+      ],
+      "descriptionKey": "SkillEnduranceT3CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "ENDURANCE-T3"
+    },
+    {
+      "id": "ENDURANCE-T3-STA",
+      "nameKey": "SkillEnduranceT3StaminaName",
       "effectKey": "SkillEnduranceT3StaminaDesc",
       "metrics": [
         {
@@ -371,15 +420,18 @@
             0
           ]
         }
-      ]
-    },
-    {
-      "id": "ENDURANCE-T3-IMP",
-      "nameKey": "SkillEnduranceT3ImpactName",
+      ],
+      "descriptionKey": "SkillEnduranceT3StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "ENDURANCE-T3"
+    },
+    {
+      "id": "ENDURANCE-T3-IMP",
+      "nameKey": "SkillEnduranceT3ImpactName",
       "effectKey": "SkillEnduranceT3ImpactDesc",
       "metrics": [
         {
@@ -406,38 +458,47 @@
             100
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillEnduranceT3ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T3",
+      "max": 5,
+      "gate": 1,
+      "parent": "ENDURANCE-T3"
     },
     {
       "id": "ENDURANCE-T3-WAY-1",
       "nameKey": "SkillEnduranceT3Way1Name",
+      "effectKey": "SkillEnduranceT3Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillEnduranceT3Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillEnduranceT3Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "ENDURANCE-T3"
     },
     {
       "id": "ENDURANCE-T3-WAY-2",
       "nameKey": "SkillEnduranceT3Way2Name",
+      "effectKey": "SkillEnduranceT3Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillEnduranceT3Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillEnduranceT3Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "ENDURANCE-T3"
     },
     {
       "id": "ENDURANCE-ULT",
       "nameKey": "SkillEnduranceUltName",
-      "kind": "Ultimate",
-      "kindKey": "KindUltimate",
-      "tier": "ULT",
-      "max": 5,
       "effectKey": "SkillEnduranceUltDesc",
       "cannotBeNeutralized": true,
-      "unlockDisplayed": 46,
+      "unlockDisplayed": 45,
       "metrics": [
         {
           "metricKey": "MetricStaminaCost",
@@ -484,7 +545,14 @@
             50
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillEnduranceUltDesc",
+      "kind": "Ultimate",
+      "kindKey": "KindUltimate",
+      "tier": "ULT",
+      "max": 5,
+      "gate": 45,
+      "parent": null
     }
   ],
   "levels": [
@@ -676,41 +744,6 @@
       "rank": 5,
       "metricKey": "MetricSafeFallHeight",
       "value": 100,
-      "unit": "%"
-    },
-    {
-      "skillId": "ENDURANCE-P4",
-      "rank": 1,
-      "metricKey": "MetricSprintJumpCostReduction",
-      "value": 5,
-      "unit": "%"
-    },
-    {
-      "skillId": "ENDURANCE-P4",
-      "rank": 2,
-      "metricKey": "MetricSprintJumpCostReduction",
-      "value": 10,
-      "unit": "%"
-    },
-    {
-      "skillId": "ENDURANCE-P4",
-      "rank": 3,
-      "metricKey": "MetricSprintJumpCostReduction",
-      "value": 15,
-      "unit": "%"
-    },
-    {
-      "skillId": "ENDURANCE-P4",
-      "rank": 4,
-      "metricKey": "MetricSprintJumpCostReduction",
-      "value": 20,
-      "unit": "%"
-    },
-    {
-      "skillId": "ENDURANCE-P4",
-      "rank": 5,
-      "metricKey": "MetricSprintJumpCostReduction",
-      "value": 25,
       "unit": "%"
     },
     {
@@ -1232,6 +1265,41 @@
       "metricKey": "MetricRegeneration",
       "value": 50,
       "unit": "%"
+    },
+    {
+      "skillId": "ENDURANCE-P4",
+      "rank": 1,
+      "metricKey": "MetricSprintStaminaReduction",
+      "unit": "%",
+      "value": 8
+    },
+    {
+      "skillId": "ENDURANCE-P4",
+      "rank": 2,
+      "metricKey": "MetricSprintStaminaReduction",
+      "unit": "%",
+      "value": 16
+    },
+    {
+      "skillId": "ENDURANCE-P4",
+      "rank": 3,
+      "metricKey": "MetricSprintStaminaReduction",
+      "unit": "%",
+      "value": 24
+    },
+    {
+      "skillId": "ENDURANCE-P4",
+      "rank": 4,
+      "metricKey": "MetricSprintStaminaReduction",
+      "unit": "%",
+      "value": 32
+    },
+    {
+      "skillId": "ENDURANCE-P4",
+      "rank": 5,
+      "metricKey": "MetricSprintStaminaReduction",
+      "unit": "%",
+      "value": 40
     }
   ],
   "iconVariants": {

@@ -7,10 +7,6 @@
     {
       "id": "THIEVERY-P1",
       "nameKey": "SkillThieveryP1Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 10,
       "effectKey": "SkillThieveryP1Desc",
       "metrics": [
         {
@@ -29,15 +25,18 @@
             40
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillThieveryP1Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 10,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "THIEVERY-P2",
       "nameKey": "SkillThieveryP2Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 5,
       "effectKey": "SkillThieveryP2Desc",
       "metrics": [
         {
@@ -51,17 +50,20 @@
             25
           ]
         }
-      ]
-    },
-    {
-      "id": "THIEVERY-P3",
-      "nameKey": "SkillThieveryP3Name",
+      ],
+      "descriptionKey": "SkillThieveryP2Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 0,
+      "parent": null
+    },
+    {
+      "id": "THIEVERY-P3",
+      "nameKey": "SkillThieveryP3Name",
       "effectKey": "SkillThieveryP3Desc",
-      "unlockDisplayed": 16,
+      "unlockDisplayed": 10,
       "metrics": [
         {
           "metricKey": "MetricDurabilityLossReduction",
@@ -74,29 +76,21 @@
             25
           ]
         }
-      ]
-    },
-    {
-      "id": "THIEVERY-P4",
-      "nameKey": "SkillThieveryP4Name",
+      ],
+      "descriptionKey": "SkillThieveryP3Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 10,
+      "parent": null
+    },
+    {
+      "id": "THIEVERY-P4",
+      "nameKey": "SkillThieveryP4Name",
       "effectKey": "SkillThieveryP4Desc",
-      "unlockDisplayed": 16,
+      "unlockDisplayed": 10,
       "metrics": [
-        {
-          "metricKey": "MetricClimbSpeed",
-          "unit": "%",
-          "values": [
-            4,
-            8,
-            12,
-            16,
-            20
-          ]
-        },
         {
           "metricKey": "MetricJumpHeight",
           "unit": "%",
@@ -108,18 +102,22 @@
             15
           ]
         }
-      ]
-    },
-    {
-      "id": "THIEVERY-P5",
-      "nameKey": "SkillThieveryP5Name",
+      ],
+      "hasteAfterHarvestSeconds": 10,
+      "descriptionKey": "SkillThieveryP4Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 10,
+      "parent": null
+    },
+    {
+      "id": "THIEVERY-P5",
+      "nameKey": "SkillThieveryP5Name",
       "effectKey": "SkillThieveryP5Desc",
       "requirementKey": "ConditionRangedWeapon",
-      "unlockDisplayed": 31,
+      "unlockDisplayed": 20,
       "metrics": [
         {
           "metricKey": "MetricShootingAccuracy",
@@ -132,15 +130,18 @@
             10
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillThieveryP5Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 5,
+      "gate": 20,
+      "parent": null
     },
     {
       "id": "THIEVERY-T1",
       "nameKey": "SkillThieveryT1Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T1",
-      "max": 1,
       "effectKey": "SkillThieveryT1Desc",
       "baseStaminaCost": 65,
       "baseCooldownSeconds": 50,
@@ -151,15 +152,17 @@
         "stamina": 4,
         "impact": 5
       },
-      "descriptionKey": "SkillThieveryT1Desc"
+      "descriptionKey": "SkillThieveryT1Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T1",
+      "max": 1,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "THIEVERY-T1-CD",
       "nameKey": "SkillThieveryT1CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T1",
-      "max": 5,
       "effectKey": "SkillThieveryT1CooldownDesc",
       "metrics": [
         {
@@ -173,15 +176,18 @@
             25
           ]
         }
-      ]
-    },
-    {
-      "id": "THIEVERY-T1-STA",
-      "nameKey": "SkillThieveryT1StaminaName",
+      ],
+      "descriptionKey": "SkillThieveryT1CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "THIEVERY-T1"
+    },
+    {
+      "id": "THIEVERY-T1-STA",
+      "nameKey": "SkillThieveryT1StaminaName",
       "effectKey": "SkillThieveryT1StaminaDesc",
       "metrics": [
         {
@@ -196,15 +202,18 @@
             40
           ]
         }
-      ]
-    },
-    {
-      "id": "THIEVERY-T1-IMP",
-      "nameKey": "SkillThieveryT1ImpactName",
+      ],
+      "descriptionKey": "SkillThieveryT1StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "THIEVERY-T1"
+    },
+    {
+      "id": "THIEVERY-T1-IMP",
+      "nameKey": "SkillThieveryT1ImpactName",
       "effectKey": "SkillThieveryT1ImpactDesc",
       "metrics": [
         {
@@ -218,49 +227,61 @@
             30
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillThieveryT1ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T1",
+      "max": 5,
+      "gate": 1,
+      "parent": "THIEVERY-T1"
     },
     {
       "id": "THIEVERY-T1-WAY-1",
       "nameKey": "SkillThieveryT1Way1Name",
+      "effectKey": "SkillThieveryT1Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillThieveryT1Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillThieveryT1Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "THIEVERY-T1"
     },
     {
       "id": "THIEVERY-T1-WAY-2",
       "nameKey": "SkillThieveryT1Way2Name",
+      "effectKey": "SkillThieveryT1Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillThieveryT1Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillThieveryT1Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "THIEVERY-T1"
     },
     {
       "id": "THIEVERY-T2",
       "nameKey": "SkillThieveryT2Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T2",
-      "max": 1,
       "effectKey": "SkillThieveryT2Desc",
       "baseStaminaCost": 75,
       "baseCooldownSeconds": 220,
       "buffDurationSeconds": 10,
       "movementSpeedBonusPercent": 25,
-      "unlockDisplayed": 16
+      "unlockDisplayed": 10,
+      "descriptionKey": "SkillThieveryT2Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T2",
+      "max": 1,
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "THIEVERY-T2-CD",
       "nameKey": "SkillThieveryT2CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T2",
-      "max": 5,
       "effectKey": "SkillThieveryT2CooldownDesc",
       "metrics": [
         {
@@ -274,15 +295,18 @@
             120
           ]
         }
-      ]
-    },
-    {
-      "id": "THIEVERY-T2-STA",
-      "nameKey": "SkillThieveryT2StaminaName",
+      ],
+      "descriptionKey": "SkillThieveryT2CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "THIEVERY-T2"
+    },
+    {
+      "id": "THIEVERY-T2-STA",
+      "nameKey": "SkillThieveryT2StaminaName",
       "effectKey": "SkillThieveryT2StaminaDesc",
       "metrics": [
         {
@@ -297,15 +321,18 @@
             50
           ]
         }
-      ]
-    },
-    {
-      "id": "THIEVERY-T2-IMP",
-      "nameKey": "SkillThieveryT2ImpactName",
+      ],
+      "descriptionKey": "SkillThieveryT2StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "THIEVERY-T2"
+    },
+    {
+      "id": "THIEVERY-T2-IMP",
+      "nameKey": "SkillThieveryT2ImpactName",
       "effectKey": "SkillThieveryT2ImpactDesc",
       "metrics": [
         {
@@ -319,74 +346,89 @@
             50
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillThieveryT2ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T2",
+      "max": 5,
+      "gate": 1,
+      "parent": "THIEVERY-T2"
     },
     {
       "id": "THIEVERY-T2-WAY-1",
       "nameKey": "SkillThieveryT2Way1Name",
+      "effectKey": "SkillThieveryT2Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillThieveryT2Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillThieveryT2Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "THIEVERY-T2"
     },
     {
       "id": "THIEVERY-T2-WAY-2",
       "nameKey": "SkillThieveryT2Way2Name",
+      "effectKey": "SkillThieveryT2Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillThieveryT2Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillThieveryT2Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "THIEVERY-T2"
     },
     {
       "id": "THIEVERY-T3",
       "nameKey": "SkillThieveryT3Name",
+      "effectKey": "SkillThieveryT3Desc",
+      "baseStaminaCost": 85,
+      "baseCooldownSeconds": 120,
+      "debuffKey": "EffectStunned",
+      "debuffDurationSeconds": 5,
+      "buffDurationSeconds": 2,
+      "unlockDisplayed": 25,
+      "rangeMeters": 3.5,
+      "attackConeDegrees": 90,
+      "descriptionKey": "SkillThieveryT3Desc",
       "kind": "Aktiv",
       "kindKey": "KindActive",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillThieveryT3Desc",
-      "baseStaminaCost": 85,
-      "baseCooldownSeconds": 150,
-      "debuffKey": "EffectStunned",
-      "debuffDurationSeconds": 5,
-      "buffDurationSeconds": 2,
-      "unlockDisplayed": 31,
-      "rangeMeters": 3.5,
-      "attackConeDegrees": 90
+      "gate": 25,
+      "parent": null
     },
     {
       "id": "THIEVERY-T3-CD",
       "nameKey": "SkillThieveryT3CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T3",
-      "max": 5,
       "effectKey": "SkillThieveryT3CooldownDesc",
       "metrics": [
         {
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            129,
-            111,
-            96,
-            84,
-            75
+            106,
+            91,
+            78,
+            68,
+            60
           ]
         }
-      ]
-    },
-    {
-      "id": "THIEVERY-T3-STA",
-      "nameKey": "SkillThieveryT3StaminaName",
+      ],
+      "descriptionKey": "SkillThieveryT3CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "THIEVERY-T3"
+    },
+    {
+      "id": "THIEVERY-T3-STA",
+      "nameKey": "SkillThieveryT3StaminaName",
       "effectKey": "SkillThieveryT3StaminaDesc",
       "metrics": [
         {
@@ -401,15 +443,18 @@
             60
           ]
         }
-      ]
-    },
-    {
-      "id": "THIEVERY-T3-IMP",
-      "nameKey": "SkillThieveryT3ImpactName",
+      ],
+      "descriptionKey": "SkillThieveryT3StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "THIEVERY-T3"
+    },
+    {
+      "id": "THIEVERY-T3-IMP",
+      "nameKey": "SkillThieveryT3ImpactName",
       "effectKey": "SkillThieveryT3ImpactDesc",
       "metrics": [
         {
@@ -423,40 +468,49 @@
             7
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillThieveryT3ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T3",
+      "max": 5,
+      "gate": 1,
+      "parent": "THIEVERY-T3"
     },
     {
       "id": "THIEVERY-T3-WAY-1",
       "nameKey": "SkillThieveryT3Way1Name",
+      "effectKey": "SkillThieveryT3Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillThieveryT3Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillThieveryT3Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "THIEVERY-T3"
     },
     {
       "id": "THIEVERY-T3-WAY-2",
       "nameKey": "SkillThieveryT3Way2Name",
+      "effectKey": "SkillThieveryT3Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillThieveryT3Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillThieveryT3Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "THIEVERY-T3"
     },
     {
       "id": "THIEVERY-ULT",
       "nameKey": "SkillThieveryUltName",
-      "kind": "Ultimate",
-      "kindKey": "KindUltimate",
-      "tier": "ULT",
-      "max": 5,
       "effectKey": "SkillThieveryUltDesc",
       "radiusMeters": 5,
       "objectDurationSeconds": 1200,
       "maxActiveSentries": 1,
-      "unlockDisplayed": 46,
+      "unlockDisplayed": 45,
       "metrics": [
         {
           "metricKey": "MetricStaminaCost",
@@ -492,7 +546,14 @@
             60
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillThieveryUltDesc",
+      "kind": "Ultimate",
+      "kindKey": "KindUltimate",
+      "tier": "ULT",
+      "max": 5,
+      "gate": 45,
+      "parent": null
     }
   ],
   "levels": [
@@ -634,76 +695,6 @@
       "rank": 5,
       "metricKey": "MetricDurabilityLossReduction",
       "value": 25,
-      "unit": "%"
-    },
-    {
-      "skillId": "THIEVERY-P4",
-      "rank": 1,
-      "metricKey": "MetricClimbSpeed",
-      "value": 4,
-      "unit": "%"
-    },
-    {
-      "skillId": "THIEVERY-P4",
-      "rank": 2,
-      "metricKey": "MetricClimbSpeed",
-      "value": 8,
-      "unit": "%"
-    },
-    {
-      "skillId": "THIEVERY-P4",
-      "rank": 3,
-      "metricKey": "MetricClimbSpeed",
-      "value": 12,
-      "unit": "%"
-    },
-    {
-      "skillId": "THIEVERY-P4",
-      "rank": 4,
-      "metricKey": "MetricClimbSpeed",
-      "value": 16,
-      "unit": "%"
-    },
-    {
-      "skillId": "THIEVERY-P4",
-      "rank": 5,
-      "metricKey": "MetricClimbSpeed",
-      "value": 20,
-      "unit": "%"
-    },
-    {
-      "skillId": "THIEVERY-P4",
-      "rank": 1,
-      "metricKey": "MetricJumpHeight",
-      "value": 3,
-      "unit": "%"
-    },
-    {
-      "skillId": "THIEVERY-P4",
-      "rank": 2,
-      "metricKey": "MetricJumpHeight",
-      "value": 6,
-      "unit": "%"
-    },
-    {
-      "skillId": "THIEVERY-P4",
-      "rank": 3,
-      "metricKey": "MetricJumpHeight",
-      "value": 9,
-      "unit": "%"
-    },
-    {
-      "skillId": "THIEVERY-P4",
-      "rank": 4,
-      "metricKey": "MetricJumpHeight",
-      "value": 12,
-      "unit": "%"
-    },
-    {
-      "skillId": "THIEVERY-P4",
-      "rank": 5,
-      "metricKey": "MetricJumpHeight",
-      "value": 15,
       "unit": "%"
     },
     {
@@ -962,41 +953,6 @@
       "unit": "%"
     },
     {
-      "skillId": "THIEVERY-T3-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 129,
-      "unit": "s"
-    },
-    {
-      "skillId": "THIEVERY-T3-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 111,
-      "unit": "s"
-    },
-    {
-      "skillId": "THIEVERY-T3-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 96,
-      "unit": "s"
-    },
-    {
-      "skillId": "THIEVERY-T3-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 84,
-      "unit": "s"
-    },
-    {
-      "skillId": "THIEVERY-T3-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 75,
-      "unit": "s"
-    },
-    {
       "skillId": "THIEVERY-T3-STA",
       "rank": 1,
       "metricKey": "MetricStaminaCost",
@@ -1180,6 +1136,79 @@
       "metricKey": "MetricExitVisibility",
       "value": 60,
       "unit": "s"
+    },
+    {
+      "skillId": "THIEVERY-T3-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 106
+    },
+    {
+      "skillId": "THIEVERY-T3-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 91,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "THIEVERY-T3-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 78,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "THIEVERY-T3-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 68,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "THIEVERY-T3-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60
+    },
+    {
+      "skillId": "THIEVERY-P4",
+      "rank": 1,
+      "metricKey": "MetricJumpHeight",
+      "unit": "%",
+      "value": 3
+    },
+    {
+      "skillId": "THIEVERY-P4",
+      "rank": 2,
+      "metricKey": "MetricJumpHeight",
+      "unit": "%",
+      "value": 6
+    },
+    {
+      "skillId": "THIEVERY-P4",
+      "rank": 3,
+      "metricKey": "MetricJumpHeight",
+      "unit": "%",
+      "value": 9
+    },
+    {
+      "skillId": "THIEVERY-P4",
+      "rank": 4,
+      "metricKey": "MetricJumpHeight",
+      "unit": "%",
+      "value": 12
+    },
+    {
+      "skillId": "THIEVERY-P4",
+      "rank": 5,
+      "metricKey": "MetricJumpHeight",
+      "unit": "%",
+      "value": 15
     }
   ],
   "iconVariants": {

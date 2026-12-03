@@ -8,7 +8,7 @@ Das gesamte Projekt herunterladen und entpacken. `Persist-Skill-Planner.html` im
 
 Skills mit einem Klick erhöhen, mit Rechtsklick oder der Minustaste reduzieren. Builds lassen sich als JSON speichern und laden. Mit der Level-Sperre wird die Planung auf die gewählte Charakterstufe begrenzt.
 
-Baumlevel und vergebene Skillpunkte sind unabhängig. Höhere Tiers werden durch das Baumlevel freigeschaltet; ein Klick plant die nötigen Badges automatisch ein. Ultimate benötigt Baumlevel 50 (sieben reguläre Badges und ein Ultimate Badge). Ways benötigen elf investierte Punkte im zugehörigen Skillzweig. Beim Zurücknehmen von Skillpunkten reduziert sich das geplante Baumlevel auf das für die übrigen Skills nötige Niveau.
+Seit Patch 0.7.0.8 benötigen höhere Tiers bereits vergebene Skillpunkte: aktive Skills 0/10/25, Passiva 0/10/20 und Ultimates 45. Das Baumlevel bestimmt das Punktebudget; ein Klick plant bei Bedarf die nötigen Badges automatisch ein. Für mehr als 45 Punkte wird Baumlevel 50 benötigt (sieben reguläre Badges und ein Ultimate Badge). Ways benötigen elf investierte Punkte im zugehörigen Skillzweig. Beim Zurücknehmen von Skillpunkten reduziert sich das geplante Baumlevel auf das für die übrigen Skills nötige Niveau.
 
 ## Build-Links
 
@@ -58,3 +58,13 @@ Weitere Spieländerungen in 0.7.0.6 sind die zentralere Position von Raine Kurok
 0.7.0.7 verändert Gelände und ergänzt eine Baustellenruine. NPCs bieten verfügbare Dienste auch ohne Gesprächsthema an. Voice-over-Nachrichten erhalten Untertitel. Die Serverleistung ist verbessert. Im Safehouse ist die Charakterauswahl kompakter und zeigt den gewählten Charakter zuerst, Aufgaben behalten die Gegenstandsfilter, und der Abholton ist lauter. Fehlerbehebungen betreffen die Charakterplatzierung nach Safehouse-Resets, falsche Sitzungszeitüberschreitungen, Inventarlayouts und Hänger beim Öffnen der Einstellungen während des Ladens. Dieser Patch enthält keine neuen Skillwerte.
 
 Quelle sind die vom Nutzer bereitgestellten Patchnotes.
+
+## Spielpatch 0.7.0.8 (Planner 0.15.0)
+
+Neue Freischaltgrenzen nach vergebenen Punkten und verkürzte Standard-Abklingzeiten für T2/T3. Waffenpassiva haben zehn Ränge; Nachladezeit, Angriffsgeschwindigkeit und kritische Perks wurden angepasst. Berufs-Passiva, Revolver-Ultimate, flexible/robuste Rüstung, Botanik, Elektronik, Bergbau, Ausdauer und Erste Hilfe wurden aktualisiert. Erste Hilfe enthält den neuen Passivskill „Was dich nicht umbringt“ sowie den Schild-Rework von „Keiner bleibt zurück“. Angeln-Passiva haben ihre Position getauscht; ihre stabilen IDs bleiben erhalten.
+
+Alte JSON-Dateien und Build-Links bleiben lesbar. Ränge oberhalb der neuen Maxima werden auf das neue Maximum reduziert; die übrigen Punkte bleiben erhalten. Nicht mehr erfüllte Voraussetzungen werden sichtbar markiert. Nicht veröffentlichte Zwischenränge sind als Näherungswerte (≈) gekennzeichnet. Der neue Erste-Hilfe-Passivskill verwendet vorerst das vorhandene HP-Symbol.
+
+Zusätzlich sind Überlebensboni, medizinische Verbrauchsgegenstände, Ausrüstungsmodifikationen und Nahrungsboni in den Quellen/Exportdaten aktualisiert. Änderungen an Welt, Oberfläche, Safehouse und Fehlerbehebungen erfordern keine Planner-Mechanik: Ashwater-Erweiterung, Trainingsgelände, Karten-/Menüüberarbeitung, kürzere Gebietseinnahme und Respawns, neue Effektgrafiken sowie diverse Kampf-, Interaktions- und Darstellungsfehler.
+
+Quelle: [Offizielle Patchnotes 0.7.0.8 vom 03.12.2026](https://www.persist.online/en/blog/pre-alpha-patchnotes-v-0-7-0-8/).

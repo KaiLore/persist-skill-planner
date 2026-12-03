@@ -31,7 +31,9 @@
             40
           ]
         }
-      ]
+      ],
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "FISH-P2",
@@ -54,7 +56,9 @@
             25
           ]
         }
-      ]
+      ],
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "FISH-P3",
@@ -63,7 +67,7 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "requiredTreePoints": 16,
+      "requiredTreePoints": 10,
       "descriptionKey": "SkillFishingP3Desc",
       "metrics": [
         {
@@ -77,7 +81,34 @@
             -25
           ]
         }
-      ]
+      ],
+      "gate": 10,
+      "parent": null
+    },
+    {
+      "id": "FISH-P5",
+      "nameKey": "SkillFishingP5Name",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 5,
+      "requiredTreePoints": 10,
+      "descriptionKey": "SkillFishingP5Desc",
+      "metrics": [
+        {
+          "metricKey": "MetricDamageBonus",
+          "unit": "%",
+          "values": [
+            6,
+            12,
+            18,
+            24,
+            30
+          ]
+        }
+      ],
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "FISH-P4",
@@ -86,7 +117,7 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "requiredTreePoints": 16,
+      "requiredTreePoints": 20,
       "descriptionKey": "SkillFishingP4Desc",
       "metrics": [
         {
@@ -99,42 +130,10 @@
             20,
             25
           ]
-        },
-        {
-          "metricKey": "MetricDiveDuration",
-          "unit": "%",
-          "values": [
-            5,
-            10,
-            15,
-            20,
-            25
-          ]
         }
-      ]
-    },
-    {
-      "id": "FISH-P5",
-      "nameKey": "SkillFishingP5Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 5,
-      "requiredTreePoints": 31,
-      "descriptionKey": "SkillFishingP5Desc",
-      "metrics": [
-        {
-          "metricKey": "MetricStaminaRegen",
-          "unit": "%",
-          "values": [
-            5,
-            10,
-            15,
-            20,
-            25
-          ]
-        }
-      ]
+      ],
+      "gate": 20,
+      "parent": null
     },
     {
       "id": "FISH-T1",
@@ -143,7 +142,7 @@
       "kindKey": "KindActive",
       "tier": "T1",
       "max": 1,
-      "requiredTreePoints": 7,
+      "requiredTreePoints": 0,
       "descriptionKey": "SkillFishingT1Desc",
       "effectiveEffects": [
         {
@@ -161,47 +160,9 @@
       ],
       "effectiveDescriptionKey": "SkillFishingT1EffectiveDesc",
       "rangeMeters": 3.5,
-      "attackConeDegrees": 90
-    },
-    {
-      "id": "FISH-T2",
-      "nameKey": "SkillFishingT2Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T2",
-      "max": 1,
-      "requiredTreePoints": 16,
-      "descriptionKey": "SkillFishingT2Desc",
-      "effectiveEffects": [
-        {
-          "slot": "effect0",
-          "metricKey": "EffectDuration",
-          "unit": "s",
-          "base": 10
-        }
-      ],
-      "effectiveDescriptionKey": "SkillFishingT2EffectiveDesc"
-    },
-    {
-      "id": "FISH-T3",
-      "nameKey": "SkillFishingT3Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T3",
-      "max": 1,
-      "requiredTreePoints": 31,
-      "descriptionKey": "SkillFishingT3Desc"
-    },
-    {
-      "id": "FISH-ULT",
-      "nameKey": "SkillFishingUltName",
-      "kind": "Ultimate",
-      "kindKey": "KindUltimate",
-      "tier": "ULT",
-      "max": 5,
-      "requiredTreePoints": 46,
-      "descriptionKey": "SkillFishingUltDesc",
-      "meleeAttackConeDegrees": 360
+      "attackConeDegrees": 90,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "FISH-T1-CD",
@@ -210,7 +171,7 @@
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
-      "requiredTreePoints": 7,
+      "requiredTreePoints": 1,
       "descriptionKey": "SkillFishingT1CooldownDesc",
       "parent": "FISH-T1",
       "metrics": [
@@ -225,7 +186,8 @@
             25
           ]
         }
-      ]
+      ],
+      "gate": 1
     },
     {
       "id": "FISH-T1-STA",
@@ -234,7 +196,7 @@
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
-      "requiredTreePoints": 7,
+      "requiredTreePoints": 1,
       "descriptionKey": "SkillFishingT1StaminaDesc",
       "parent": "FISH-T1",
       "metrics": [
@@ -250,7 +212,8 @@
             40
           ]
         }
-      ]
+      ],
+      "gate": 1
     },
     {
       "id": "FISH-T1-IMP",
@@ -259,7 +222,7 @@
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
-      "requiredTreePoints": 7,
+      "requiredTreePoints": 1,
       "descriptionKey": "SkillFishingT1ImpactDesc",
       "parent": "FISH-T1",
       "metrics": [
@@ -285,7 +248,55 @@
             3
           ]
         }
-      ]
+      ],
+      "gate": 1
+    },
+    {
+      "id": "FISH-T1-WAY-REAPER",
+      "nameKey": "SkillFishingT1WayREAPERName",
+      "kind": "Way",
+      "kindKey": "KindWay",
+      "tier": "T1",
+      "max": 1,
+      "requiredTreePoints": 0,
+      "descriptionKey": "SkillFishingT1WayREAPERDesc",
+      "parent": "FISH-T1",
+      "requiredSkillPoints": 11,
+      "gate": 0
+    },
+    {
+      "id": "FISH-T1-WAY-ABHORRENT",
+      "nameKey": "SkillFishingT1WayABHORRENTName",
+      "kind": "Way",
+      "kindKey": "KindWay",
+      "tier": "T1",
+      "max": 1,
+      "requiredTreePoints": 0,
+      "descriptionKey": "SkillFishingT1WayABHORRENTDesc",
+      "parent": "FISH-T1",
+      "requiredSkillPoints": 11,
+      "gate": 0
+    },
+    {
+      "id": "FISH-T2",
+      "nameKey": "SkillFishingT2Name",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T2",
+      "max": 1,
+      "requiredTreePoints": 10,
+      "descriptionKey": "SkillFishingT2Desc",
+      "effectiveEffects": [
+        {
+          "slot": "effect0",
+          "metricKey": "EffectDuration",
+          "unit": "s",
+          "base": 10
+        }
+      ],
+      "effectiveDescriptionKey": "SkillFishingT2EffectiveDesc",
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "FISH-T2-CD",
@@ -294,7 +305,7 @@
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
-      "requiredTreePoints": 16,
+      "requiredTreePoints": 1,
       "descriptionKey": "SkillFishingT2CooldownDesc",
       "parent": "FISH-T2",
       "metrics": [
@@ -309,7 +320,8 @@
             50
           ]
         }
-      ]
+      ],
+      "gate": 1
     },
     {
       "id": "FISH-T2-STA",
@@ -318,7 +330,7 @@
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
-      "requiredTreePoints": 16,
+      "requiredTreePoints": 1,
       "descriptionKey": "SkillFishingT2StaminaDesc",
       "parent": "FISH-T2",
       "metrics": [
@@ -334,7 +346,8 @@
             50
           ]
         }
-      ]
+      ],
+      "gate": 1
     },
     {
       "id": "FISH-T2-IMP",
@@ -343,7 +356,7 @@
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
-      "requiredTreePoints": 16,
+      "requiredTreePoints": 1,
       "descriptionKey": "SkillFishingT2ImpactDesc",
       "parent": "FISH-T2",
       "metrics": [
@@ -358,64 +371,8 @@
             20
           ]
         }
-      ]
-    },
-    {
-      "id": "FISH-T3-CD",
-      "nameKey": "SkillFishingT3CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T3",
-      "max": 5,
-      "requiredTreePoints": 31,
-      "descriptionKey": "SkillFishingT3CooldownDesc",
-      "parent": "FISH-T3"
-    },
-    {
-      "id": "FISH-T3-STA",
-      "nameKey": "SkillFishingT3StaminaName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T3",
-      "max": 5,
-      "requiredTreePoints": 31,
-      "descriptionKey": "SkillFishingT3StaminaDesc",
-      "parent": "FISH-T3"
-    },
-    {
-      "id": "FISH-T3-IMP",
-      "nameKey": "SkillFishingT3ImpactName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T3",
-      "max": 5,
-      "requiredTreePoints": 31,
-      "descriptionKey": "SkillFishingT3ImpactDesc",
-      "parent": "FISH-T3"
-    },
-    {
-      "id": "FISH-T1-WAY-REAPER",
-      "nameKey": "SkillFishingT1WayREAPERName",
-      "kind": "Way",
-      "kindKey": "KindWay",
-      "tier": "T1",
-      "max": 1,
-      "requiredTreePoints": 7,
-      "descriptionKey": "SkillFishingT1WayREAPERDesc",
-      "parent": "FISH-T1",
-      "requiredSkillPoints": 11
-    },
-    {
-      "id": "FISH-T1-WAY-ABHORRENT",
-      "nameKey": "SkillFishingT1WayABHORRENTName",
-      "kind": "Way",
-      "kindKey": "KindWay",
-      "tier": "T1",
-      "max": 1,
-      "requiredTreePoints": 7,
-      "descriptionKey": "SkillFishingT1WayABHORRENTDesc",
-      "parent": "FISH-T1",
-      "requiredSkillPoints": 11
+      ],
+      "gate": 1
     },
     {
       "id": "FISH-T2-WAY-FUGITIVE",
@@ -424,10 +381,11 @@
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "requiredTreePoints": 16,
+      "requiredTreePoints": 0,
       "descriptionKey": "SkillFishingT2WayFUGITIVEDesc",
       "parent": "FISH-T2",
-      "requiredSkillPoints": 11
+      "requiredSkillPoints": 11,
+      "gate": 0
     },
     {
       "id": "FISH-T2-WAY-BASTION",
@@ -436,10 +394,59 @@
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "requiredTreePoints": 16,
+      "requiredTreePoints": 0,
       "descriptionKey": "SkillFishingT2WayBASTIONDesc",
       "parent": "FISH-T2",
-      "requiredSkillPoints": 11
+      "requiredSkillPoints": 11,
+      "gate": 0
+    },
+    {
+      "id": "FISH-T3",
+      "nameKey": "SkillFishingT3Name",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T3",
+      "max": 1,
+      "requiredTreePoints": 25,
+      "descriptionKey": "SkillFishingT3Desc",
+      "gate": 25,
+      "parent": null
+    },
+    {
+      "id": "FISH-T3-CD",
+      "nameKey": "SkillFishingT3CooldownName",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T3",
+      "max": 5,
+      "requiredTreePoints": 1,
+      "descriptionKey": "SkillFishingT3CooldownDesc",
+      "parent": "FISH-T3",
+      "gate": 1
+    },
+    {
+      "id": "FISH-T3-STA",
+      "nameKey": "SkillFishingT3StaminaName",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T3",
+      "max": 5,
+      "requiredTreePoints": 1,
+      "descriptionKey": "SkillFishingT3StaminaDesc",
+      "parent": "FISH-T3",
+      "gate": 1
+    },
+    {
+      "id": "FISH-T3-IMP",
+      "nameKey": "SkillFishingT3ImpactName",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T3",
+      "max": 5,
+      "requiredTreePoints": 1,
+      "descriptionKey": "SkillFishingT3ImpactDesc",
+      "parent": "FISH-T3",
+      "gate": 1
     },
     {
       "id": "FISH-T3-WAY-TRAPPER",
@@ -448,10 +455,11 @@
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "requiredTreePoints": 31,
+      "requiredTreePoints": 0,
       "descriptionKey": "SkillFishingT3WayTRAPPERDesc",
       "parent": "FISH-T3",
-      "requiredSkillPoints": 11
+      "requiredSkillPoints": 11,
+      "gate": 0
     },
     {
       "id": "FISH-T3-WAY-RAVAGER",
@@ -460,10 +468,24 @@
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "requiredTreePoints": 31,
+      "requiredTreePoints": 0,
       "descriptionKey": "SkillFishingT3WayRAVAGERDesc",
       "parent": "FISH-T3",
-      "requiredSkillPoints": 11
+      "requiredSkillPoints": 11,
+      "gate": 0
+    },
+    {
+      "id": "FISH-ULT",
+      "nameKey": "SkillFishingUltName",
+      "kind": "Ultimate",
+      "kindKey": "KindUltimate",
+      "tier": "ULT",
+      "max": 5,
+      "requiredTreePoints": 45,
+      "descriptionKey": "SkillFishingUltDesc",
+      "meleeAttackConeDegrees": 360,
+      "gate": 45,
+      "parent": null
     }
   ],
   "levels": [
@@ -955,111 +977,6 @@
       "unit": "%"
     },
     {
-      "skillId": "FISH-P4",
-      "rank": 1,
-      "metricKey": "MetricSwimSpeed",
-      "value": 5,
-      "unit": "%"
-    },
-    {
-      "skillId": "FISH-P4",
-      "rank": 2,
-      "metricKey": "MetricSwimSpeed",
-      "value": 10,
-      "unit": "%"
-    },
-    {
-      "skillId": "FISH-P4",
-      "rank": 3,
-      "metricKey": "MetricSwimSpeed",
-      "value": 15,
-      "unit": "%"
-    },
-    {
-      "skillId": "FISH-P4",
-      "rank": 4,
-      "metricKey": "MetricSwimSpeed",
-      "value": 20,
-      "unit": "%"
-    },
-    {
-      "skillId": "FISH-P4",
-      "rank": 5,
-      "metricKey": "MetricSwimSpeed",
-      "value": 25,
-      "unit": "%"
-    },
-    {
-      "skillId": "FISH-P4",
-      "rank": 1,
-      "metricKey": "MetricDiveDuration",
-      "value": 5,
-      "unit": "%"
-    },
-    {
-      "skillId": "FISH-P4",
-      "rank": 2,
-      "metricKey": "MetricDiveDuration",
-      "value": 10,
-      "unit": "%"
-    },
-    {
-      "skillId": "FISH-P4",
-      "rank": 3,
-      "metricKey": "MetricDiveDuration",
-      "value": 15,
-      "unit": "%"
-    },
-    {
-      "skillId": "FISH-P4",
-      "rank": 4,
-      "metricKey": "MetricDiveDuration",
-      "value": 20,
-      "unit": "%"
-    },
-    {
-      "skillId": "FISH-P4",
-      "rank": 5,
-      "metricKey": "MetricDiveDuration",
-      "value": 25,
-      "unit": "%"
-    },
-    {
-      "skillId": "FISH-P5",
-      "rank": 1,
-      "metricKey": "MetricStaminaRegen",
-      "value": 5,
-      "unit": "%"
-    },
-    {
-      "skillId": "FISH-P5",
-      "rank": 2,
-      "metricKey": "MetricStaminaRegen",
-      "value": 10,
-      "unit": "%"
-    },
-    {
-      "skillId": "FISH-P5",
-      "rank": 3,
-      "metricKey": "MetricStaminaRegen",
-      "value": 15,
-      "unit": "%"
-    },
-    {
-      "skillId": "FISH-P5",
-      "rank": 4,
-      "metricKey": "MetricStaminaRegen",
-      "value": 20,
-      "unit": "%"
-    },
-    {
-      "skillId": "FISH-P5",
-      "rank": 5,
-      "metricKey": "MetricStaminaRegen",
-      "value": 25,
-      "unit": "%"
-    },
-    {
       "skillId": "FISH-T1-CD",
       "rank": 1,
       "metricKey": "MetricCooldown",
@@ -1313,6 +1230,76 @@
       "metricKey": "EffectDuration",
       "value": 20,
       "unit": "s"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 1,
+      "metricKey": "MetricSwimSpeed",
+      "unit": "%",
+      "value": 5
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 2,
+      "metricKey": "MetricSwimSpeed",
+      "unit": "%",
+      "value": 10
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 3,
+      "metricKey": "MetricSwimSpeed",
+      "unit": "%",
+      "value": 15
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 4,
+      "metricKey": "MetricSwimSpeed",
+      "unit": "%",
+      "value": 20
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 5,
+      "metricKey": "MetricSwimSpeed",
+      "unit": "%",
+      "value": 25
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 1,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 6
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 2,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 12
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 3,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 18
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 4,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 24
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 5,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 30
     }
   ],
   "debuffs": [
@@ -1365,7 +1352,28 @@
   "icons": {
     "FISH-P1": "assets/skills/FishingP1EfficientAngler.png",
     "FISH-P2": "assets/skills/FishingP2FasterFishing.png",
-    "FISH-T1": "assets/skills/FishingT1RottenFishSlap.png"
+    "FISH-P3": "assets/skills/FishingP3FisherSMaintenance.png",
+    "FISH-P4": "assets/skills/FishingP4SkillfulSwimming.png",
+    "FISH-P5": "assets/skills/FishingP5Rainproof.png",
+    "FISH-T1": "assets/skills/FishingT1RottenFishSlap.png",
+    "FISH-T1-CD": "assets/skills/FishingT1RottenFishSlap.png",
+    "FISH-T1-STA": "assets/skills/FishingT1RottenFishSlap.png",
+    "FISH-T1-IMP": "assets/skills/FishingT1RottenFishSlap.png",
+    "FISH-T1-WAY-REAPER": "assets/skills/FishingT1RottenFishSlap.png",
+    "FISH-T1-WAY-ABHORRENT": "assets/skills/FishingT1RottenFishSlap.png",
+    "FISH-T2": "assets/skills/FishingT2Steadfast.png",
+    "FISH-T2-CD": "assets/skills/FishingT2Steadfast.png",
+    "FISH-T2-STA": "assets/skills/FishingT2Steadfast.png",
+    "FISH-T2-IMP": "assets/skills/FishingT2Steadfast.png",
+    "FISH-T2-WAY-FUGITIVE": "assets/skills/FishingT2Steadfast.png",
+    "FISH-T2-WAY-BASTION": "assets/skills/FishingT2Steadfast.png",
+    "FISH-T3": "assets/skills/FishingT3CleanCatch.png",
+    "FISH-T3-CD": "assets/skills/FishingT3CleanCatch.png",
+    "FISH-T3-STA": "assets/skills/FishingT3CleanCatch.png",
+    "FISH-T3-IMP": "assets/skills/FishingT3CleanCatch.png",
+    "FISH-T3-WAY-TRAPPER": "assets/skills/FishingT3CleanCatch.png",
+    "FISH-T3-WAY-RAVAGER": "assets/skills/FishingT3CleanCatch.png",
+    "FISH-ULT": "assets/skills/FishingULTCurareCurse.png"
   },
   "references": [
     {

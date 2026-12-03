@@ -12,24 +12,9 @@
       "tier": "T0",
       "max": 10,
       "requirementKey": "ConditionShears",
-      "metrics": [
-        {
-          "metricKey": "MetricExtraLootChance",
-          "unit": "%",
-          "values": [
-            3,
-            6,
-            9,
-            12,
-            15,
-            20,
-            25,
-            30,
-            35,
-            40
-          ]
-        }
-      ]
+      "descriptionKey": "SkillBotanyP1Desc",
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "BOTANY-P2",
@@ -39,19 +24,9 @@
       "tier": "T0",
       "max": 5,
       "requirementKey": "ConditionShears",
-      "metrics": [
-        {
-          "metricKey": "MetricGatherSpeed",
-          "unit": "%",
-          "values": [
-            5,
-            10,
-            15,
-            20,
-            25
-          ]
-        }
-      ]
+      "descriptionKey": "SkillBotanyP2Desc",
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "BOTANY-P3",
@@ -60,21 +35,11 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "unlockDisplayed": 16,
+      "unlockDisplayed": 10,
       "requirementKey": "ConditionShears",
-      "metrics": [
-        {
-          "metricKey": "MetricDurabilityLoss",
-          "unit": "%",
-          "values": [
-            -5,
-            -10,
-            -15,
-            -20,
-            -25
-          ]
-        }
-      ]
+      "descriptionKey": "SkillBotanyP3Desc",
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "BOTANY-P4",
@@ -83,24 +48,14 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "unlockDisplayed": 16,
+      "unlockDisplayed": 10,
       "requirementKey": "ConditionDebuffExpires",
       "durationSeconds": 8,
       "maxStacks": 10,
-      "metrics": [
-        {
-          "metricKey": "MetricCritDamagePerStack",
-          "unit": "%",
-          "values": [
-            4,
-            8,
-            12,
-            16,
-            20
-          ]
-        }
-      ],
-      "effectKey": "SkillBotanyP4Desc"
+      "effectKey": "SkillBotanyP4Desc",
+      "descriptionKey": "SkillBotanyP4Desc",
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "BOTANY-P5",
@@ -109,23 +64,13 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "unlockDisplayed": 31,
+      "unlockDisplayed": 20,
       "durationIncreasePercent": 20,
       "durationRoundingKey": "RuleRoundUpSeconds",
-      "metrics": [
-        {
-          "metricKey": "MetricDurationExtensionChance",
-          "unit": "%",
-          "values": [
-            20,
-            40,
-            60,
-            80,
-            100
-          ]
-        }
-      ],
-      "effectKey": "SkillBotanyP5Desc"
+      "effectKey": "SkillBotanyP5Desc",
+      "descriptionKey": "SkillBotanyP5Desc",
+      "gate": 20,
+      "parent": null
     },
     {
       "id": "BOTANY-T1",
@@ -137,17 +82,11 @@
       "baseStaminaCost": 65,
       "baseCooldownSeconds": 50,
       "baseDurationSeconds": 15,
-      "observedDurationSeconds": 40,
-      "observedStaminaCost": 43,
-      "observedCooldownSeconds": 50,
-      "observedEnhancerRanks": {
-        "cooldown": 0,
-        "stamina": 4,
-        "impact": 5
-      },
-      "blockedMentalDebuffs": 1,
+      "blockedMentalDebuffs": 2,
       "effectKey": "SkillBotanyT1Desc",
-      "descriptionKey": "SkillBotanyT1Desc"
+      "descriptionKey": "SkillBotanyT1Desc",
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "BOTANY-T1-CD",
@@ -157,19 +96,8 @@
       "tier": "T1",
       "max": 5,
       "parent": "BOTANY-T1",
-      "metrics": [
-        {
-          "metricKey": "MetricCooldown",
-          "unit": "s",
-          "values": [
-            43,
-            37,
-            32,
-            28,
-            25
-          ]
-        }
-      ]
+      "descriptionKey": "SkillBotanyT1CooldownDesc",
+      "gate": 1
     },
     {
       "id": "BOTANY-T1-STA",
@@ -179,20 +107,8 @@
       "tier": "T1",
       "max": 5,
       "parent": "BOTANY-T1",
-      "metrics": [
-        {
-          "metricKey": "MetricStaminaCost",
-          "unit": "Ausdauer",
-          "unitKey": "UnitStamina",
-          "values": [
-            58,
-            52,
-            47,
-            43,
-            40
-          ]
-        }
-      ]
+      "descriptionKey": "SkillBotanyT1StaminaDesc",
+      "gate": 1
     },
     {
       "id": "BOTANY-T1-IMP",
@@ -202,19 +118,8 @@
       "tier": "T1",
       "max": 5,
       "parent": "BOTANY-T1",
-      "metrics": [
-        {
-          "metricKey": "EffectDuration",
-          "unit": "s",
-          "values": [
-            20,
-            25,
-            30,
-            35,
-            40
-          ]
-        }
-      ]
+      "descriptionKey": "SkillBotanyT1ImpactDesc",
+      "gate": 1
     },
     {
       "id": "BOTANY-T1-WAY-UNFADING",
@@ -226,8 +131,10 @@
       "parent": "BOTANY-T1",
       "wayOrder": 1,
       "requiredSkillPoints": 11,
-      "durationBonusSeconds": 20,
-      "effectKey": "SkillBotanyT1WayUNFADINGDesc"
+      "durationBonusSeconds": 40,
+      "effectKey": "SkillBotanyT1WayUNFADINGDesc",
+      "descriptionKey": "SkillBotanyT1WayUNFADINGDesc",
+      "gate": 0
     },
     {
       "id": "BOTANY-T1-WAY-STOIC",
@@ -239,8 +146,10 @@
       "parent": "BOTANY-T1",
       "wayOrder": 2,
       "requiredSkillPoints": 11,
-      "additionalBlockedMentalDebuffs": 1,
-      "effectKey": "SkillBotanyT1WaySTOICDesc"
+      "additionalBlockedMentalDebuffs": 2,
+      "effectKey": "SkillBotanyT1WaySTOICDesc",
+      "descriptionKey": "SkillBotanyT1WaySTOICDesc",
+      "gate": 0
     },
     {
       "id": "BOTANY-T2",
@@ -249,12 +158,15 @@
       "kindKey": "KindActive",
       "tier": "T2",
       "max": 1,
-      "unlockDisplayed": 16,
+      "unlockDisplayed": 10,
       "baseStaminaCost": 75,
-      "baseCooldownSeconds": 100,
+      "baseCooldownSeconds": 80,
       "radiusMeters": 5,
       "debuffDurationSeconds": 3,
-      "effectKey": "SkillBotanyT2Desc"
+      "effectKey": "SkillBotanyT2Desc",
+      "descriptionKey": "SkillBotanyT2Desc",
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "BOTANY-T2-CD",
@@ -269,14 +181,16 @@
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            86,
-            74,
-            64,
-            56,
-            50
+            70,
+            60,
+            52,
+            45,
+            40
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillBotanyT2CooldownDesc",
+      "gate": 1
     },
     {
       "id": "BOTANY-T2-STA",
@@ -286,20 +200,8 @@
       "tier": "T2",
       "max": 5,
       "parent": "BOTANY-T2",
-      "metrics": [
-        {
-          "metricKey": "MetricStaminaCost",
-          "unit": "Ausdauer",
-          "unitKey": "UnitStamina",
-          "values": [
-            68,
-            62,
-            57,
-            53,
-            50
-          ]
-        }
-      ]
+      "descriptionKey": "SkillBotanyT2StaminaDesc",
+      "gate": 1
     },
     {
       "id": "BOTANY-T2-IMP",
@@ -309,19 +211,8 @@
       "tier": "T2",
       "max": 5,
       "parent": "BOTANY-T2",
-      "metrics": [
-        {
-          "metricKey": "MetricRange",
-          "unit": "m",
-          "values": [
-            9,
-            13,
-            17,
-            21,
-            25
-          ]
-        }
-      ]
+      "descriptionKey": "SkillBotanyT2ImpactDesc",
+      "gate": 1
     },
     {
       "id": "BOTANY-T2-WAY-STAGGERER",
@@ -333,7 +224,9 @@
       "parent": "BOTANY-T2",
       "wayOrder": 1,
       "requiredSkillPoints": 11,
-      "effectKey": "SkillBotanyT2WaySTAGGERERDesc"
+      "effectKey": "SkillBotanyT2WaySTAGGERERDesc",
+      "descriptionKey": "SkillBotanyT2WaySTAGGERERDesc",
+      "gate": 0
     },
     {
       "id": "BOTANY-T2-WAY-STRATEGIST",
@@ -347,7 +240,9 @@
       "requiredSkillPoints": 11,
       "effectKey": "SkillBotanyT2WaySTRATEGISTDesc",
       "cooldownReductionSecondsPerBlindedTarget": 5,
-      "cooldownMinimumSeconds": 0
+      "cooldownMinimumSeconds": 0,
+      "descriptionKey": "SkillBotanyT2WaySTRATEGISTDesc",
+      "gate": 0
     },
     {
       "id": "BOTANY-T3",
@@ -356,9 +251,9 @@
       "kindKey": "KindActive",
       "tier": "T3",
       "max": 1,
-      "unlockDisplayed": 31,
+      "unlockDisplayed": 25,
       "baseStaminaCost": 85,
-      "baseCooldownSeconds": 150,
+      "baseCooldownSeconds": 120,
       "effectKey": "SkillBotanyT3Desc",
       "descriptionKey": "SkillBotanyT3Desc",
       "requirementKey": "ConditionMeleeWeapon",
@@ -398,7 +293,9 @@
         "minimumTickPercent": 1
       },
       "rangeMeters": 3.5,
-      "attackConeDegrees": 90
+      "attackConeDegrees": 90,
+      "gate": 25,
+      "parent": null
     },
     {
       "id": "BOTANY-T3-CD",
@@ -413,14 +310,16 @@
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            129,
-            111,
-            96,
-            84,
-            75
+            106,
+            91,
+            78,
+            68,
+            60
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillBotanyT3CooldownDesc",
+      "gate": 1
     },
     {
       "id": "BOTANY-T3-STA",
@@ -430,20 +329,8 @@
       "tier": "T3",
       "max": 5,
       "parent": "BOTANY-T3",
-      "metrics": [
-        {
-          "metricKey": "MetricStaminaCost",
-          "unit": "Ausdauer",
-          "unitKey": "UnitStamina",
-          "values": [
-            78,
-            72,
-            67,
-            63,
-            60
-          ]
-        }
-      ]
+      "descriptionKey": "SkillBotanyT3StaminaDesc",
+      "gate": 1
     },
     {
       "id": "BOTANY-T3-IMP",
@@ -453,19 +340,8 @@
       "tier": "T3",
       "max": 5,
       "parent": "BOTANY-T3",
-      "metrics": [
-        {
-          "metricKey": "MetricActiveWeaponDps",
-          "unit": "%",
-          "values": [
-            120,
-            140,
-            160,
-            180,
-            200
-          ]
-        }
-      ]
+      "descriptionKey": "SkillBotanyT3ImpactDesc",
+      "gate": 1
     },
     {
       "id": "BOTANY-T3-WAY-REAPER",
@@ -477,7 +353,9 @@
       "parent": "BOTANY-T3",
       "wayOrder": 1,
       "requiredSkillPoints": 11,
-      "effectKey": "SkillBotanyT3WayREAPERDesc"
+      "effectKey": "SkillBotanyT3WayREAPERDesc",
+      "descriptionKey": "SkillBotanyT3WayREAPERDesc",
+      "gate": 0
     },
     {
       "id": "BOTANY-T3-WAY-BUTCHER",
@@ -491,7 +369,9 @@
       "requiredSkillPoints": 11,
       "effectKey": "SkillBotanyT3WayBUTCHERDesc",
       "bleedingDurationSeconds": 20,
-      "bleedingDamagePercentMaxTargetHpPerSecond": 2
+      "bleedingDamagePercentMaxTargetHpPerSecond": 2,
+      "descriptionKey": "SkillBotanyT3WayBUTCHERDesc",
+      "gate": 0
     },
     {
       "id": "BOTANY-ULT",
@@ -500,70 +380,15 @@
       "kindKey": "KindUltimate",
       "tier": "ULT",
       "max": 5,
-      "unlockDisplayed": 46,
+      "unlockDisplayed": 45,
       "radiusMeters": 5,
       "buffDurationSeconds": 8,
       "tickIntervalSeconds": 1,
       "weaponDpsReferenceKey": "RuleBestWeaponDps",
       "effectKey": "SkillBotanyUltDesc",
-      "metrics": [
-        {
-          "metricKey": "MetricStaminaCost",
-          "unit": "Ausdauer",
-          "unitKey": "UnitStamina",
-          "values": [
-            115,
-            105,
-            95,
-            85,
-            75
-          ]
-        },
-        {
-          "metricKey": "MetricCooldown",
-          "unit": "s",
-          "values": [
-            240,
-            210,
-            180,
-            150,
-            120
-          ]
-        },
-        {
-          "metricKey": "MetricBestWeaponDpsPerTick",
-          "unit": "%",
-          "values": [
-            40,
-            55,
-            70,
-            85,
-            100
-          ]
-        },
-        {
-          "metricKey": "MetricConfusedDuration",
-          "unit": "s",
-          "values": [
-            3,
-            3,
-            4,
-            4,
-            5
-          ]
-        },
-        {
-          "metricKey": "MetricDistractedDuration",
-          "unit": "s",
-          "values": [
-            3,
-            4,
-            4,
-            5,
-            5
-          ]
-        }
-      ]
+      "descriptionKey": "SkillBotanyUltDesc",
+      "gate": 45,
+      "parent": null
     }
   ],
   "definitions": {
@@ -617,5 +442,1233 @@
       ],
       "minimumTickPercent": 1
     }
-  }
+  },
+  "levels": [
+    {
+      "skillId": "BOTANY-P1",
+      "rank": 1,
+      "metricKey": "MetricExtraLootChance",
+      "value": 3,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P1",
+      "rank": 2,
+      "metricKey": "MetricExtraLootChance",
+      "value": 6,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P1",
+      "rank": 3,
+      "metricKey": "MetricExtraLootChance",
+      "value": 9,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P1",
+      "rank": 4,
+      "metricKey": "MetricExtraLootChance",
+      "value": 12,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P1",
+      "rank": 5,
+      "metricKey": "MetricExtraLootChance",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P1",
+      "rank": 6,
+      "metricKey": "MetricExtraLootChance",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P1",
+      "rank": 7,
+      "metricKey": "MetricExtraLootChance",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P1",
+      "rank": 8,
+      "metricKey": "MetricExtraLootChance",
+      "value": 30,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P1",
+      "rank": 9,
+      "metricKey": "MetricExtraLootChance",
+      "value": 35,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P1",
+      "rank": 10,
+      "metricKey": "MetricExtraLootChance",
+      "value": 40,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P2",
+      "rank": 1,
+      "metricKey": "MetricGatherSpeed",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P2",
+      "rank": 2,
+      "metricKey": "MetricGatherSpeed",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P2",
+      "rank": 3,
+      "metricKey": "MetricGatherSpeed",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P2",
+      "rank": 4,
+      "metricKey": "MetricGatherSpeed",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P2",
+      "rank": 5,
+      "metricKey": "MetricGatherSpeed",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P3",
+      "rank": 1,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -5,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P3",
+      "rank": 2,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -10,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P3",
+      "rank": 3,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -15,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P3",
+      "rank": 4,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -20,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P3",
+      "rank": 5,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -25,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P4",
+      "rank": 1,
+      "metricKey": "MetricCritDamagePerStack",
+      "value": 4,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P4",
+      "rank": 2,
+      "metricKey": "MetricCritDamagePerStack",
+      "value": 8,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P4",
+      "rank": 3,
+      "metricKey": "MetricCritDamagePerStack",
+      "value": 12,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P4",
+      "rank": 4,
+      "metricKey": "MetricCritDamagePerStack",
+      "value": 16,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P4",
+      "rank": 5,
+      "metricKey": "MetricCritDamagePerStack",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P5",
+      "rank": 1,
+      "metricKey": "MetricDurationExtensionChance",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P5",
+      "rank": 2,
+      "metricKey": "MetricDurationExtensionChance",
+      "value": 40,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P5",
+      "rank": 3,
+      "metricKey": "MetricDurationExtensionChance",
+      "value": 60,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P5",
+      "rank": 4,
+      "metricKey": "MetricDurationExtensionChance",
+      "value": 80,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P5",
+      "rank": 5,
+      "metricKey": "MetricDurationExtensionChance",
+      "value": 100,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-T1-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "value": 43,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-T1-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "value": 37,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-T1-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "value": 32,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-T1-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "value": 28,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-T1-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "value": 25,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-T1-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 58,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-T1-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 52,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-T1-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 47,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-T1-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 43,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-T1-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 40,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-T1-IMP",
+      "rank": 1,
+      "metricKey": "EffectDuration",
+      "value": 20,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-T1-IMP",
+      "rank": 2,
+      "metricKey": "EffectDuration",
+      "value": 25,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-T1-IMP",
+      "rank": 3,
+      "metricKey": "EffectDuration",
+      "value": 30,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-T1-IMP",
+      "rank": 4,
+      "metricKey": "EffectDuration",
+      "value": 35,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-T1-IMP",
+      "rank": 5,
+      "metricKey": "EffectDuration",
+      "value": 40,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-T2-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 68,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-T2-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 62,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-T2-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 57,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-T2-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 53,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-T2-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 50,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-T2-IMP",
+      "rank": 1,
+      "metricKey": "MetricRange",
+      "value": 9,
+      "unit": "m"
+    },
+    {
+      "skillId": "BOTANY-T2-IMP",
+      "rank": 2,
+      "metricKey": "MetricRange",
+      "value": 13,
+      "unit": "m"
+    },
+    {
+      "skillId": "BOTANY-T2-IMP",
+      "rank": 3,
+      "metricKey": "MetricRange",
+      "value": 17,
+      "unit": "m"
+    },
+    {
+      "skillId": "BOTANY-T2-IMP",
+      "rank": 4,
+      "metricKey": "MetricRange",
+      "value": 21,
+      "unit": "m"
+    },
+    {
+      "skillId": "BOTANY-T2-IMP",
+      "rank": 5,
+      "metricKey": "MetricRange",
+      "value": 25,
+      "unit": "m"
+    },
+    {
+      "skillId": "BOTANY-T3-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 78,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-T3-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 72,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-T3-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 67,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-T3-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 63,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-T3-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 60,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-T3-IMP",
+      "rank": 1,
+      "metricKey": "MetricActiveWeaponDps",
+      "value": 120,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-T3-IMP",
+      "rank": 2,
+      "metricKey": "MetricActiveWeaponDps",
+      "value": 140,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-T3-IMP",
+      "rank": 3,
+      "metricKey": "MetricActiveWeaponDps",
+      "value": 160,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-T3-IMP",
+      "rank": 4,
+      "metricKey": "MetricActiveWeaponDps",
+      "value": 180,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-T3-IMP",
+      "rank": 5,
+      "metricKey": "MetricActiveWeaponDps",
+      "value": 200,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 115,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 105,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 95,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 85,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 75,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "value": 240,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "value": 210,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "value": 180,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "value": 150,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "value": 120,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 1,
+      "metricKey": "MetricBestWeaponDpsPerTick",
+      "value": 40,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 2,
+      "metricKey": "MetricBestWeaponDpsPerTick",
+      "value": 55,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 3,
+      "metricKey": "MetricBestWeaponDpsPerTick",
+      "value": 70,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 4,
+      "metricKey": "MetricBestWeaponDpsPerTick",
+      "value": 85,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 5,
+      "metricKey": "MetricBestWeaponDpsPerTick",
+      "value": 100,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 1,
+      "metricKey": "MetricConfusedDuration",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 2,
+      "metricKey": "MetricConfusedDuration",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 3,
+      "metricKey": "MetricConfusedDuration",
+      "value": 4,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 4,
+      "metricKey": "MetricConfusedDuration",
+      "value": 4,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 5,
+      "metricKey": "MetricConfusedDuration",
+      "value": 5,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 1,
+      "metricKey": "MetricDistractedDuration",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 2,
+      "metricKey": "MetricDistractedDuration",
+      "value": 4,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 3,
+      "metricKey": "MetricDistractedDuration",
+      "value": 4,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 4,
+      "metricKey": "MetricDistractedDuration",
+      "value": 5,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-ULT",
+      "rank": 5,
+      "metricKey": "MetricDistractedDuration",
+      "value": 5,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 1,
+      "metricKey": "MetricExtraLootChance",
+      "value": 3,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 2,
+      "metricKey": "MetricExtraLootChance",
+      "value": 6,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 3,
+      "metricKey": "MetricExtraLootChance",
+      "value": 9,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 4,
+      "metricKey": "MetricExtraLootChance",
+      "value": 12,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 5,
+      "metricKey": "MetricExtraLootChance",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 6,
+      "metricKey": "MetricExtraLootChance",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 7,
+      "metricKey": "MetricExtraLootChance",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 8,
+      "metricKey": "MetricExtraLootChance",
+      "value": 30,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 9,
+      "metricKey": "MetricExtraLootChance",
+      "value": 35,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 10,
+      "metricKey": "MetricExtraLootChance",
+      "value": 40,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P2",
+      "rank": 1,
+      "metricKey": "MetricGatherSpeed",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P2",
+      "rank": 2,
+      "metricKey": "MetricGatherSpeed",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P2",
+      "rank": 3,
+      "metricKey": "MetricGatherSpeed",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P2",
+      "rank": 4,
+      "metricKey": "MetricGatherSpeed",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P2",
+      "rank": 5,
+      "metricKey": "MetricGatherSpeed",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 1,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 2,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -10,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 3,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 4,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 5,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 1,
+      "metricKey": "MetricSwimSpeed",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 2,
+      "metricKey": "MetricSwimSpeed",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 3,
+      "metricKey": "MetricSwimSpeed",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 4,
+      "metricKey": "MetricSwimSpeed",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 5,
+      "metricKey": "MetricSwimSpeed",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 1,
+      "metricKey": "MetricDiveDuration",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 2,
+      "metricKey": "MetricDiveDuration",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 3,
+      "metricKey": "MetricDiveDuration",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 4,
+      "metricKey": "MetricDiveDuration",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 5,
+      "metricKey": "MetricDiveDuration",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 1,
+      "metricKey": "MetricStaminaRegen",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 2,
+      "metricKey": "MetricStaminaRegen",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 3,
+      "metricKey": "MetricStaminaRegen",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 4,
+      "metricKey": "MetricStaminaRegen",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 5,
+      "metricKey": "MetricStaminaRegen",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-T1-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "value": 43,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "value": 37,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "value": 32,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "value": 28,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "value": 25,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 58,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T1-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 52,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T1-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 47,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T1-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 43,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T1-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 40,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T2-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "value": 86,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "value": 74,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "value": 64,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "value": 56,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "value": 50,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 68,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T2-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 62,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T2-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 57,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T2-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 53,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T2-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 50,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 1,
+      "metricKey": "MetricTraumatizedDuration",
+      "value": 2,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 2,
+      "metricKey": "MetricTraumatizedDuration",
+      "value": 2,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 3,
+      "metricKey": "MetricTraumatizedDuration",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 4,
+      "metricKey": "MetricTraumatizedDuration",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 5,
+      "metricKey": "MetricTraumatizedDuration",
+      "value": 4,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 1,
+      "metricKey": "MetricDazed",
+      "value": 1,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 2,
+      "metricKey": "MetricDazed",
+      "value": 2,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 3,
+      "metricKey": "MetricDazed",
+      "value": 2,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 4,
+      "metricKey": "MetricDazed",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 5,
+      "metricKey": "MetricDazed",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-IMP",
+      "rank": 1,
+      "metricKey": "EffectDuration",
+      "value": 12,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-IMP",
+      "rank": 2,
+      "metricKey": "EffectDuration",
+      "value": 14,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-IMP",
+      "rank": 3,
+      "metricKey": "EffectDuration",
+      "value": 16,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-IMP",
+      "rank": 4,
+      "metricKey": "EffectDuration",
+      "value": 18,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-IMP",
+      "rank": 5,
+      "metricKey": "EffectDuration",
+      "value": 20,
+      "unit": "s"
+    },
+    {
+      "skillId": "BOTANY-T2-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 70
+    },
+    {
+      "skillId": "BOTANY-T2-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "BOTANY-T2-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 52,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "BOTANY-T2-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 45,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "BOTANY-T2-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 40
+    },
+    {
+      "skillId": "BOTANY-T3-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 106
+    },
+    {
+      "skillId": "BOTANY-T3-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 91,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "BOTANY-T3-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 78,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "BOTANY-T3-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 68,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "BOTANY-T3-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60
+    }
+  ]
 }

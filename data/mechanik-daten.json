@@ -7,10 +7,6 @@
     {
       "id": "MECHANICS-P1",
       "nameKey": "SkillMechanicsP1Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 10,
       "effectKey": "SkillMechanicsP1Desc",
       "metrics": [
         {
@@ -29,15 +25,18 @@
             40
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillMechanicsP1Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 10,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "MECHANICS-P2",
       "nameKey": "SkillMechanicsP2Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 5,
       "effectKey": "SkillMechanicsP2Desc",
       "metrics": [
         {
@@ -51,40 +50,45 @@
             25
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillMechanicsP2Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 5,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "MECHANICS-P3",
       "nameKey": "SkillMechanicsP3Name",
+      "effectKey": "SkillMechanicsP3Desc",
+      "metrics": [
+        {
+          "metricKey": "MetricSkillCooldownPercent",
+          "unit": "%",
+          "values": [
+            1.0,
+            2.5,
+            4.0,
+            5.5,
+            7.0
+          ]
+        }
+      ],
+      "descriptionKey": "SkillMechanicsP3Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "effectKey": "SkillMechanicsP3Desc",
-      "unlockDisplayed": 16,
-      "metrics": [
-        {
-          "metricKey": "MetricDurabilityLossReduction",
-          "unit": "%",
-          "values": [
-            5,
-            10,
-            15,
-            20,
-            25
-          ]
-        }
-      ]
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "MECHANICS-P4",
       "nameKey": "SkillMechanicsP4Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 5,
       "effectKey": "SkillMechanicsP4Desc",
-      "unlockDisplayed": 16,
+      "unlockDisplayed": 10,
       "metrics": [
         {
           "metricKey": "MetricResistance",
@@ -97,18 +101,21 @@
             20
           ]
         }
-      ]
-    },
-    {
-      "id": "MECHANICS-P5",
-      "nameKey": "SkillMechanicsP5Name",
+      ],
+      "descriptionKey": "SkillMechanicsP4Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 10,
+      "parent": null
+    },
+    {
+      "id": "MECHANICS-P5",
+      "nameKey": "SkillMechanicsP5Name",
       "effectKey": "SkillMechanicsP5Desc",
       "durationReductionPercent": 20,
-      "unlockDisplayed": 31,
+      "unlockDisplayed": 20,
       "metrics": [
         {
           "metricKey": "MetricDebuffReductionChance",
@@ -121,30 +128,36 @@
             100
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillMechanicsP5Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 5,
+      "gate": 20,
+      "parent": null
     },
     {
       "id": "MECHANICS-T1",
       "nameKey": "SkillMechanicsT1Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T1",
-      "max": 1,
       "effectKey": "SkillMechanicsT1Desc",
       "baseStaminaCost": 65,
       "baseCooldownSeconds": 50,
       "buffDurationSeconds": 4,
       "baseProcChancePercent": 25,
       "debuffKey": "EffectRooted",
-      "debuffDurationSeconds": 2
+      "debuffDurationSeconds": 2,
+      "descriptionKey": "SkillMechanicsT1Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T1",
+      "max": 1,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "MECHANICS-T1-CD",
       "nameKey": "SkillMechanicsT1CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T1",
-      "max": 5,
       "effectKey": "SkillMechanicsT1CooldownDesc",
       "metrics": [
         {
@@ -158,15 +171,18 @@
             25
           ]
         }
-      ]
-    },
-    {
-      "id": "MECHANICS-T1-STA",
-      "nameKey": "SkillMechanicsT1StaminaName",
+      ],
+      "descriptionKey": "SkillMechanicsT1CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "MECHANICS-T1"
+    },
+    {
+      "id": "MECHANICS-T1-STA",
+      "nameKey": "SkillMechanicsT1StaminaName",
       "effectKey": "SkillMechanicsT1StaminaDesc",
       "metrics": [
         {
@@ -181,15 +197,18 @@
             40
           ]
         }
-      ]
-    },
-    {
-      "id": "MECHANICS-T1-IMP",
-      "nameKey": "SkillMechanicsT1ImpactName",
+      ],
+      "descriptionKey": "SkillMechanicsT1StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "MECHANICS-T1"
+    },
+    {
+      "id": "MECHANICS-T1-IMP",
+      "nameKey": "SkillMechanicsT1ImpactName",
       "effectKey": "SkillMechanicsT1ImpactDesc",
       "metrics": [
         {
@@ -203,70 +222,86 @@
             100
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillMechanicsT1ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T1",
+      "max": 5,
+      "gate": 1,
+      "parent": "MECHANICS-T1"
     },
     {
       "id": "MECHANICS-T1-WAY-1",
       "nameKey": "SkillMechanicsT1Way1Name",
+      "effectKey": "SkillMechanicsT1Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillMechanicsT1Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillMechanicsT1Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "MECHANICS-T1"
     },
     {
       "id": "MECHANICS-T1-WAY-2",
       "nameKey": "SkillMechanicsT1Way2Name",
+      "effectKey": "SkillMechanicsT1Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillMechanicsT1Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillMechanicsT1Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "MECHANICS-T1"
     },
     {
       "id": "MECHANICS-T2",
       "nameKey": "SkillMechanicsT2Name",
+      "effectKey": "SkillMechanicsT2Desc",
+      "baseStaminaCost": 75,
+      "baseCooldownSeconds": 80,
+      "objectDurationSeconds": 5,
+      "unlockDisplayed": 10,
+      "radiusMeters": 10,
+      "descriptionKey": "SkillMechanicsT2Desc",
       "kind": "Aktiv",
       "kindKey": "KindActive",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillMechanicsT2Desc",
-      "baseStaminaCost": 75,
-      "baseCooldownSeconds": 100,
-      "objectDurationSeconds": 5,
-      "unlockDisplayed": 16
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "MECHANICS-T2-CD",
       "nameKey": "SkillMechanicsT2CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T2",
-      "max": 5,
       "effectKey": "SkillMechanicsT2CooldownDesc",
       "metrics": [
         {
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            86,
-            74,
-            64,
-            56,
-            50
+            70,
+            60,
+            52,
+            45,
+            40
           ]
         }
-      ]
-    },
-    {
-      "id": "MECHANICS-T2-STA",
-      "nameKey": "SkillMechanicsT2StaminaName",
+      ],
+      "descriptionKey": "SkillMechanicsT2CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "MECHANICS-T2"
+    },
+    {
+      "id": "MECHANICS-T2-STA",
+      "nameKey": "SkillMechanicsT2StaminaName",
       "effectKey": "SkillMechanicsT2StaminaDesc",
       "metrics": [
         {
@@ -281,15 +316,18 @@
             50
           ]
         }
-      ]
-    },
-    {
-      "id": "MECHANICS-T2-IMP",
-      "nameKey": "SkillMechanicsT2ImpactName",
+      ],
+      "descriptionKey": "SkillMechanicsT2StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "MECHANICS-T2"
+    },
+    {
+      "id": "MECHANICS-T2-IMP",
+      "nameKey": "SkillMechanicsT2ImpactName",
       "effectKey": "SkillMechanicsT2ImpactDesc",
       "metrics": [
         {
@@ -303,72 +341,87 @@
             10
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillMechanicsT2ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T2",
+      "max": 5,
+      "gate": 1,
+      "parent": "MECHANICS-T2"
     },
     {
       "id": "MECHANICS-T2-WAY-1",
       "nameKey": "SkillMechanicsT2Way1Name",
+      "effectKey": "SkillMechanicsT2Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillMechanicsT2Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillMechanicsT2Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "MECHANICS-T2"
     },
     {
       "id": "MECHANICS-T2-WAY-2",
       "nameKey": "SkillMechanicsT2Way2Name",
+      "effectKey": "SkillMechanicsT2Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillMechanicsT2Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillMechanicsT2Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "MECHANICS-T2"
     },
     {
       "id": "MECHANICS-T3",
       "nameKey": "SkillMechanicsT3Name",
+      "effectKey": "SkillMechanicsT3Desc",
+      "baseStaminaCost": 85,
+      "baseCooldownSeconds": 120,
+      "confusedDurationSeconds": 3,
+      "dazedDurationSeconds": 3,
+      "blindedDurationSeconds": 2,
+      "unlockDisplayed": 25,
+      "descriptionKey": "SkillMechanicsT3Desc",
       "kind": "Aktiv",
       "kindKey": "KindActive",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillMechanicsT3Desc",
-      "baseStaminaCost": 85,
-      "baseCooldownSeconds": 150,
-      "confusedDurationSeconds": 3,
-      "dazedDurationSeconds": 3,
-      "blindedDurationSeconds": 2,
-      "unlockDisplayed": 31
+      "gate": 25,
+      "parent": null
     },
     {
       "id": "MECHANICS-T3-CD",
       "nameKey": "SkillMechanicsT3CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T3",
-      "max": 5,
       "effectKey": "SkillMechanicsT3CooldownDesc",
       "metrics": [
         {
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            129,
-            111,
-            96,
-            84,
-            75
+            106,
+            91,
+            78,
+            68,
+            60
           ]
         }
-      ]
-    },
-    {
-      "id": "MECHANICS-T3-STA",
-      "nameKey": "SkillMechanicsT3StaminaName",
+      ],
+      "descriptionKey": "SkillMechanicsT3CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "MECHANICS-T3"
+    },
+    {
+      "id": "MECHANICS-T3-STA",
+      "nameKey": "SkillMechanicsT3StaminaName",
       "effectKey": "SkillMechanicsT3StaminaDesc",
       "metrics": [
         {
@@ -383,15 +436,18 @@
             60
           ]
         }
-      ]
-    },
-    {
-      "id": "MECHANICS-T3-IMP",
-      "nameKey": "SkillMechanicsT3ImpactName",
+      ],
+      "descriptionKey": "SkillMechanicsT3StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "MECHANICS-T3"
+    },
+    {
+      "id": "MECHANICS-T3-IMP",
+      "nameKey": "SkillMechanicsT3ImpactName",
       "effectKey": "SkillMechanicsT3ImpactDesc",
       "metrics": [
         {
@@ -416,42 +472,51 @@
             5
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillMechanicsT3ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T3",
+      "max": 5,
+      "gate": 1,
+      "parent": "MECHANICS-T3"
     },
     {
       "id": "MECHANICS-T3-WAY-1",
       "nameKey": "SkillMechanicsT3Way1Name",
+      "effectKey": "SkillMechanicsT3Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillMechanicsT3Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillMechanicsT3Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "MECHANICS-T3"
     },
     {
       "id": "MECHANICS-T3-WAY-2",
       "nameKey": "SkillMechanicsT3Way2Name",
+      "effectKey": "SkillMechanicsT3Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillMechanicsT3Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillMechanicsT3Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "MECHANICS-T3"
     },
     {
       "id": "MECHANICS-ULT",
       "nameKey": "SkillMechanicsUltName",
-      "kind": "Ultimate",
-      "kindKey": "KindUltimate",
-      "tier": "ULT",
-      "max": 5,
       "effectKey": "SkillMechanicsUltDesc",
       "objectDurationSeconds": 900,
       "ammo": 120,
       "objectHpPercentOwnerMaxHp": 30,
       "maxActiveTurrets": 1,
       "weaponDpsReferenceKey": "RuleBestWeaponDps",
-      "unlockDisplayed": 46,
+      "unlockDisplayed": 45,
       "metrics": [
         {
           "metricKey": "MetricStaminaCost",
@@ -488,7 +553,14 @@
           ]
         }
       ],
-      "vulnerableDamageBonusPercent": 25
+      "vulnerableDamageBonusPercent": 25,
+      "descriptionKey": "SkillMechanicsUltDesc",
+      "kind": "Ultimate",
+      "kindKey": "KindUltimate",
+      "tier": "ULT",
+      "max": 5,
+      "gate": 45,
+      "parent": null
     }
   ],
   "levels": [
@@ -594,41 +666,6 @@
       "skillId": "MECHANICS-P2",
       "rank": 5,
       "metricKey": "MetricGatherSpeed",
-      "value": 25,
-      "unit": "%"
-    },
-    {
-      "skillId": "MECHANICS-P3",
-      "rank": 1,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 5,
-      "unit": "%"
-    },
-    {
-      "skillId": "MECHANICS-P3",
-      "rank": 2,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 10,
-      "unit": "%"
-    },
-    {
-      "skillId": "MECHANICS-P3",
-      "rank": 3,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 15,
-      "unit": "%"
-    },
-    {
-      "skillId": "MECHANICS-P3",
-      "rank": 4,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 20,
-      "unit": "%"
-    },
-    {
-      "skillId": "MECHANICS-P3",
-      "rank": 5,
-      "metricKey": "MetricDurabilityLossReduction",
       "value": 25,
       "unit": "%"
     },
@@ -813,41 +850,6 @@
       "unit": "%"
     },
     {
-      "skillId": "MECHANICS-T2-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 86,
-      "unit": "s"
-    },
-    {
-      "skillId": "MECHANICS-T2-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 74,
-      "unit": "s"
-    },
-    {
-      "skillId": "MECHANICS-T2-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 64,
-      "unit": "s"
-    },
-    {
-      "skillId": "MECHANICS-T2-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 56,
-      "unit": "s"
-    },
-    {
-      "skillId": "MECHANICS-T2-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 50,
-      "unit": "s"
-    },
-    {
       "skillId": "MECHANICS-T2-STA",
       "rank": 1,
       "metricKey": "MetricStaminaCost",
@@ -920,41 +922,6 @@
       "rank": 5,
       "metricKey": "MetricDespawnDelay",
       "value": 10,
-      "unit": "s"
-    },
-    {
-      "skillId": "MECHANICS-T3-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 129,
-      "unit": "s"
-    },
-    {
-      "skillId": "MECHANICS-T3-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 111,
-      "unit": "s"
-    },
-    {
-      "skillId": "MECHANICS-T3-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 96,
-      "unit": "s"
-    },
-    {
-      "skillId": "MECHANICS-T3-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 84,
-      "unit": "s"
-    },
-    {
-      "skillId": "MECHANICS-T3-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 75,
       "unit": "s"
     },
     {
@@ -1176,6 +1143,120 @@
       "metricKey": "MetricTurretDps",
       "value": 300,
       "unit": "%"
+    },
+    {
+      "skillId": "MECHANICS-T2-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 70
+    },
+    {
+      "skillId": "MECHANICS-T2-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MECHANICS-T2-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 52,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MECHANICS-T2-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 45,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MECHANICS-T2-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 40
+    },
+    {
+      "skillId": "MECHANICS-T3-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 106
+    },
+    {
+      "skillId": "MECHANICS-T3-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 91,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MECHANICS-T3-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 78,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MECHANICS-T3-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 68,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MECHANICS-T3-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60
+    },
+    {
+      "skillId": "MECHANICS-P3",
+      "rank": 1,
+      "metricKey": "MetricSkillCooldownPercent",
+      "unit": "%",
+      "value": 1.0
+    },
+    {
+      "skillId": "MECHANICS-P3",
+      "rank": 2,
+      "metricKey": "MetricSkillCooldownPercent",
+      "unit": "%",
+      "value": 2.5,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MECHANICS-P3",
+      "rank": 3,
+      "metricKey": "MetricSkillCooldownPercent",
+      "unit": "%",
+      "value": 4.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MECHANICS-P3",
+      "rank": 4,
+      "metricKey": "MetricSkillCooldownPercent",
+      "unit": "%",
+      "value": 5.5,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MECHANICS-P3",
+      "rank": 5,
+      "metricKey": "MetricSkillCooldownPercent",
+      "unit": "%",
+      "value": 7.0
     }
   ],
   "iconVariants": {

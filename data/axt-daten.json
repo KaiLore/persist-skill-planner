@@ -10,7 +10,7 @@
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
-      "max": 15,
+      "max": 10,
       "gate": 0,
       "parent": null,
       "order": null,
@@ -32,15 +32,11 @@
               26,
               29,
               32,
-              35,
-              37,
-              39,
-              41,
-              43,
-              45
+              35
             ]
           }
-        ]
+        ],
+        "max": 10
       },
       "descriptionKey": "SkillAxeP1Desc"
     },
@@ -50,7 +46,7 @@
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
-      "max": 5,
+      "max": 10,
       "gate": 0,
       "parent": null,
       "order": null,
@@ -67,10 +63,16 @@
               6,
               9,
               12,
-              15
+              15,
+              17,
+              19,
+              21,
+              23,
+              25
             ]
           }
-        ]
+        ],
+        "max": 10
       },
       "descriptionKey": "SkillAxeP2Desc"
     },
@@ -81,7 +83,7 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "gate": 16,
+      "gate": 10,
       "parent": null,
       "order": null,
       "details": {
@@ -111,7 +113,7 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "gate": 31,
+      "gate": 20,
       "parent": null,
       "order": null,
       "details": {
@@ -155,7 +157,16 @@
         "rangeMeters": 3.5,
         "attackConeDegrees": 90
       },
-      "descriptionKey": "SkillAxeT1Desc"
+      "descriptionKey": "SkillAxeT1Desc",
+      "effectiveEffects": [
+        {
+          "slot": "effect0",
+          "metricKey": "MetricActiveWeaponDps",
+          "unit": "%",
+          "base": 150
+        }
+      ],
+      "effectiveDescriptionKey": "SkillAxeT1EffectiveDesc"
     },
     {
       "id": "AXES-T1-CD",
@@ -291,7 +302,7 @@
       "kindKey": "KindActive",
       "tier": "T2",
       "max": 1,
-      "gate": 16,
+      "gate": 10,
       "parent": null,
       "order": null,
       "details": {
@@ -299,7 +310,7 @@
         "nameKey": "SkillAxeT2Name",
         "effectKey": "SkillAxeT2Desc",
         "baseStaminaCost": 75,
-        "baseCooldownSeconds": 100,
+        "baseCooldownSeconds": 80,
         "baseActiveWeaponDpsPercent": 250,
         "crippledDurationSeconds": 4,
         "buffDurationSeconds": 5,
@@ -308,7 +319,34 @@
         "rangeMeters": 3.5,
         "attackConeDegrees": 90
       },
-      "descriptionKey": "SkillAxeT2Desc"
+      "descriptionKey": "SkillAxeT2Desc",
+      "effectiveEffects": [
+        {
+          "slot": "effect0",
+          "metricKey": "MetricActiveWeaponDps",
+          "unit": "%",
+          "base": 250
+        },
+        {
+          "slot": "effect1",
+          "metricKey": "MetricCrippleDuration",
+          "unit": "s",
+          "base": 4
+        },
+        {
+          "slot": "effect2",
+          "metricKey": "EffectDuration",
+          "unit": "s",
+          "base": 5
+        },
+        {
+          "slot": "effect3",
+          "metricKey": "MetricBuffCritDamage",
+          "unit": "%",
+          "base": 25
+        }
+      ],
+      "effectiveDescriptionKey": "SkillAxeT2EffectiveDesc"
     },
     {
       "id": "AXES-T2-CD",
@@ -329,11 +367,11 @@
             "metricKey": "MetricCooldown",
             "unit": "s",
             "values": [
-              86,
-              74,
-              64,
-              56,
-              50
+              70,
+              60,
+              52,
+              45,
+              40
             ]
           }
         ]
@@ -477,7 +515,7 @@
       "kindKey": "KindActive",
       "tier": "T3",
       "max": 1,
-      "gate": 31,
+      "gate": 25,
       "parent": null,
       "order": null,
       "details": {
@@ -485,12 +523,21 @@
         "nameKey": "SkillAxeT3Name",
         "effectKey": "SkillAxeT3Desc",
         "baseStaminaCost": 85,
-        "baseCooldownSeconds": 150,
+        "baseCooldownSeconds": 120,
         "buffDurationSeconds": 10,
         "baseDamageBonusPercent": 65,
         "requiresActiveWeaponKey": "LabelTreeAxeName"
       },
-      "descriptionKey": "SkillAxeT3Desc"
+      "descriptionKey": "SkillAxeT3Desc",
+      "effectiveEffects": [
+        {
+          "slot": "effect0",
+          "metricKey": "MetricDamageBonus",
+          "unit": "%",
+          "base": 65
+        }
+      ],
+      "effectiveDescriptionKey": "SkillAxeT3EffectiveDesc"
     },
     {
       "id": "AXES-T3-CD",
@@ -511,11 +558,11 @@
             "metricKey": "MetricCooldown",
             "unit": "s",
             "values": [
-              129,
-              111,
-              96,
-              84,
-              75
+              106,
+              91,
+              78,
+              68,
+              60
             ]
           }
         ]
@@ -626,7 +673,7 @@
       "kindKey": "KindUltimate",
       "tier": "ULT",
       "max": 5,
-      "gate": 50,
+      "gate": 45,
       "parent": null,
       "order": null,
       "details": {
@@ -679,146 +726,6 @@
     }
   ],
   "levels": [
-    {
-      "skillId": "AXES-P1",
-      "rank": 1,
-      "metricKey": "MetricDamageBonus",
-      "value": 4,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P1",
-      "rank": 2,
-      "metricKey": "MetricDamageBonus",
-      "value": 8,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P1",
-      "rank": 3,
-      "metricKey": "MetricDamageBonus",
-      "value": 12,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P1",
-      "rank": 4,
-      "metricKey": "MetricDamageBonus",
-      "value": 16,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P1",
-      "rank": 5,
-      "metricKey": "MetricDamageBonus",
-      "value": 20,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P1",
-      "rank": 6,
-      "metricKey": "MetricDamageBonus",
-      "value": 23,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P1",
-      "rank": 7,
-      "metricKey": "MetricDamageBonus",
-      "value": 26,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P1",
-      "rank": 8,
-      "metricKey": "MetricDamageBonus",
-      "value": 29,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P1",
-      "rank": 9,
-      "metricKey": "MetricDamageBonus",
-      "value": 32,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P1",
-      "rank": 10,
-      "metricKey": "MetricDamageBonus",
-      "value": 35,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P1",
-      "rank": 11,
-      "metricKey": "MetricDamageBonus",
-      "value": 37,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P1",
-      "rank": 12,
-      "metricKey": "MetricDamageBonus",
-      "value": 39,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P1",
-      "rank": 13,
-      "metricKey": "MetricDamageBonus",
-      "value": 41,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P1",
-      "rank": 14,
-      "metricKey": "MetricDamageBonus",
-      "value": 43,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P1",
-      "rank": 15,
-      "metricKey": "MetricDamageBonus",
-      "value": 45,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P2",
-      "rank": 1,
-      "metricKey": "MetricAttackSpeed",
-      "value": 3,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P2",
-      "rank": 2,
-      "metricKey": "MetricAttackSpeed",
-      "value": 6,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P2",
-      "rank": 3,
-      "metricKey": "MetricAttackSpeed",
-      "value": 9,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P2",
-      "rank": 4,
-      "metricKey": "MetricAttackSpeed",
-      "value": 12,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-P2",
-      "rank": 5,
-      "metricKey": "MetricAttackSpeed",
-      "value": 15,
-      "unit": "%"
-    },
     {
       "skillId": "AXES-P3",
       "rank": 1,
@@ -965,41 +872,6 @@
       "unitKey": "UnitStamina"
     },
     {
-      "skillId": "AXES-T2-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 86,
-      "unit": "s"
-    },
-    {
-      "skillId": "AXES-T2-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 74,
-      "unit": "s"
-    },
-    {
-      "skillId": "AXES-T2-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 64,
-      "unit": "s"
-    },
-    {
-      "skillId": "AXES-T2-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 56,
-      "unit": "s"
-    },
-    {
-      "skillId": "AXES-T2-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 50,
-      "unit": "s"
-    },
-    {
       "skillId": "AXES-T2-STA",
       "rank": 1,
       "metricKey": "MetricStaminaCost",
@@ -1038,41 +910,6 @@
       "value": 50,
       "unit": "Ausdauer",
       "unitKey": "UnitStamina"
-    },
-    {
-      "skillId": "AXES-T3-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 129,
-      "unit": "s"
-    },
-    {
-      "skillId": "AXES-T3-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 111,
-      "unit": "s"
-    },
-    {
-      "skillId": "AXES-T3-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 96,
-      "unit": "s"
-    },
-    {
-      "skillId": "AXES-T3-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 84,
-      "unit": "s"
-    },
-    {
-      "skillId": "AXES-T3-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 75,
-      "unit": "s"
     },
     {
       "skillId": "AXES-T3-STA",
@@ -1437,6 +1274,226 @@
       "metricKey": "MetricActiveWeaponDps",
       "value": 200,
       "unit": "%"
+    },
+    {
+      "skillId": "AXES-T2-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 70
+    },
+    {
+      "skillId": "AXES-T2-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "AXES-T2-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 52,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "AXES-T2-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 45,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "AXES-T2-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 40
+    },
+    {
+      "skillId": "AXES-T3-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 106
+    },
+    {
+      "skillId": "AXES-T3-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 91,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "AXES-T3-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 78,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "AXES-T3-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 68,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "AXES-T3-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60
+    },
+    {
+      "skillId": "AXES-P1",
+      "rank": 1,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 4
+    },
+    {
+      "skillId": "AXES-P1",
+      "rank": 2,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 8
+    },
+    {
+      "skillId": "AXES-P1",
+      "rank": 3,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 12
+    },
+    {
+      "skillId": "AXES-P1",
+      "rank": 4,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 16
+    },
+    {
+      "skillId": "AXES-P1",
+      "rank": 5,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 20
+    },
+    {
+      "skillId": "AXES-P1",
+      "rank": 6,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 23
+    },
+    {
+      "skillId": "AXES-P1",
+      "rank": 7,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 26
+    },
+    {
+      "skillId": "AXES-P1",
+      "rank": 8,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 29
+    },
+    {
+      "skillId": "AXES-P1",
+      "rank": 9,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 32
+    },
+    {
+      "skillId": "AXES-P1",
+      "rank": 10,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 35
+    },
+    {
+      "skillId": "AXES-P2",
+      "rank": 1,
+      "metricKey": "MetricAttackSpeed",
+      "unit": "%",
+      "value": 3
+    },
+    {
+      "skillId": "AXES-P2",
+      "rank": 2,
+      "metricKey": "MetricAttackSpeed",
+      "unit": "%",
+      "value": 6
+    },
+    {
+      "skillId": "AXES-P2",
+      "rank": 3,
+      "metricKey": "MetricAttackSpeed",
+      "unit": "%",
+      "value": 9
+    },
+    {
+      "skillId": "AXES-P2",
+      "rank": 4,
+      "metricKey": "MetricAttackSpeed",
+      "unit": "%",
+      "value": 12
+    },
+    {
+      "skillId": "AXES-P2",
+      "rank": 5,
+      "metricKey": "MetricAttackSpeed",
+      "unit": "%",
+      "value": 15
+    },
+    {
+      "skillId": "AXES-P2",
+      "rank": 6,
+      "metricKey": "MetricAttackSpeed",
+      "unit": "%",
+      "value": 17,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "AXES-P2",
+      "rank": 7,
+      "metricKey": "MetricAttackSpeed",
+      "unit": "%",
+      "value": 19,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "AXES-P2",
+      "rank": 8,
+      "metricKey": "MetricAttackSpeed",
+      "unit": "%",
+      "value": 21,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "AXES-P2",
+      "rank": 9,
+      "metricKey": "MetricAttackSpeed",
+      "unit": "%",
+      "value": 23,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "AXES-P2",
+      "rank": 10,
+      "metricKey": "MetricAttackSpeed",
+      "unit": "%",
+      "value": 25
     }
   ],
   "iconVariants": {

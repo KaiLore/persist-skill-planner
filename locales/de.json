@@ -4,7 +4,7 @@
   "label": "Deutsch",
   "texts": {
     "LabelLanguage": "Sprache",
-    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.14.8",
+    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.15.0",
     "TitleCharPlanner": "Charakter & Skill Planner",
     "HintTreeCount": "25 Bäume · Waffen, Berufe, Rüstungen und Sonstiges · offline",
     "LabelCharakterUndBadges": "Charakter und Badges",
@@ -65,10 +65,10 @@
     "HintOpenOffline": "Zum Planen diese HTML-Datei herunterladen und im Browser öffnen. Wird dieser Text nicht ersetzt, führt die Vorschau kein JavaScript aus.",
     "TitleWeaponSpecials": "Waffenspecials",
     "WeaponSpecialsSource": "Grundwerte aus deutschen Spiel-Tooltips, vom Spieler am 27.10.2026 bestätigt (0.7.0.0). Skillverbesserungen werden hier nicht eingerechnet.",
-    "HintSkillInteractionDetail": "Linksklick: +1 · Rechtsklick: −1 · Ein Klick auf einen höheren Skill erhöht das geplante Baumlevel und den Badge-Bedarf automatisch. Ultimate setzt Baumlevel 50 mit sieben regulären Badges und einem Ultimate Badge voraus. Ways benötigen weiterhin elf investierte Zweigpunkte. Baumfarben nach Mindest-Charakterstufe: Weiß ≤20 · Blau ≤40 · Violett ≤60 · Gold >60 · Tastatur: Enter / Leertaste +1, Minus / Entf −1. Skillinfos beim Überfahren oder Fokussieren.",
+    "HintSkillInteractionDetail": "Linksklick: +1 · Rechtsklick: −1 · Passiva ab 0/10/20 vergebenen Baumpunkten, aktive Fähigkeiten ab 0/10/25 und Ultimate ab 45. Ways benötigen elf investierte Zweigpunkte. Volle Punktebudgets werden bei weiterer Skillvergabe automatisch per Badge erweitert. Strg halten für Effekt-Erklärungen.",
     "ReqWay": "11 P. im Skill",
     "ReqBase": "Basis nötig",
-    "ReqGate": "Baumlevel {count}",
+    "ReqGate": "{count} vergebene P.",
     "ReqStart": "Ab Start",
     "SkillRankLabel": "{name}, Rang {rank} von {max}",
     "WarnSkillPrerequisites": "Voraussetzungen nicht erfüllt. Dieser Skill ist im Plan nicht nutzbar. Investiere die erforderlichen Punkte erneut oder entferne den Skill. Auch abhängige Verstärker und Ways benötigen gültige Voraussetzungen.",
@@ -121,15 +121,16 @@
     "SourceUserReadout": "Im Spiel abgelesen",
 
     "TitleSources": "Quellen und Regeln",
-    "PatchDataStatus": "Datenstand: Spielpatch 0.7.0.7. Nahkampfreichweiten und Angriffswinkel aus 0.7.0.6 sind berücksichtigt. Wo ältere Patches nur Spannweiten nennen, sind geschätzte Zwischenränge mit ≈ gekennzeichnet.",
+    "PatchDataStatus": "Datenstand: Spielpatch 0.7.0.8. Freischaltungen verwenden ausgegebene Skillpunkte. Nicht vollständig veröffentlichte Rangstaffeln sind als Schätzwerte mit ≈ gekennzeichnet.",
+    "RulePatchExtras": "Patch 0.7.0.8: Survival-Waffenschaden je Bonuslevel 3/4/5/6/7 %. Kritischer Schaden und Kopfschussschaden als Perks insgesamt 8/13/16 %. Die medizinische Grund-Anwendungszeit beträgt 1 s; medizinische Grundheilung steigt um 20 %. Offensivmods und Nahrungsbuffs wurden ebenfalls angepasst. Modifikationen (T1/T2/T3): Lethal kritischer Schaden 2/4/8 %, Davidic Waffenschaden gegen Elite/Bosse 4/8/16 %, Predator gegen Nicht-Elite-Tiere 5/10/20 %, Ruthless gegen Nicht-Elite-NPCs 4/8/16 %, Homicidal gegen Spieler 3/6/12 %. Nahrung: Waffenschaden 5/10/20 %, kritische Trefferchance 3/6/12 %.",
     "PatchCombatRules": "Spielpatch 0.7.0.0: Schadensboni werden innerhalb desselben Keyword-Buckets addiert und zwischen Buckets multipliziert. Der Planner berechnet keine vollständigen Kampfschäden. Blutung, Feuer und Gift umgehen Schilde. Genauigkeit beeinflusst Streuung und Kamerarückstoß; der frühere Rückstoß-Stat entfällt. Waffenspecials bleiben davon getrennt: Alle Schrotflinten besitzen Streuschuss (kegelförmige Projektile) und Rückstoß (Zurückstoßen von Nicht-Spielern); Schwerter besitzen Riposte und Momentum. Bei Fähigkeiten mit aktiven Waffen-DPS ist der Wert im Charaktermenü mit gezogener passender Waffe maßgeblich, nicht die DPS im Gegenstands-Tooltip. Buffs werden im Charaktermenü geprüft.",
-    "RuleMeleeGeometry": "Seit 0.7.0.6 haben Nahkampfwaffen einen 90°-Angriffswinkel. Normale Nahkampf-Skillangriffe verwenden 3,5 m Reichweite und einen schmalen 90°-Bogen. Hurricane Blade und Berserker Spirit treffen im weiten 180°-Bogen, Bringing the Pain rund um dich (360°). Curare Curse trifft mit Nahkampfwaffen rund um dich (360°). Resurrection, No One Left Behind und Suppressive Fire haben 3,5 m Reichweite. Titan Turret profitiert seit dem Bugfix von +25 % Schaden gegen Verwundbare Ziele.",
+    "RuleMeleeGeometry": "Seit 0.7.0.6 haben Nahkampfwaffen einen 90°-Angriffswinkel. Normale Nahkampf-Skillangriffe verwenden 3,5 m Reichweite und einen schmalen 90°-Bogen. Hurricane Blade und Berserker Spirit treffen im weiten 180°-Bogen, Bringing the Pain rund um dich (360°). Curare Curse trifft mit Nahkampfwaffen rund um dich (360°). Resurrection und Suppressive Fire haben 3,5 m Reichweite. No One Left Behind wirkt seit 0.7.0.8 auf Gruppenmitglieder im Umkreis von 8 m. Titan Turret profitiert seit dem Bugfix von +25 % Schaden gegen Verwundbare Ziele.",
     "RuleBestWeaponDpsDetail": "Seit 0.7.0.1 verwenden Titan Turret, Fungal Fallout, Battlefield Bulwark, Electric Field, Overcharge und Anarchist’s Revolution die höchste Basis-Waffen-DPS der Charakterwaffen. Waffenspezifische Boni wie Rückenstich, kritischer Schaden und Schaden aus Waffenspecials werden nicht übernommen. Dies ist eine andere Referenz als die verstärkte aktive Waffen-DPS.",
     "SourcePlannerCredits": "Inoffizieller Community-Planner für Persist Online. Grundlage: Skill Planner 1.0 von Avalon [Westwood] (NA), 05.05.2026; aktuelle Skillwerte aus Spiel-Tooltips und Spielbeobachtungen vom Oktober 2026. Das Spiel befindet sich in Entwicklung; Werte können sich ändern.",
     "TitleCharacterBadges": "Charakterstufe und Badges",
     "RuleBadgeProgression": "Ab Charakterstufe 10 gibt jede Stufe einen regulären Badge. Auf 45, 55, 65, 75 und 85 gibt es stattdessen einen Ultimate Badge. Silberne Sterne stehen für reguläre, goldene für Ultimate Badges. Je ein regulärer Badge erweitert einen Baum um fünf Stufen von 10 bis 45; ein Ultimate Badge öffnet 46–50. Baum-EP müssen unabhängig von der Charakterstufe erspielt werden.",
-    "NoteTreeLevelUnlock": "Es ist nicht nötig, Punkte in den Baum zu investieren, um höhere Tiers freizuschalten. Man kann einen Baum bis Level 50 freispielen, ohne einen Skillpunkt auszugeben. Badges erweitern das Baumlevel unabhängig von der Punkteverteilung. Um Ways freizuschalten und Skillboni zu erhalten, müssen die Punkte in die jeweiligen Skills investiert werden.",
-    "RuleTierUnlockCounting": "Freischaltungen richten sich nach dem Baumlevel: T2 und das entsprechende Passiv ab 16, T3 und das entsprechende Passiv ab 31, Ultimate ab 50. Vergebene Skillpunkte sind dafür nicht erforderlich.",
+    "NoteTreeLevelUnlock": "Badges erweitern das Baumlevel und das verfügbare Punktebudget. Seit 0.7.0.8 werden höhere Tiers durch ausgegebene Skillpunkte freigeschaltet. Ways benötigen weiterhin elf investierte Punkte im jeweiligen Skillzweig.",
+    "RuleTierUnlockCounting": "Freischaltungen zählen bereits vergebene Skillpunkte im Baum. Passiva benötigen 0 / 10 / 20 Punkte, aktive Fähigkeiten 0 / 10 / 25 Punkte und Ultimate 45 Punkte. Ein erhöhtes Baumlevel allein erfüllt diese Voraussetzungen nicht.",
     "RuleLevelLock": "Mit „Auf Charakterstufe begrenzen“ sind Badge- und Perk-Ausgaben auf die gewählte Charakterstufe beschränkt. Ohne Sperre lässt sich frei vorausplanen; die benötigte Charakterstufe wird angezeigt. Ein bereits zu großer Plan muss vor Aktivierung der Sperre reduziert oder die Charakterstufe erhöht werden.",
     "TitlePlanAndReset": "Planung und Zurücksetzen",
     "RulePlanAndReset": "Jede Baumstufe gibt einen Skillpunkt. Beim Zurücknehmen von Skillpunkten reduziert der Planner das geplante Baumlevel und den Badge-Bedarf automatisch auf das für die verbleibenden Skills nötige Niveau. Das Baumlevel kann auch unabhängig von der Punktevergabe über die Auswahl am Skillbaum geplant werden. Seit Spielpatch 0.7.0.0 können Amnesia Pills auch investierte Badges des gewählten Skillbaums zurückgeben. Die automatische Reduktion hier beschreibt die Planung, nicht den vollständigen Ingame-Resetablauf.",
@@ -199,6 +200,7 @@
     "MsgBuildLinkLoaded": "Build aus URL geladen.",
     "MsgBuildLinkRejected": "Ungültiger oder nicht unterstützter Build-Link. Dein vorhandener Build bleibt erhalten.",
     "ErrBuildLink": "Ungültiger oder nicht unterstützter Build-Link.",
+    "MsgBuildAdjusted": "Build geladen. Ränge oberhalb der neuen Grenzen wurden reduziert; diese Punkte sind wieder frei.",
 
     "TreeAssaultRifleName": "Sturmgewehre",
 
@@ -206,7 +208,7 @@
     "SkillAssaultRifleP1Desc": "Erhöht den Schaden mit aktivem Sturmgewehr.",
 
     "SkillAssaultRifleP2Name": "Notfall-Nachladen",
-    "SkillAssaultRifleP2Desc": "Erhöht die Nachladegeschwindigkeit mit aktivem Sturmgewehr.",
+    "SkillAssaultRifleP2Desc": "Verringert die Nachladezeit bei aktiver passender Waffe.",
 
     "SkillAssaultRifleP3Name": "Regelmäßige Funktionsprüfungen",
     "SkillAssaultRifleP3Desc": "Reduziert den Haltbarkeitsverlust beim Schießen mit aktivem Sturmgewehr.",
@@ -228,7 +230,7 @@
     "SkillAssaultRifleT1ImpactDesc": "Verbessert Schadensbonus.",
 
     "SkillAssaultRifleT1Way1Name": "Weg des Unvergänglichen",
-    "SkillAssaultRifleT1Way1Desc": "Verlängert den Statuseffekt um 2 s.",
+    "SkillAssaultRifleT1Way1Desc": "Verlängert den Statuseffekt um 3 s.",
 
     "SkillAssaultRifleT1Way2Name": "Weg des Berserkers",
     "SkillAssaultRifleT1Way2Desc": "Zusätzlich +25 % Schaden.",
@@ -282,7 +284,7 @@
     "SkillMachineGunP1Desc": "Erhöht den Schaden mit aktivem Maschinengewehr.",
 
     "SkillMachineGunP2Name": "Strategische Handpositionierung",
-    "SkillMachineGunP2Desc": "Erhöht die Nachladegeschwindigkeit mit aktivem Maschinengewehr.",
+    "SkillMachineGunP2Desc": "Verringert die Nachladezeit bei aktiver passender Waffe.",
 
     "SkillMachineGunP3Name": "Teileaustausch",
     "SkillMachineGunP3Desc": "Reduziert den Haltbarkeitsverlust beim Schießen mit aktivem Maschinengewehr.",
@@ -358,7 +360,7 @@
     "SkillPistolP1Desc": "Erhöht den Schaden mit aktivem Pistole.",
 
     "SkillPistolP2Name": "Schneller Magazinwechsel",
-    "SkillPistolP2Desc": "Erhöht die Nachladegeschwindigkeit mit aktivem Pistole.",
+    "SkillPistolP2Desc": "Verringert die Nachladezeit bei aktiver passender Waffe.",
 
     "SkillPistolP3Name": "Gründliche Inspektion",
     "SkillPistolP3Desc": "Reduziert den Haltbarkeitsverlust beim Schießen mit aktivem Pistole.",
@@ -434,7 +436,7 @@
     "SkillRevolverP1Desc": "Erhöht den Schaden mit aktivem Revolver.",
 
     "SkillRevolverP2Name": "Geschickter Griff",
-    "SkillRevolverP2Desc": "Erhöht die Nachladegeschwindigkeit mit aktivem Revolver.",
+    "SkillRevolverP2Desc": "Verringert die Nachladezeit bei aktiver passender Waffe.",
 
     "SkillRevolverP3Name": "Feldreparatur",
     "SkillRevolverP3Desc": "Reduziert den Haltbarkeitsverlust beim Schießen mit aktivem Revolver.",
@@ -500,7 +502,7 @@
     "SkillRevolverT3Way2Desc": "Treffer verursachen Benommen für 3 s.",
 
     "SkillRevolverUltName": "Wildes Fächerfeuer",
-    "SkillRevolverUltDesc": "Beim nächsten Treffer: Lädt bei Bedarf sofort nach, feuert automatisch bis zum leeren Magazin, setzt die Feuerrate auf 0,1 s zwischen Schüssen, erhöht rangabhängig Schaden und wendet Gelähmt für 4 s an. Lädt nach Ende der Fähigkeit sofort nach. Seit 0.7.0.0 entfällt der Rückstoß-Stat; mögliche Änderungen der Genauigkeitswerte sind noch nicht geprüft.",
+    "SkillRevolverUltDesc": "Feuert 6 Schüsse ohne Munitionsverbrauch. Gewährt rangabhängig +50–130 % Waffenschaden und +100 % Genauigkeit. Nach der Fähigkeit wird nur bei leerem Magazin sofort nachgeladen. Treffer verursachen Gelähmt für 4 s.",
 
     "LabelTreeRevolverName": "Revolver",
 
@@ -510,7 +512,7 @@
     "SkillRifleP1Desc": "Erhöht den Schaden mit aktivem Gewehr.",
 
     "SkillRifleP2Name": "Muskelgedächtnis",
-    "SkillRifleP2Desc": "Erhöht die Nachladegeschwindigkeit mit aktivem Gewehr.",
+    "SkillRifleP2Desc": "Verringert die Nachladezeit bei aktiver passender Waffe.",
 
     "SkillRifleP3Name": "Richtige Technik",
     "SkillRifleP3Desc": "Reduziert den Haltbarkeitsverlust beim Schießen mit aktivem Gewehr.",
@@ -586,7 +588,7 @@
     "SkillShotgunP1Desc": "Erhöht den Schaden mit aktivem Schrotflinte.",
 
     "SkillShotgunP2Name": "Flinke Finger",
-    "SkillShotgunP2Desc": "Erhöht die Nachladegeschwindigkeit mit aktivem Schrotflinte.",
+    "SkillShotgunP2Desc": "Verringert die Nachladezeit bei aktiver passender Waffe.",
 
     "SkillShotgunP3Name": "Laufreinigung",
     "SkillShotgunP3Desc": "Reduziert den Haltbarkeitsverlust beim Schießen mit aktivem Schrotflinte.",
@@ -662,7 +664,7 @@
     "SkillSubmachineGunP1Desc": "Erhöht den Schaden mit aktivem Maschinenpistole.",
 
     "SkillSubmachineGunP2Name": "Sparsame Bewegung",
-    "SkillSubmachineGunP2Desc": "Erhöht die Nachladegeschwindigkeit mit aktivem Maschinenpistole.",
+    "SkillSubmachineGunP2Desc": "Verringert die Nachladezeit bei aktiver passender Waffe.",
 
     "SkillSubmachineGunP3Name": "Reibpunkt-Schmierung",
     "SkillSubmachineGunP3Desc": "Reduziert den Haltbarkeitsverlust beim Schießen mit aktivem Maschinenpistole.",
@@ -1047,11 +1049,11 @@
     "SkillFishingP3Name": "Fischer-Wartung",
     "SkillFishingP3Desc": "Verringert den Haltbarkeitsverlust der Angel.",
 
-    "SkillFishingP4Name": "Geschicktes Schwimmen",
-    "SkillFishingP4Desc": "Erhöht Schwimmgeschwindigkeit und Tauchdauer.",
-
     "SkillFishingP5Name": "Regenfest",
-    "SkillFishingP5Desc": "Erhöht die Ausdauerregeneration bei Regen oder Sturm außerhalb von Gebäuden.",
+    "SkillFishingP5Desc": "Gewährt Waffenschaden, während mindestens zwei Debuffs auf dir aktiv sind.",
+
+    "SkillFishingP4Name": "Geschicktes Schwimmen",
+    "SkillFishingP4Desc": "Erhöht die Schwimmgeschwindigkeit.",
 
     "SkillFishingT1Name": "Ohrfeige mit faulem Fisch",
     "SkillFishingT1Desc": "Nahkampffähigkeit ohne direkten Schaden. Angewidert 3 s, Benommen 1 s und Traumatisiert 1 s. Basis: 65 Ausdauer, 50 s Abklingzeit.",
@@ -1122,7 +1124,7 @@
     "SkillConstructionP2Desc": "Beim Ernten mit Schaufeln",
 
     "SkillConstructionP3Name": "Builder’s Maintenance",
-    "SkillConstructionP3Desc": "Beim Ernten mit Schaufeln",
+    "SkillConstructionP3Desc": "Gewährt dauerhaft Schadensreduzierungswertung.",
 
     "SkillConstructionP4Name": "Notfall-Sprint",
     "SkillConstructionP4Desc": "Ermöglicht einen Sprint; Ausdauerkosten und Abklingzeit sinken mit der Stufe. Keine Sprintdauer oder Geschwindigkeit angegeben.",
@@ -1201,7 +1203,7 @@
     "SkillMiningP2Desc": "Beim Ernten mit Spitzhacken",
 
     "SkillMiningP3Name": "Bergarbeiter-Wartung",
-    "SkillMiningP3Desc": "Beim Ernten mit Spitzhacken",
+    "SkillMiningP3Desc": "Verringert dauerhaft die Ausdauerkosten von Fähigkeiten.",
 
     "SkillMiningP4Name": "Tunnelratte",
     "SkillMiningP4Desc": "Beim Ducken. Seit 0.7.0.0 entfällt der Rückstoß-Stat; mögliche Änderungen der Genauigkeitswerte sind noch nicht geprüft.",
@@ -1229,8 +1231,8 @@
     "SkillMiningT1WayGHOSTDesc": "Gewährt für 3 Sekunden +30 % Ausweichen. Ausweichen: Chance, Schaden von allen Angriffen außer Fähigkeiten vollständig zu negieren.",
 
     "SkillMiningT2Name": "Glück Auf",
-    "SkillMiningT2Desc": "Entfernt alle physischen Debuffs und heilt 25 % der fehlenden HP.",
-    "SkillMiningT2EffectiveDesc": "Entfernt alle physischen Debuffs und heilt {effect0} % der fehlenden HP.",
+    "SkillMiningT2Desc": "Benötigt einen aktiven physischen Debuff. Entfernt alle physischen Debuffs und heilt 20 % der fehlenden HP.",
+    "SkillMiningT2EffectiveDesc": "Benötigt einen aktiven physischen Debuff. Entfernt alle physischen Debuffs und heilt {effect0} % der fehlenden HP.",
 
     "SkillMiningT2CooldownName": "Abklingzeitverstärker",
     "SkillMiningT2CooldownDesc": "",
@@ -1289,8 +1291,8 @@
     "SkillBotanyP5Desc": "Erhöhte Chance auf +20 % Dauer bei eigenen Buffs und Statuseffekten beim Anwenden. Die Staffel erhöht die Chance, nicht die Höhe der Dauerverlängerung.",
 
     "SkillBotanyT1Name": "Innerer Fokus",
-    "SkillBotanyT1Desc": "Blockiert den nächsten eingehenden mentalen Debuff für ursprünglich 15 s. Der Status endet, sobald ein mentaler Debuff geblockt wurde.",
-    "SkillBotanyT1EffectiveDesc": "Blockiert den nächsten eingehenden mentalen Debuff für {effect0} s. Der Status endet, sobald ein mentaler Debuff geblockt wurde.",
+    "SkillBotanyT1Desc": "Blockiert für 15 s zwei mentale Debuffs.",
+    "SkillBotanyT1EffectiveDesc": "Blockiert für {effect0} s zwei mentale Debuffs.",
 
     "SkillBotanyT1CooldownName": "Abklingzeitverstärker",
     "SkillBotanyT1CooldownDesc": "",
@@ -1302,10 +1304,10 @@
     "SkillBotanyT1ImpactDesc": "",
 
     "SkillBotanyT1WayUNFADINGName": "Weg des Unvergänglichen",
-    "SkillBotanyT1WayUNFADINGDesc": "+20 Sekunden Statuseffektdauer.",
+    "SkillBotanyT1WayUNFADINGDesc": "Verlängert den Statuseffekt um 40 s.",
 
-    "SkillBotanyT1WaySTOICName": "Weg des Stoikers",
-    "SkillBotanyT1WaySTOICDesc": "Blockiert zusätzlich einen mentalen Debuff.",
+    "SkillBotanyT1WaySTOICName": "Weg des Unerschütterten",
+    "SkillBotanyT1WaySTOICDesc": "Blockiert zusätzlich zwei mentale Debuffs.",
 
     "SkillBotanyT2Name": "Blendpulver",
     "SkillBotanyT2Desc": "Kein Schaden; alle Ziele im Umkreis erhalten Geblendet (3 s).",
@@ -1362,7 +1364,7 @@
     "SkillThieveryP3Desc": "Reduziert beim Ernten mit Dietrichen den Haltbarkeitsverlust.",
 
     "SkillThieveryP4Name": "Katzenhafte Gewandtheit",
-    "SkillThieveryP4Desc": "Erhöht Klettergeschwindigkeit und Sprunghöhe.",
+    "SkillThieveryP4Desc": "Erhöht die Sprunghöhe. Gewährt nach dem Sammeln mit einem beliebigen Werkzeug Eile für 10 s.",
 
     "SkillThieveryP5Name": "Ruhige Hände",
     "SkillThieveryP5Desc": "Benötigt aktive Fernkampfwaffe. Erhöht Genauigkeit beim Schießen.",
@@ -1438,7 +1440,7 @@
     "SkillElectronicsP2Desc": "Erhöht beim Ernten mit Schraubendrehern die Sammelgeschwindigkeit.",
 
     "SkillElectronicsP3Name": "Elektrikerwartung",
-    "SkillElectronicsP3Desc": "Reduziert beim Ernten mit Schraubendrehern den Haltbarkeitsverlust.",
+    "SkillElectronicsP3Desc": "Wenn deine HP unter 25 % fallen, erhältst du für 10 s einen Schild als Anteil deiner maximalen HP. Höchstens einmal alle 60 s.",
 
     "SkillElectronicsP4Name": "Elektrisches Feld",
     "SkillElectronicsP4Desc": "Wenn du von einem Nahkampfangriff getroffen wirst, verursachst du Schaden anhand deiner besten Basis-Waffen-DPS am Gegner. Diesem Schaden kann nicht ausgewichen werden; er kann nicht reduziert werden. Höchstens einmal alle 5 s auslösbar. Seit 0.7.0.1 gilt die höchste Basis-Waffen-DPS aus Primär- und Sekundärwaffe; waffenspezifische Boni wie Rückenstich, kritischer Schaden und Waffenspecial-Schaden werden nicht übernommen.",
@@ -1466,8 +1468,8 @@
     "SkillElectronicsT1Way2Desc": "Zusätzlich +50 % aktive Waffen-DPS.",
 
     "SkillElectronicsT2Name": "MedPulse-Einheit",
-    "SkillElectronicsT2Desc": "Erstellt eine MedPulse-Einheit. Jede Sekunde heilt ein Puls dich sowie Gruppen- und Gildenmitglieder in 5 m Umkreis um ursprünglich 2,5 % maximale HP. Die Einheit hat 10 % deiner maximalen HP und verschwindet nach 10 s. Grundkosten: 75 Ausdauer; Grund-Abklingzeit: 180 s.",
-    "SkillElectronicsT2EffectiveDesc": "Erstellt eine MedPulse-Einheit. Jede Sekunde heilt ein Puls dich sowie Gruppen- und Gildenmitglieder in 5 m Umkreis um {effect0} % maximale HP. Die Einheit hat 10 % deiner maximalen HP und verschwindet nach 10 s. Grundkosten: 75 Ausdauer; Grund-Abklingzeit: 180 s.",
+    "SkillElectronicsT2Desc": "Erstellt eine MedPulse-Einheit. Jede Sekunde heilt ein Puls dich sowie Gruppen- und Gildenmitglieder in 8 m Umkreis um 2 % maximale HP. Die Einheit hat 10 % deiner maximalen HP und verschwindet nach 10 s.",
+    "SkillElectronicsT2EffectiveDesc": "Erstellt eine MedPulse-Einheit. Jede Sekunde heilt ein Puls dich sowie Gruppen- und Gildenmitglieder in 8 m Umkreis um {effect0} % maximale HP. Die Einheit hat 10 % deiner maximalen HP und verschwindet nach 10 s.",
 
     "SkillElectronicsT2CooldownName": "Abklingzeitverstärker",
     "SkillElectronicsT2CooldownDesc": "Verstärkt abklingzeit.",
@@ -1482,7 +1484,7 @@
     "SkillElectronicsT2Way1Desc": "Verlängert die Lebensdauer der MedPulse-Einheit um 10 s (Basis 10 s, insgesamt 20 s).",
 
     "SkillElectronicsT2Way2Name": "Weg des Fürsorglichen",
-    "SkillElectronicsT2Way2Desc": "Bei Zerstörung durch einen Feind heilt die Einheit 25 % maximale HP aller Gruppen- und Gildenmitglieder in 5 m Umkreis, einschließlich dir selbst.",
+    "SkillElectronicsT2Way2Desc": "Beim Verschwinden heilt die Einheit dich sowie Gruppen- und Gildenmitglieder im Umkreis von 8 m um 20 % maximale HP.",
 
     "SkillElectronicsT3Name": "Wärmebildkamera",
     "SkillElectronicsT3Desc": "Gewährt für 20 s einen Statuseffekt: Spieler und Nicht-Spieler im Gebiet werden markiert und sind leichter zu erkennen, auch hinter Wänden, Deckung oder Hindernissen.",
@@ -1517,10 +1519,10 @@
     "SkillWoodworkingP2Desc": "Erhöht beim Ernten mit Äxten die Sammelgeschwindigkeit.",
 
     "SkillWoodworkingP3Name": "Holzfäller-Wartung",
-    "SkillWoodworkingP3Desc": "Reduziert beim Ernten mit Äxten den Haltbarkeitsverlust.",
+    "SkillWoodworkingP3Desc": "Gewährt dauerhaft kritische Trefferchance gegen Tiere und Mutanten.",
 
     "SkillWoodworkingP4Name": "Unter freiem Himmel",
-    "SkillWoodworkingP4Desc": "Erhöht außerhalb von Gebäuden die Ausdauerregeneration.",
+    "SkillWoodworkingP4Desc": "Gewährt außerhalb von Gebäuden Ausweichwertung.",
 
     "SkillWoodworkingP5Name": "Gymnastik",
     "SkillWoodworkingP5Desc": "Erhöht den Bonus auf Ausweichwertung.",
@@ -1596,10 +1598,10 @@
     "SkillHuntingP2Desc": "Erhöht beim Ernten mit Messern die Sammelgeschwindigkeit.",
 
     "SkillHuntingP3Name": "Ranger-Wartung",
-    "SkillHuntingP3Desc": "Reduziert beim Ernten mit Messern den Haltbarkeitsverlust.",
+    "SkillHuntingP3Desc": "Gewährt dauerhaft Ausweichwertung gegen Tiere und Mutanten.",
 
-    "SkillHuntingP4Name": "Tieranatomie",
-    "SkillHuntingP4Desc": "Erhöht kritischen Schaden gegen Tiere.",
+    "SkillHuntingP4Name": "Kreaturenanatomie",
+    "SkillHuntingP4Desc": "Erhöht kritischen Schaden gegen Tiere und Mutanten.",
 
     "SkillHuntingP5Name": "Pirsch auf die Beute",
     "SkillHuntingP5Desc": "Benötigt aktive Fernkampfwaffe und eine Position außerhalb der Sichtlinie des Ziels. Erhöht kritische Chance und kritischen Schaden.",
@@ -1675,7 +1677,7 @@
     "SkillMechanicsP2Desc": "Erhöht beim Ernten mit Schraubenschlüsseln die Sammelgeschwindigkeit.",
 
     "SkillMechanicsP3Name": "Mechaniker-Wartung",
-    "SkillMechanicsP3Desc": "Reduziert beim Ernten mit Schraubenschlüsseln den Haltbarkeitsverlust.",
+    "SkillMechanicsP3Desc": "Verringert dauerhaft die Abklingzeiten von Fähigkeiten.",
 
     "SkillMechanicsP4Name": "Entschlossene Widerstandskraft",
     "SkillMechanicsP4Desc": "Erhöht Widerstand. Die genaue Verrechnung dieses Wertes wird im gezeigten Tooltip nicht erklärt.",
@@ -1754,10 +1756,10 @@
     "SkillStreetSmartsP2Desc": "Erhöht beim Ernten mit Brechstangen die Sammelgeschwindigkeit.",
 
     "SkillStreetSmartsP3Name": "Stadtstreicher-Wartung",
-    "SkillStreetSmartsP3Desc": "Reduziert beim Ernten mit Brechstangen den Haltbarkeitsverlust.",
+    "SkillStreetSmartsP3Desc": "Bei weniger als 25 % HP verursachen Treffer Abgelenkt für 4 s. Auslöse-Abklingzeit abhängig vom Rang.",
 
     "SkillStreetSmartsP4Name": "Schutz suchen",
-    "SkillStreetSmartsP4Desc": "Erhöht innerhalb von Gebäuden die Ausdauerregeneration.",
+    "SkillStreetSmartsP4Desc": "Gewährt bei weniger als 25 % HP erhöhte Ausdauerregeneration.",
 
     "SkillStreetSmartsP5Name": "Innerer Vandale",
     "SkillStreetSmartsP5Desc": "Wenn die letzte verwendete Fähigkeit mehr als 10 s zurückliegt: reduziert Ausdauerkosten und Abklingzeit der nächsten eingesetzten Fähigkeit.",
@@ -1864,8 +1866,8 @@
     "SkillFlexibleArmorT1Way2Desc": "+5 % Schaden.",
 
     "SkillFlexibleArmorT2Name": "Negierende Barriere",
-    "SkillFlexibleArmorT2Desc": "Blockt den nächsten eingehenden mentalen oder physischen Debuff. Die Grunddauer hängt von der Anzahl getragener flexibler Teile ab. Nach einem Block wird die Barriere aufgebraucht.",
-    "SkillFlexibleArmorT2EffectiveDesc": "Blockt den nächsten eingehenden mentalen oder physischen Debuff. Die Grunddauer hängt von der Anzahl getragener flexibler Teile ab. Nach einem Block wird die Barriere aufgebraucht. Statuseffektdauer: {effect0} s.",
+    "SkillFlexibleArmorT2Desc": "Blockiert den nächsten mentalen oder physischen Debuff. Die Grunddauer hängt von den getragenen flexiblen Rüstungsteilen ab. Nach einem Block wird die Barriere verbraucht. Wird kein Debuff blockiert, werden die Ausdauerkosten erstattet.",
+    "SkillFlexibleArmorT2EffectiveDesc": "Blockiert den nächsten mentalen oder physischen Debuff. Die Grunddauer hängt von den getragenen flexiblen Rüstungsteilen ab. Nach einem Block wird die Barriere verbraucht. Wird kein Debuff blockiert, werden die Ausdauerkosten erstattet.",
 
     "SkillFlexibleArmorT2CooldownName": "Abklingzeitverstärker",
     "SkillFlexibleArmorT2CooldownDesc": "Verstärkt abklingzeit.",
@@ -1946,8 +1948,8 @@
     "SkillSturdyArmorT1Way2Desc": "Ausdauerkosten werden nach Einsatz der Fähigkeit zurückerstattet.",
 
     "SkillSturdyArmorT2Name": "Reiß dich zusammen!",
-    "SkillSturdyArmorT2Desc": "Gewährt einen Statuseffekt mit −50 % Dauer mentaler und physischer Debuffs. Grunddauer abhängig von der Anzahl robuster Teile laut Tabelle.",
-    "SkillSturdyArmorT2EffectiveDesc": "Gewährt einen Statuseffekt mit −50 % Dauer mentaler und physischer Debuffs. Grunddauer abhängig von der Anzahl robuster Teile laut Tabelle. Erhöhte Statuseffektlänge laut Tooltip: {effect0} s.",
+    "SkillSturdyArmorT2Desc": "Verringert die Dauer physischer, mentaler und elementarer Debuffs um 50 %. Die Grunddauer hängt von den getragenen robusten Rüstungsteilen ab. Löst der Effekt nicht aus, werden die Ausdauerkosten erstattet.",
+    "SkillSturdyArmorT2EffectiveDesc": "Verringert die Dauer physischer, mentaler und elementarer Debuffs um 50 %. Die Grunddauer hängt von den getragenen robusten Rüstungsteilen ab. Löst der Effekt nicht aus, werden die Ausdauerkosten erstattet.",
 
     "SkillSturdyArmorT2CooldownName": "Abklingzeitverstärker",
     "SkillSturdyArmorT2CooldownDesc": "Verstärkt abklingzeit.",
@@ -1959,10 +1961,10 @@
     "SkillSturdyArmorT2ImpactDesc": "Verstärkt erhöhte statuseffektlänge laut tooltip.",
 
     "SkillSturdyArmorT2Way1Name": "Weg des Kolosses",
-    "SkillSturdyArmorT2Way1Desc": "Zusätzlich −25 % Dauer physischer Debuffs.",
+    "SkillSturdyArmorT2Way1Desc": "Zusätzlich −25 % Dauer physischer und elementarer Debuffs.",
 
     "SkillSturdyArmorT2Way2Name": "Weg des Unerschütterten",
-    "SkillSturdyArmorT2Way2Desc": "Zusätzlich −25 % Dauer mentaler Debuffs.",
+    "SkillSturdyArmorT2Way2Desc": "Zusätzlich −25 % Dauer mentaler und elementarer Debuffs.",
 
     "SkillSturdyArmorT3Name": "Umgekehrtes Gambit",
     "SkillSturdyArmorT3Desc": "Gewährt +10 % Schadensreduzierung und +100 % Ausdauerregeneration. Grunddauer abhängig von robuster Teilezahl laut Tabelle. Danach Folgeeffekt mit −20 % Schadensreduzierung; angezeigte Folgeeffektdauer bei sieben Teilen: 13 s.",
@@ -2000,7 +2002,7 @@
     "SkillEnduranceP3Desc": "Erhöht die Fallhöhe, die ohne Schaden überstanden werden kann.",
 
     "SkillEnduranceP4Name": "Plyometrie",
-    "SkillEnduranceP4Desc": "Reduziert die Ausdauerkosten beim Sprinten oder Springen.",
+    "SkillEnduranceP4Desc": "Verringert die Ausdauerkosten beim Sprinten.",
 
     "SkillEnduranceT1Name": "Marathonlunge",
     "SkillEnduranceT1Desc": "Gewährt für ursprünglich 8 s einen Statuseffekt: Sprinten kostet keine Ausdauer. Grundkosten: 20 Ausdauer; Grund-Abklingzeit: 35 s.",
@@ -2068,17 +2070,20 @@
     "SkillFirstAidP1Desc": "Erhöht die Heilung bei Nutzung medizinischer Verbrauchsgüter.",
 
     "SkillFirstAidP2Name": "Ersthelfer",
-    "SkillFirstAidP2Desc": "Erhöht die Anwendungsgeschwindigkeit medizinischer Verbrauchsgüter.",
+    "SkillFirstAidP2Desc": "Verringert die Anwendungszeit medizinischer Verbrauchsgegenstände. Deren Grund-Anwendungszeit beträgt 1 s.",
 
     "SkillFirstAidP3Name": "Trainierter Körper",
     "SkillFirstAidP3Desc": "Erhöht die maximalen HP.",
+
+    "SkillFirstAidP5Name": "Was dich nicht umbringt",
+    "SkillFirstAidP5Desc": "Heilt 1–5 % deiner maximalen HP, wenn ein Debuff endet. Wird der Debuff durch eine Fähigkeit entfernt, löst die Heilung nicht aus.",
 
     "SkillFirstAidP4Name": "Feldroutine",
     "SkillFirstAidP4Desc": "Chance, die Wirkung medizinischer Verbrauchsgüter zu verdoppeln.",
 
     "SkillFirstAidT1Name": "Fokusserum",
-    "SkillFirstAidT1Desc": "Gewährt für 30 s eine Chance von 5 %, Debuffs zu blockieren.",
-    "SkillFirstAidT1EffectiveDesc": "Gewährt für 30 s eine Chance von {effect0} %, Debuffs zu blockieren.",
+    "SkillFirstAidT1Desc": "Gewährt für 45 s 5 % Chance, Debuffs zu blockieren.",
+    "SkillFirstAidT1EffectiveDesc": "Gewährt für 45 s {effect0} % Chance, Debuffs zu blockieren.",
 
     "SkillFirstAidT1CooldownName": "Abklingzeitverstärker",
     "SkillFirstAidT1CooldownDesc": "Verbessert Abklingzeit.",
@@ -2090,14 +2095,14 @@
     "SkillFirstAidT1ImpactDesc": "Verbessert Debuff-Blockchance.",
 
     "SkillFirstAidT1Way1Name": "Weg des Schmerzträgers",
-    "SkillFirstAidT1Way1Desc": "Wenn ein Debuff geblockt wird, werden 10 % der maximalen HP wiederhergestellt.",
+    "SkillFirstAidT1Way1Desc": "Ein blockierter Debuff heilt 10 % deiner fehlenden HP.",
 
     "SkillFirstAidT1Way2Name": "Weg des Unerbittlichen",
     "SkillFirstAidT1Way2Desc": "Wenn ein Debuff geblockt wird, werden 10 Ausdauer wiederhergestellt.",
 
     "SkillFirstAidT2Name": "Mach ihnen die Hölle heiß",
-    "SkillFirstAidT2Desc": "Gewährt dir und Gruppenmitgliedern für 20 s +5 % Schaden.",
-    "SkillFirstAidT2EffectiveDesc": "Gewährt dir und Gruppenmitgliedern für 20 s +{effect0} % Schaden.",
+    "SkillFirstAidT2Desc": "Gewährt dir und Gruppenmitgliedern für 10 s +10 % Waffenschaden.",
+    "SkillFirstAidT2EffectiveDesc": "Gewährt dir und Gruppenmitgliedern für 10 s +{effect0} % Waffenschaden.",
 
     "SkillFirstAidT2CooldownName": "Abklingzeitverstärker",
     "SkillFirstAidT2CooldownDesc": "Verstärkt Abklingzeit.",
@@ -2109,14 +2114,14 @@
     "SkillFirstAidT2ImpactDesc": "Verstärkt Schadensbonus.",
 
     "SkillFirstAidT2Way1Name": "Weg des Unvergänglichen",
-    "SkillFirstAidT2Way1Desc": "Verlängert den Statuseffekt um 15 s.",
+    "SkillFirstAidT2Way1Desc": "Verlängert den Statuseffekt um 5 s.",
 
-    "SkillFirstAidT2Way2Name": "Weg des Jägers",
-    "SkillFirstAidT2Way2Desc": "Gewährt zusätzlich +10 % kritische Trefferchance.",
+    "SkillFirstAidT2Way2Name": "Weg des Fürsorglichen",
+    "SkillFirstAidT2Way2Desc": "Gewährt dir und Gruppenmitgliedern zusätzlich +2 % Regeneration.",
 
     "SkillFirstAidT3Name": "Niemand wird zurückgelassen",
-    "SkillFirstAidT3Desc": "Entfernt alle physischen Debuffs, heilt 20 % maximaler HP und gewährt für 10 s +5 % Regeneration. Die Berechnungsbasis der Regeneration wird im Tooltip nicht erläutert.",
-    "SkillFirstAidT3EffectiveDesc": "Entfernt alle physischen Debuffs, heilt {effect0} % maximaler HP und gewährt für 10 s +5 % Regeneration. Die Berechnungsbasis der Regeneration wird im Tooltip nicht erläutert.",
+    "SkillFirstAidT3Desc": "Gewährt dir und Gruppenmitgliedern im Umkreis von 8 m für 6 s einen Schild in Höhe von 10 % maximaler HP. Solange der Schild aktiv ist, gilt +5 % Regeneration.",
+    "SkillFirstAidT3EffectiveDesc": "Gewährt dir und Gruppenmitgliedern im Umkreis von 8 m für 6 s einen Schild in Höhe von {effect0} % maximaler HP. Solange der Schild aktiv ist, gilt +5 % Regeneration.",
 
     "SkillFirstAidT3CooldownName": "Abklingzeitverstärker",
     "SkillFirstAidT3CooldownDesc": "Verstärkt Abklingzeit.",
@@ -2125,13 +2130,13 @@
     "SkillFirstAidT3StaminaDesc": "Verstärkt Ausdauerkosten.",
 
     "SkillFirstAidT3ImpactName": "Aufprallverstärker",
-    "SkillFirstAidT3ImpactDesc": "Verstärkt Heilung maximaler HP.",
+    "SkillFirstAidT3ImpactDesc": "Erhöht den Schildanteil an maximalen HP.",
 
-    "SkillFirstAidT3Way1Name": "Weg des Wohlwollenden",
-    "SkillFirstAidT3Way1Desc": "Der Skill betrifft auch alle Gruppenmitglieder.",
+    "SkillFirstAidT3Way1Name": "Weg des Arztes",
+    "SkillFirstAidT3Way1Desc": "Entfernt physische und elementare Debuffs von dir und Gruppenmitgliedern im Umkreis von 8 m.",
 
-    "SkillFirstAidT3Way2Name": "Weg des Unerschütterten",
-    "SkillFirstAidT3Way2Desc": "Entfernt auch alle mentalen Debuffs. Kann auch bei Debuffs eingesetzt werden, die die Skillnutzung verhindern würden.",
+    "SkillFirstAidT3Way2Name": "Weg des Trösters",
+    "SkillFirstAidT3Way2Desc": "Entfernt mentale und elementare Debuffs von dir und Gruppenmitgliedern im Umkreis von 8 m. Auch während einer Fähigkeitsblockade nutzbar.",
 
     "SkillFirstAidUltName": "Wiederbelebung",
     "SkillFirstAidUltDesc": "Belebt einen toten Spieler bis 3,5 m Entfernung wieder, der nicht den Statuseffekt Wiederbelebt hat. Stellt HP und Ausdauer anteilig zum jeweiligen Maximum wieder her und verleiht dem Ziel für 300 s den nicht entfernbaren Status Wiederbelebt.",
@@ -2188,6 +2193,7 @@
     "MetricConfusedDuration": "Verwirrt-Dauer",
     "MetricCooldown": "Abklingzeit",
     "MetricCooldownReduction": "Reduzierte Abklingzeit",
+    "MetricCreatureCritDamage": "Kritischer Schaden gegen Tiere und Mutanten",
     "MetricCrippleDuration": "Dauer Verkrüppelt",
     "MetricCrippled": "Verkrüppelt",
     "MetricCrippledDuration": "Verkrüppelt-Dauer",
@@ -2239,6 +2245,7 @@
     "MetricLifetime": "Lebensdauer",
     "MetricMaxHp": "Maximale HP",
     "MetricMaxHpHealing": "Heilung maximaler HP",
+    "MetricMedicalUseTimeReduction": "Verkürzung der medizinischen Anwendungszeit",
     "MetricMentalDebuffBlockChance": "Chance mentale Debuffs zu blocken",
     "MetricMissingHpHealing": "Heilung der fehlenden HP",
     "MetricMoveSpeed": "Bewegungsgeschwindigkeit",
@@ -2255,6 +2262,7 @@
     "MetricReductionRatingPerStack": "Schadensreduzierungswert je Stapel",
     "MetricRegeneration": "Regeneration",
     "MetricReloadSpeed": "Nachladegeschwindigkeit",
+    "MetricReloadTimeReduction": "Nachladezeitverkürzung",
     "MetricResistance": "Widerstand",
     "MetricRiposteDamage": "Riposte-Schaden",
     "MetricRootChance": "Chance auf Gelähmt",
@@ -2262,9 +2270,12 @@
     "MetricShieldBreakDamage": "Schadensbonus nach feindlichem Schildbruch",
     "MetricShieldHpRatio": "Schildanteil eigener maximaler HP",
     "MetricShootingAccuracy": "Genauigkeit beim Schießen",
+    "MetricSkillCooldownPercent": "Fähigkeits-Abklingzeitverkürzung",
     "MetricSkillCooldownReduction": "Abklingzeitverkürzung aktiver Fähigkeiten",
+    "MetricSkillStaminaReduction": "Ausdauerkosten-Reduzierung von Fähigkeiten",
     "MetricSprintJumpCostReduction": "Reduzierte Ausdauerkosten beim Sprinten oder Springen",
     "MetricSprintStaminaCost": "Ausdauerverbrauch beim Sprinten",
+    "MetricSprintStaminaReduction": "Sprint-Ausdauerkostenreduktion",
     "MetricStaminaCost": "Ausdauerkosten",
     "MetricStaminaCostReduction": "Reduzierte Ausdauerkosten",
     "MetricStaminaRegen": "Ausdauerregeneration",
@@ -2273,6 +2284,7 @@
     "MetricSwimSpeed": "Schwimmgeschwindigkeit",
     "MetricTooltipEffectDuration": "Erhöhte Statuseffektlänge laut Tooltip",
     "MetricTraumatizedDuration": "Traumatisiert-Dauer",
+    "MetricTriggerCooldown": "Auslöse-Abklingzeit",
     "MetricTurretDps": "Geschütz-DPS anhand bester Basis-Waffen-DPS",
     "MetricUnseenCritDamage": "Kritischer Schaden außerhalb der Sichtlinie",
     "MetricUseSpeed": "Anwendungsgeschwindigkeit",
@@ -2431,6 +2443,7 @@
     "PlanRequiredLevel": "Benötigte Charakterstufe: {level}",
     "PlanTooManyUltimates": "Der Plan benötigt mehr als fünf Ultimate Badges; bestätigt sind nur die Vergaben auf 45, 55, 65, 75 und 85.",
     "SourceSharedBaseValues": "Gemeinsame Grundwerte aktiver Fähigkeiten",
+    "StatusPatchConfirmed": "Durch Patch 0.7.0.8 bestätigt",
     "TitleKnownIssues": "Bekannte Probleme",
     "TitlePlanner": "Persist Online – Charakter & Skill Planner",
     "TreeConfusedDesc": "Verhindert den Einsatz aktiver Fähigkeiten.",
@@ -2508,7 +2521,7 @@
       "id": "ui.messages",
       "title": "Rückmeldungen und Fehler",
       "firstKey": "DefaultCharName",
-      "lastKey": "ErrBuildLink"
+      "lastKey": "MsgBuildAdjusted"
     },
     {
       "id": "tree.ASSAULTRIFLES",

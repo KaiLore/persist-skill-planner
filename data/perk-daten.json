@@ -20,16 +20,16 @@
       "id": "PERK-2",
       "nameKey": "PerkCritDamageName",
       "increments": [
-        10,
-        7,
-        4
+        8,
+        5,
+        3
       ],
       "unit": "%",
       "icon": "assets/skills/Perk2CriticalDamage.png",
       "rankStatusKeys": [
-        "SourceUserReadout",
-        "StatusEstimated",
-        "StatusEstimated"
+        "StatusPatchConfirmed",
+        "StatusPatchConfirmed",
+        "StatusPatchConfirmed"
       ]
     },
     {
@@ -148,16 +148,16 @@
       "id": "PERK-10",
       "nameKey": "PerkHeadshotDamageName",
       "increments": [
-        6,
-        4,
-        2
+        8,
+        5,
+        3
       ],
       "unit": "%",
       "icon": "assets/skills/Perk10TotalHeadshotDamage.png",
       "rankStatusKeys": [
-        "SourceUserReadout",
-        "StatusEstimated",
-        "StatusEstimated"
+        "StatusPatchConfirmed",
+        "StatusPatchConfirmed",
+        "StatusPatchConfirmed"
       ]
     },
     {

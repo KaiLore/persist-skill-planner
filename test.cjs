@@ -1,5 +1,5 @@
 const fs=require('fs'),vm=require('vm'),assert=require('assert');vm.runInThisContext(fs.readFileSync(__dirname+'/i18n.js','utf8'));const testLocale=createI18n(['de','en'].map(c=>JSON.parse(fs.readFileSync(__dirname+'/locales/'+c+'.json'))));const D=testLocale.resolve(JSON.parse(fs.readFileSync(__dirname+'/data/planner-daten.json')));vm.runInThisContext(fs.readFileSync(__dirname+'/engine.js','utf8'));const E=createPlanner(D,testLocale.t);let n=0;function ok(x){assert(x);n++;}
-let s=E.fresh();ok(!E.validate(s));ok(D.trees.length===25);ok(new Set(D.trees.flatMap(t=>t.nodes.map(n=>n.id))).size===589);
+let s=E.fresh();ok(!E.validate(s));ok(D.trees.length===25);ok(new Set(D.trees.flatMap(t=>t.nodes.map(n=>n.id))).size===590);
 for(const t of D.trees){ok(t.nodes.filter(n=>n.kind==='Aktiv').length===3);ok(t.nodes.filter(n=>n.kind==='Way').length===6);const base=t.nodes.find(n=>n.tier==='T1'&&n.kind==='Aktiv');ok(!E.change(s,t.id,base.id,1).error);ok(!!E.change(s,t.id,t.nodes.find(n=>n.kind==='Enhancer').id,1).error);}
 const t=D.trees.find(t=>t.id==='MINING'),base=t.nodes.find(n=>n.tier==='T1'&&n.kind==='Aktiv');s.characterLevel=11;s.caps[t.id]=20;ok(!E.validate(s));ok(JSON.stringify(E.usage(s))==='[2,0]');
 s.points[t.id]={[base.id]:1};const enh=t.nodes.filter(n=>n.parent===base.id&&n.kind==='Enhancer');s.points[t.id][enh[0].id]=5;s.points[t.id][enh[1].id]=5;ok(!E.validate(s));const ways=t.nodes.filter(n=>n.parent===base.id&&n.kind==='Way');let result=E.change(s,t.id,ways[0].id,1);ok(!result.error);s=result.state;ok(E.sum(s.points[t.id])===12);ok(!E.change(s,t.id,enh[0].id,-1).error);result=E.change(s,t.id,ways[1].id,1);ok(!result.error);s=result.state;ok(s.points[t.id][ways[0].id]===0);ok(E.sum(s.points[t.id])===12);
@@ -17,7 +17,7 @@ let q=E.fresh();q.characterLevel=44;q.caps.MINING=50;ok(!E.validate(q));q.charac
 ok(E.usage(q)[0]===14&&E.usage(q)[1]===2);console.log("Bedarfsplanung über verfügbare Badges hinaus bestanden.");
 // Exercise actual skill handlers and tooltip instead of only generated markup.
 const first=D.trees[0].nodes.find(n=>n.kind==='Aktiv'&&n.tier==='T1');const btn={dataset:{node:first.id},getBoundingClientRect:()=>({right:200,top:100})};context.window={innerWidth:1400,innerHeight:900};el('skilltooltip').offsetWidth=400;el('skilltooltip').offsetHeight=250;context.document.querySelectorAll=q=>q==='[data-node]'?[btn]:[];vm.runInContext('render()',context);btn.onmouseenter();ok(!el('skilltooltip').hidden);ok(el('skilltooltip').innerHTML.includes(first.name));el('tree').onclick({target:{closest:()=>btn},preventDefault(){}});ok(el('tree').innerHTML.includes('1/'+first.max));let prevented=false;el('tree').oncontextmenu({target:{closest:()=>btn},preventDefault(){prevented=true;}});ok(prevented);ok(el('tree').innerHTML.includes('0/'+first.max));el('tree').onclick({target:{closest:()=>btn},preventDefault(){}});el('tree').onkeydown({target:{closest:()=>btn},key:'-',preventDefault(){}});ok(el('tree').innerHTML.includes('0/'+first.max));ok(el('treebadges').innerHTML.includes('Silberner Stern'));console.log('Klicks, Rechtsklick, Tastatur und Tooltip geprüft.');
-const fish=D.trees.find(t=>t.id==='FISH');ok(fish.levels.filter(x=>x.skillId==='FISH-P1').length===10);ok(fish.levels.find(x=>x.skillId==='FISH-P4'&&x.rank===5&&x.metric==='Tauchdauer').value===25);ok(D.trees.filter(t=>t.documented).every(t=>Object.keys(t.iconVariants).length===t.nodes.length));el('iconmode').value='locked';el('iconmode').onchange();ok(el('iconmode').value==='locked');const variants={locked:'LOCK.png',unlocked:'OPEN.png'};D.trees[0].iconVariants={[first.id]:variants};vm.runInContext('D.trees[0].originalIcons={};D.trees[0].iconVariants='+JSON.stringify(D.trees[0].iconVariants)+';state.iconMode="rank";render()',context);ok(el('tree').innerHTML.includes('LOCK.png'));el('tree').onclick({target:{closest:()=>btn},preventDefault(){}});ok(el('tree').innerHTML.includes('OPEN.png'));console.log('Neue Werte, 96 Icon-Zuordnungen und Rangwechsel geprüft.');
+const fish=D.trees.find(t=>t.id==='FISH');ok(fish.levels.filter(x=>x.skillId==='FISH-P1').length===10);ok(fish.levels.find(x=>x.skillId==='FISH-P4'&&x.rank===5&&x.metricKey==='MetricSwimSpeed').value===25);ok(D.trees.filter(t=>t.documented).every(t=>Object.keys(t.iconVariants).length===t.nodes.length));el('iconmode').value='locked';el('iconmode').onchange();ok(el('iconmode').value==='locked');const variants={locked:'LOCK.png',unlocked:'OPEN.png'};D.trees[0].iconVariants={[first.id]:variants};vm.runInContext('D.trees[0].originalIcons={};D.trees[0].iconVariants='+JSON.stringify(D.trees[0].iconVariants)+';state.iconMode="rank";render()',context);ok(el('tree').innerHTML.includes('LOCK.png'));el('tree').onclick({target:{closest:()=>btn},preventDefault(){}});ok(el('tree').innerHTML.includes('OPEN.png'));console.log('Neue Werte, 96 Icon-Zuordnungen und Rangwechsel geprüft.');
 
 vm.runInContext('state=E.fresh();current=D.trees[0].id;render()',context);const lockedNode=D.trees[0].nodes.find(n=>n.kind==='Enhancer');el('tree').onclick({target:{closest:()=>({dataset:{node:lockedNode.id}})},preventDefault(){}});ok(el('treestatus').textContent.startsWith('Keine Änderung:'));console.log('Delegierte Klicks auf Icon-Kindelemente und sichtbare Blockiermeldung geprüft.');
 // Fill an actual tree and cross all eight badge boundaries without touching the cap selector.
@@ -35,7 +35,7 @@ const perkPlus={dataset:{perk:'PERK-1',delta:'1'}},perkMinus={dataset:{perk:'PER
 let refund=structuredClone(auto),capsSeen=[];for(let loop=0;loop<80&&E.sum(refund.points.MINING||{});loop++){let changed=false;for(const n of [...mining.nodes].reverse()){const res=E.change(refund,'MINING',n.id,-1);if(!res.error){refund=res.state;capsSeen.push(refund.caps.MINING);ok(refund.caps.MINING>=Math.max(10,Math.ceil(E.sum(refund.points.MINING)/5)*5));changed=true;}}if(!changed)break;}ok(E.sum(refund.points.MINING)===0);ok(refund.caps.MINING===10);ok(E.planLevel(refund)===1);vm.runInContext('state=E.fresh();state.points.MINING={"MINING-T1":1};render()',context);ok(el('overviewcontent').innerHTML.includes(D.trees.find(t=>t.id==='MINING').nodes.find(n=>n.id==='MINING-T1').name));ok(el('overviewcontent').innerHTML.includes('Aktiv nutzbare Fähigkeiten'));ok(!html.includes('data-budget='));console.log('Rückbau bis null, Badge-Freigabe und neue Build-Übersicht geprüft.');
 vm.runInContext('state.caps.MINING=15;switchLanguage("en")',context);ok(el('planrequirement').innerHTML.includes('Entered: 1 · required: 10'));vm.runInContext('switchLanguage("de")',context);ok(el('planrequirement').innerHTML.includes('Eingegeben: 1 · benötigt: 10'));console.log('Direkter Sprachwechsel mit Schlüsseln geprüft.');
 const thief=D.trees.find(t=>t.id==='THIEVERY');ok(thief.documented);ok(thief.nodes.length===24);ok(thief.nodes.find(n=>n.id==='THIEVERY-T2').details.baseCooldownSeconds===220);ok(thief.levels.find(v=>v.skillId==='THIEVERY-T2-CD'&&v.rank===1).value===192);ok(thief.levels.find(v=>v.skillId==='THIEVERY-ULT'&&v.rank===5&&v.metric==='Sichtbarkeit nach Verlassen').value===60);const enPack=JSON.parse(fs.readFileSync(__dirname+'/locales/en.json'));ok(!enPack.reference);for(const t of D.trees)for(const n of t.nodes){ok(typeof enPack.texts[n.nameKey]==='string');ok(typeof enPack.texts[n.descriptionKey]==='string');}console.log('Dieberei und übersetzte Skilltexte in englischer Datei geprüft.');
-const elec=D.trees.find(t=>t.id==='ELECTRONICS'),wood=D.trees.find(t=>t.id==='WOODWORKING');ok(elec.nodes.find(n=>n.id==='ELECTRONICS-T1').details.baseActiveWeaponDpsPercent===150);ok(elec.nodes.find(n=>n.id==='ELECTRONICS-T2').details.baseCooldownSeconds===180);ok(elec.nodes.find(n=>n.id==='ELECTRONICS-T2').details.baseHealingPercent===2.5);ok(wood.documented);ok(wood.levels.find(x=>x.skillId==='WOODWORKING-ULT'&&x.rank===5&&x.metric==='Abklingzeitverkürzung aktiver Fähigkeiten').value===78);ok(wood.nodes.find(n=>n.id==='WOODWORKING-T2').details.blockedMentalDebuffs===1);console.log('Elektronik-Grundwerte und Holzverarbeitungsstaffeln geprüft.');
+const elec=D.trees.find(t=>t.id==='ELECTRONICS'),wood=D.trees.find(t=>t.id==='WOODWORKING');ok(elec.nodes.find(n=>n.id==='ELECTRONICS-T1').details.baseActiveWeaponDpsPercent===150);ok(elec.nodes.find(n=>n.id==='ELECTRONICS-T2').details.baseCooldownSeconds===180);ok(elec.nodes.find(n=>n.id==='ELECTRONICS-T2').details.baseHealingPercent===2);ok(wood.documented);ok(wood.levels.find(x=>x.skillId==='WOODWORKING-ULT'&&x.rank===5&&x.metric==='Abklingzeitverkürzung aktiver Fähigkeiten').value===78);ok(wood.nodes.find(n=>n.id==='WOODWORKING-T2').details.blockedMentalDebuffs===1);console.log('Elektronik-Grundwerte und Holzverarbeitungsstaffeln geprüft.');
 const hunt=D.trees.find(t=>t.id==='HUNTING');ok(hunt.documented&&hunt.nodes.length===24);ok(hunt.nodes.find(n=>n.id==='HUNTING-T3').details.baseCooldownSeconds===600);ok(hunt.levels.find(v=>v.skillId==='HUNTING-T3-STA'&&v.rank===5).value===0);ok(hunt.levels.find(v=>v.skillId==='HUNTING-ULT'&&v.rank===5&&v.metric==='Schaden maximaler Ziel-HP').value===40);console.log('Jagd-Sonderstaffeln und Mine geprüft.');
 const mech=D.trees.find(t=>t.id==='MECHANICS');ok(mech.documented&&mech.nodes.length===24);ok(mech.nodes.find(n=>n.id==='MECHANICS-T1').details.baseProcChancePercent===25);ok(mech.levels.find(v=>v.skillId==='MECHANICS-T3-IMP'&&v.rank===2&&v.metric==='Geblendet').value===3);ok(mech.levels.find(v=>v.skillId==='MECHANICS-T3-IMP'&&v.rank===2&&v.metric==='Benommen').value===4);ok(mech.nodes.find(n=>n.id==='MECHANICS-ULT').details.ammo===120);console.log('Mechanik-Grundwerte, Blackout-Wechselstaffeln und Geschütz geprüft.');
 const street=D.trees.find(t=>t.id==='STREETSMARTS');ok(street.documented);ok(street.nodes.find(n=>n.id==='STREETSMARTS-T2').details.damageBonusPercentPerMissingHpPercent===0.5);ok(street.nodes.find(n=>n.id==='STREETSMARTS-T3').details.baseActiveWeaponDpsPercent===400);ok(street.levels.find(v=>v.skillId==='STREETSMARTS-ULT'&&v.rank===5&&v.metric==='Betäubt').value===4);console.log('Street-Smarts-Skalierung und Ultimate geprüft.');
@@ -43,14 +43,14 @@ const street=D.trees.find(t=>t.id==='STREETSMARTS');ok(street.documented);ok(str
 const flex=D.trees.find(t=>t.id==='FLEXIBLEARMOR');ok(flex.documented&&flex.nodes.length===25);ok(flex.levels.find(v=>v.skillId==='FLEXIBLEARMOR-P2'&&v.rank===5&&v.armorPieces===7).value===320);ok(flex.levels.find(v=>v.skillId==='FLEXIBLEARMOR-P1'&&v.rank===5&&v.armorPieces===7).value===-40);vm.runInContext('state=E.fresh();current="FLEXIBLEARMOR";render()',context);ok(!el('armorpiecesfield').hidden);el('armorpieces').value='4';el('armorpieces').onchange();ok(el('armorpieces').value===4);vm.runInContext('current="MINING";render()',context);ok(el('armorpiecesfield').hidden);console.log('Rüstungstabellen, Teileauswahl und Bestehende-Build-Kompatibilität geprüft.');
 const sturdy=D.trees.find(t=>t.id==='STURDYARMOR');ok(sturdy.documented&&sturdy.nodes.length===25);ok(sturdy.levels.find(v=>v.skillId==='STURDYARMOR-P4'&&v.rank===5&&v.armorPieces===7).value===40);ok(sturdy.nodes.find(n=>n.id==='STURDYARMOR-ULT').details.minimumArmorPieces===7);vm.runInContext('current="STURDYARMOR";render()',context);ok(!el('armorpiecesfield').hidden);console.log('Robuste Rüstung: Tabellen und Teileanzeige geprüft.');
 const endurance=D.trees.find(t=>t.id==='ENDURANCE');ok(endurance.documented&&endurance.nodes.length===23);ok(endurance.nodes.find(n=>n.id==='ENDURANCE-P1').max===15);ok(endurance.levels.find(v=>v.skillId==='ENDURANCE-P1'&&v.rank===15).value===45);ok(endurance.nodes.find(n=>n.id==='ENDURANCE-T2').details.baseCooldownSeconds===390);ok(endurance.nodes.find(n=>n.id==='ENDURANCE-T3').details.baseCooldownSeconds===900);ok(endurance.levels.find(v=>v.skillId==='ENDURANCE-T3-STA'&&v.rank===5).value===0);ok(endurance.levels.find(v=>v.skillId==='ENDURANCE-ULT'&&v.rank===5&&v.metric==='Statuseffektdauer').value===5);console.log('Ausdauer: 15-Rang-Passiv und eigene Kosten-/CD-Staffeln geprüft.');
-const aid=D.trees.find(t=>t.id==='FIRSTAID');ok(aid.nodes.find(n=>n.id==='FIRSTAID-P1').max===10);ok(aid.nodes.find(n=>n.id==='FIRSTAID-P3').max===10);ok(aid.levels.find(v=>v.skillId==='FIRSTAID-ULT'&&v.rank===5&&v.metric==='Heilung maximaler Ziel-HP').value===100);ok(aid.documented);console.log('Erste Hilfe: Passiv-Ränge, Wiederbelebung und offener Datenstatus geprüft.');
+const aid=D.trees.find(t=>t.id==='FIRSTAID');ok(aid.nodes.find(n=>n.id==='FIRSTAID-P1').max===10);ok(aid.nodes.find(n=>n.id==='FIRSTAID-P3').max===5);ok(aid.levels.find(v=>v.skillId==='FIRSTAID-ULT'&&v.rank===5&&v.metric==='Heilung maximaler Ziel-HP').value===100);ok(aid.documented);console.log('Erste Hilfe: Passiv-Ränge, Wiederbelebung und offener Datenstatus geprüft.');
 
-const ar=D.trees.find(t=>t.id==='ASSAULTRIFLES');ok(ar.documented);ok(ar.nodes[0].max===15);ok(ar.levels.find(v=>v.skillId==='ASSAULTRIFLES-P1'&&v.rank===15).value===45);ok(aid.nodes.find(n=>n.id==='FIRSTAID-T1').details.baseCooldownSeconds===105);ok(ar.nodes.find(n=>n.id==='ASSAULTRIFLES-ULT').details.accuracyBonusPercent===50);console.log('Focus Serum und Sturmgewehr inklusive 15 Rängen und Ultimate geprüft.');
+const ar=D.trees.find(t=>t.id==='ASSAULTRIFLES');ok(ar.documented);ok(ar.nodes[0].max===10);ok(ar.levels.find(v=>v.skillId==='ASSAULTRIFLES-P1'&&v.rank===10).value===35);ok(aid.nodes.find(n=>n.id==='FIRSTAID-T1').details.baseCooldownSeconds===105);ok(ar.nodes.find(n=>n.id==='ASSAULTRIFLES-ULT').details.accuracyBonusPercent===50);console.log('Focus Serum und Sturmgewehr inklusive zehn Passiv-Rängen und Ultimate geprüft.');
 const rifle=D.trees.find(t=>t.id==='RIFLES');ok(rifle.documented);ok(rifle.levels.find(v=>v.skillId==='RIFLES-T1-IMP'&&v.rank===5).value===50);ok(rifle.nodes.find(n=>n.id==='RIFLES-T3').details.baseActiveWeaponDpsPercent===150);ok(rifle.levels.find(v=>v.skillId==='RIFLES-ULT'&&v.rank===5&&v.metric==='Statuseffektdauer').value===10);console.log('Gewehr: eigene Schadensstaffeln und Ultimate-Dauer geprüft.');
-const mg=D.trees.find(t=>t.id==='MACHINEGUNS');ok(mg.documented&&mg.nodes[0].max===15);ok(mg.levels.find(v=>v.skillId==='MACHINEGUNS-P4'&&v.rank===5&&v.metric==='Chance auf Verwundbar').value===100);ok(mg.nodes.find(n=>n.id==='MACHINEGUNS-ULT').details.stacksPerHit);ok(mg.levels.find(v=>v.skillId==='MACHINEGUNS-ULT'&&v.rank===5&&v.metric==='Statuseffektdauer').value===10);console.log('MG: Rip & Tear und stapelnder Ultimate geprüft.');
-const mp=D.trees.find(t=>t.id==='SUBMACHINEGUNS');ok(mp.documented&&mp.nodes[0].max===15);ok(mp.nodes.find(n=>n.id==='SUBMACHINEGUNS-T2').details.secondaryHitsApplyDebuffs===false);ok(mp.levels.find(v=>v.skillId==='SUBMACHINEGUNS-T2-IMP'&&v.rank===5).value===12);ok(mp.levels.find(v=>v.skillId==='SUBMACHINEGUNS-ULT'&&v.rank===5&&v.metric==='Schadensbonus').value===125);console.log('MP: Ricochet und Apex Gunman geprüft.');
+const mg=D.trees.find(t=>t.id==='MACHINEGUNS');ok(mg.documented&&mg.nodes[0].max===10);ok(mg.levels.find(v=>v.skillId==='MACHINEGUNS-P4'&&v.rank===5&&v.metric==='Chance auf Verwundbar').value===100);ok(mg.nodes.find(n=>n.id==='MACHINEGUNS-ULT').details.stacksPerHit);ok(mg.levels.find(v=>v.skillId==='MACHINEGUNS-ULT'&&v.rank===5&&v.metric==='Statuseffektdauer').value===10);console.log('MG: Rip & Tear und stapelnder Ultimate geprüft.');
+const mp=D.trees.find(t=>t.id==='SUBMACHINEGUNS');ok(mp.documented&&mp.nodes[0].max===10);ok(mp.nodes.find(n=>n.id==='SUBMACHINEGUNS-T2').details.secondaryHitsApplyDebuffs===false);ok(mp.levels.find(v=>v.skillId==='SUBMACHINEGUNS-T2-IMP'&&v.rank===5).value===12);ok(mp.levels.find(v=>v.skillId==='SUBMACHINEGUNS-ULT'&&v.rank===5&&v.metric==='Schadensbonus').value===125);console.log('MP: Ricochet und Apex Gunman geprüft.');
 const pistol=D.trees.find(t=>t.id==='PISTOLS');ok(pistol.documented);ok(pistol.nodes.find(n=>n.id==='PISTOLS-T2').details.bleedDurationSeconds===10);ok(pistol.levels.find(v=>v.skillId==='PISTOLS-T3-IMP'&&v.rank===5).metric==='Kopfschussschaden');ok(pistol.levels.find(v=>v.skillId==='PISTOLS-ULT'&&v.rank===5&&v.metric==='Schadensbonus je Treffer').value===32);console.log('Pistole: Blutungsdauer, Kopfschussschaden und Stapelbonus geprüft.');
-const rev=D.trees.find(t=>t.id==='REVOLVERS');ok(rev.documented);ok(rev.levels.find(v=>v.skillId==='REVOLVERS-T2-IMP'&&v.rank===5).value===200);ok(rev.nodes.find(n=>n.id==='REVOLVERS-ULT').details.shotIntervalSeconds===0.1);console.log('Revolver: Schadensstaffel und automatische Schussfolge geprüft.');
+const rev=D.trees.find(t=>t.id==='REVOLVERS');ok(rev.documented);ok(rev.levels.find(v=>v.skillId==='REVOLVERS-T2-IMP'&&v.rank===5).value===200);ok(rev.nodes.find(n=>n.id==='REVOLVERS-ULT').details.shots===6);console.log('Revolver: Schadensstaffel und automatische Schussfolge geprüft.');
 const sg=D.trees.find(t=>t.id==='SHOTGUNS');ok(sg.documented);ok(sg.nodes.find(n=>n.id==='SHOTGUNS-T2').details.baseStaminaCost===85);ok(sg.nodes.find(n=>n.id==='SHOTGUNS-T2').details.baseActiveWeaponDpsPercent===150);ok(sg.nodes.find(n=>n.id==='SHOTGUNS-P4').details.maxStacks===5);ok(sg.levels.find(v=>v.skillId==='SHOTGUNS-ULT'&&v.rank===5&&v.metric==='Kritischer Schaden').value===300);console.log('Schrotflinte: bestätigte Grundwerte, Stapelregel und Ultimate geprüft.');
 const axe=D.trees.find(t=>t.id==='AXES');ok(axe.documented);ok(axe.levels.find(v=>v.skillId==='AXES-T2-IMP'&&v.rank===3&&v.metric==='Aktive Waffen-DPS').value===350);ok(axe.levels.find(v=>v.skillId==='AXES-T2-IMP'&&v.rank===3&&v.metric==='Statuseffektdauer').value===7);ok(axe.nodes.find(n=>n.id==='AXES-ULT').details.hits===5);console.log('Axt: gemischte Impact-Ränge und fünf Ultimate-Treffer geprüft.');
 const hammer=D.trees.find(t=>t.id==='HAMMERS');ok(hammer.documented);ok(hammer.levels.some(v=>v.skillId==='HAMMERS-T1-IMP'));ok(hammer.nodes.find(n=>n.id==='HAMMERS-T1').details.baseActiveWeaponDpsPercent===100);ok(hammer.levels.find(v=>v.skillId==='HAMMERS-ULT'&&v.rank===3&&v.metric==='Betäubt').value===3);console.log('Hammer: T1-Lücke und Ultimate-Staffeln geprüft.');
@@ -84,7 +84,7 @@ const localeKeys=Object.keys(enPack.texts);ok(localeKeys.every(k=>k.length<=44))
 let triggerPlan=E.fresh();const triggerResult=E.change(triggerPlan,'SHOTGUNS','SHOTGUNS-T1',1);ok(!triggerResult.error);ok(triggerResult.state.points.SHOTGUNS['SHOTGUNS-T1']===1);ok(E.sum(triggerResult.state.points.SHOTGUNS)===1);
 vm.runInContext('state=E.fresh();state.characterName="Wolf <Test>";categoryOpen={};render()',context);ok(el('characterheading').textContent==='Wolf <Test>');ok(el('characterheading').hidden===false);ok(!el('nav').innerHTML.includes('" open>'));vm.runInContext('state.characterName="";render()',context);ok(el('characterheading').hidden===true);console.log('Trigger Control als erster Punkt, Namensanzeige und standardmäßig geschlossene Kategorien geprüft.');
 // Threshold loss keeps the allocation editable and marks dependent skills.
-let gatePlan=E.fresh();gatePlan.caps.ASSAULTRIFLES=20;gatePlan.points.ASSAULTRIFLES={'ASSAULTRIFLES-P1':11,'ASSAULTRIFLES-P2':5,'ASSAULTRIFLES-P3':1};ok(!E.validate(gatePlan));const below=E.change(gatePlan,'ASSAULTRIFLES','ASSAULTRIFLES-P2',-1);ok(!below.error);ok(!E.invalidSkills(below.state,'ASSAULTRIFLES').includes('ASSAULTRIFLES-P3'));ok(E.parse(JSON.parse(JSON.stringify(below.state))).points.ASSAULTRIFLES['ASSAULTRIFLES-P3']===1);ok(!E.change(below.state,'ASSAULTRIFLES','ASSAULTRIFLES-P3',1).error);const fixed=E.change(below.state,'ASSAULTRIFLES','ASSAULTRIFLES-P2',1);ok(!fixed.error);ok(!E.invalidSkills(fixed.state,'ASSAULTRIFLES').length);
+let gatePlan=E.fresh();gatePlan.caps.ASSAULTRIFLES=20;gatePlan.points.ASSAULTRIFLES={'ASSAULTRIFLES-P1':10,'ASSAULTRIFLES-P2':1,'ASSAULTRIFLES-P3':1};ok(!E.validate(gatePlan));const below=E.change(gatePlan,'ASSAULTRIFLES','ASSAULTRIFLES-P2',-1);ok(!below.error);ok(!E.invalidSkills(below.state,'ASSAULTRIFLES').includes('ASSAULTRIFLES-P3'));ok(E.parse(JSON.parse(JSON.stringify(below.state))).points.ASSAULTRIFLES['ASSAULTRIFLES-P3']===1);ok(!E.change(below.state,'ASSAULTRIFLES','ASSAULTRIFLES-P3',1).error);const fixed=E.change(below.state,'ASSAULTRIFLES','ASSAULTRIFLES-P2',1);ok(!fixed.error);ok(!E.invalidSkills(fixed.state,'ASSAULTRIFLES').length);
 let orphan=E.fresh();orphan.points.MINING={'MINING-T1':1,'MINING-T1-CD':5,'MINING-T1-STA':5,'MINING-T1-WAY-BERSERKER':1};orphan.caps.MINING=15;const lostWay=E.change(orphan,'MINING','MINING-T1-CD',-1);ok(!lostWay.error);ok(E.invalidSkills(lostWay.state,'MINING').includes('MINING-T1-WAY-BERSERKER'));const lostBase=E.change(orphan,'MINING','MINING-T1',-1);ok(!lostBase.error);ok(E.invalidSkills(lostBase.state,'MINING').includes('MINING-T1-CD'));ok(E.invalidSkills(lostBase.state,'MINING').includes('MINING-T1-WAY-BERSERKER'));
 context.gateWarningState=lostWay.state;vm.runInContext('state=gateWarningState;current="MINING";render()',context);ok(el('tree').innerHTML.includes('unmet'));ok(el('tree').innerHTML.includes('skill-warning'));ok(el('buildwarnings').innerHTML.includes('Voraussetzungen'));ok(el('overviewcontent').innerHTML.includes('Voraussetzungen'));console.log('Rückskillen: Schwellenverlust, abhängige Skills und Ways, Wiederherstellung, Import und Warnanzeigen geprüft.');
 
@@ -129,9 +129,9 @@ ok(D.trees.find(t=>t.id==='MINING').nodes.find(n=>n.id==='MINING-T1').details.ba
 vm.runInContext('state=E.fresh();state.points.RIFLES={"RIFLES-T3":1,"RIFLES-T3-IMP":2};state.caps.RIFLES=35;render()',context);ok(stripMarkup(el('overviewcontent').innerHTML).includes('Blutung für 20 s'));ok(stripMarkup(el('overviewcontent').innerHTML).includes('190 % aktive Waffen-DPS'));console.log('Orebreaker-Basis und verstärkter Red Mist mit 20 s Blutung geprüft.');
 
 // Unlock thresholds count points already allocated before purchasing the new skill.
-let unlockPlan=E.fresh();unlockPlan.caps.ASSAULTRIFLES=35;unlockPlan.points.ASSAULTRIFLES={'ASSAULTRIFLES-P1':10,'ASSAULTRIFLES-P2':5};ok(!E.change(unlockPlan,'ASSAULTRIFLES','ASSAULTRIFLES-T2',1).error);unlockPlan.points.ASSAULTRIFLES['ASSAULTRIFLES-P1']=11;ok(!E.change(unlockPlan,'ASSAULTRIFLES','ASSAULTRIFLES-T2',1).error);
-for(const tree of D.trees)for(const node of tree.nodes.filter(n=>!n.parent)){if(node.id.endsWith('-T2'))ok(node.gate===16);if(node.id.endsWith('-T3'))ok(node.gate===31);if(node.kind==='Ultimate')ok(node.gate===50);}
-console.log('T2/T3: Baumlevel 16/31, Ultimate Baumlevel 50 geprüft.');
+let unlockPlan=E.fresh();unlockPlan.caps.ASSAULTRIFLES=35;unlockPlan.points.ASSAULTRIFLES={'ASSAULTRIFLES-P1':10,'ASSAULTRIFLES-P2':5};ok(!E.change(unlockPlan,'ASSAULTRIFLES','ASSAULTRIFLES-T2',1).error);unlockPlan.points.ASSAULTRIFLES['ASSAULTRIFLES-P1']=9;ok(!E.change(unlockPlan,'ASSAULTRIFLES','ASSAULTRIFLES-T2',1).error);
+for(const tree of D.trees)for(const node of tree.nodes.filter(n=>!n.parent)){if(node.id.endsWith('-T2'))ok(node.gate===10);if(node.id.endsWith('-T3'))ok(node.gate===25);if(node.kind==='Ultimate')ok(node.gate===45);}
+console.log('T2/T3: 10/25 vergebene Punkte, Ultimate 45 Punkte geprüft.');
 
 // Passive summaries show current-rank bonuses and respect the selected armor pieces.
 vm.runInContext('state=E.fresh();state.points.MECHANICS={"MECHANICS-P1":3,"MECHANICS-T1":1};render()',context);ok(el('overviewcontent').innerHTML.includes('passive-list'));ok(el('overviewcontent').innerHTML.includes('passive-bonuses'));ok(el('overviewcontent').innerHTML.includes('overview-skill-grid'));const passiveExpected=D.trees.find(t=>t.id==='MECHANICS').levels.find(v=>v.skillId==='MECHANICS-P1'&&v.rank===3);ok(stripMarkup(el('overviewcontent').innerHTML).includes(passiveExpected.metric+': '+new Intl.NumberFormat('de').format(passiveExpected.value)));
@@ -139,59 +139,25 @@ vm.runInContext('state=E.fresh();state.points.FLEXIBLEARMOR={"FLEXIBLEARMOR-P1":
 
 vm.runInContext('state=E.fresh();state.points.MECHANICS={"MECHANICS-P1":1};state.points.FISH={"FISH-P1":1};render()',context);ok(el('overviewcontent').innerHTML.includes('overview-tree-grid'));ok((el('overviewcontent').innerHTML.match(/class="card overview-tree-card"/g)||[]).length===2);console.log('Build-Übersicht: zwei Skillbaum-Boxen im gemeinsamen Raster geprüft.');
 
-// Tree level is independent of allocated points, for every tree and gated passive.
+// 0.7.0.8: badges alone never unlock gated skills. All trees can reach every tier.
+function invested(tree,amount){let state=E.fresh();state.caps[tree.id]=50;for(let loop=0;loop<60&&E.sum(state.points[tree.id]||{})<amount;loop++){let changed=false;for(const node of tree.nodes){if(node.kind==='Way'||node.kind==='Ultimate'||E.sum(state.points[tree.id]||{})>=amount)continue;const res=E.change(state,tree.id,node.id,1);if(!res.error){state=res.state;changed=true;}}if(!changed)break;}assert(E.sum(state.points[tree.id])===amount);return state;}
 for(const tree of D.trees){
- for(const node of tree.nodes.filter(n=>!n.parent&&n.gate>0)){
-  const start=E.fresh(),result=E.change(start,tree.id,node.id,1);
-  assert(!result.error,tree.id+' / '+node.id+': '+result.error);n++;
-  const cap=node.kind==='Ultimate'?50:Math.ceil(node.gate/5)*5;
-  ok(result.state.caps[tree.id]===cap);ok(E.sum(result.state.points[tree.id])===1);ok(!E.invalidSkills(result.state,tree.id).length);
-  ok(result.badge.to===cap);ok(start.caps[tree.id]===10);ok(!start.points[tree.id]);
-  ok(JSON.stringify(E.usage(result.state))===JSON.stringify(E.treeUsage(cap)));
-  const refund=E.change(result.state,tree.id,node.id,-1);ok(!refund.error);ok(refund.state.caps[tree.id]===10);ok(E.sum(refund.state.points[tree.id])===0);
- }
- const ultimate=tree.nodes.find(n=>n.kind==='Ultimate'),jump=E.change(E.fresh(),tree.id,ultimate.id,1);
- ok(jump.state.caps[tree.id]===50);ok(JSON.stringify(E.usage(jump.state))==='[7,1]');ok(jump.badge.kind==='ultimate');
- for(const node of tree.nodes.filter(n=>!n.parent&&n.kind!=='Ultimate'))ok(!E.change(jump.state,tree.id,node.id,1).error);
- const way=tree.nodes.find(n=>n.kind==='Way'),enhancer=tree.nodes.find(n=>n.kind==='Enhancer');
- ok(!!E.change(jump.state,tree.id,way.id,1).error);ok(!!E.change(jump.state,tree.id,enhancer.id,1).error);
- const empty=E.fresh();empty.caps[tree.id]=50;ok(!E.validate(empty));ok(E.sum(empty.points)===0);
- const blocked=E.fresh();blocked.levelLocked=true;blocked.characterLevel=44;ok(!!E.change(blocked,tree.id,ultimate.id,1).error);ok(blocked.caps[tree.id]===10);
- blocked.characterLevel=45;ok(!E.change(blocked,tree.id,ultimate.id,1).error);
-}
-vm.runInContext('state=E.fresh();current="MINING";render();editNode("MINING-ULT",1)',context);
-ok(el('cap').innerHTML.includes('selected>50'));ok(el('badges').innerHTML.includes('7 / 0'));ok(el('badges').innerHTML.includes('1 / 0'));ok(el('badgepopup').className==='ultimate');
-ok(!el('tree').innerHTML.includes('class="skill-warning"'));ok(html.includes('data-i18n="NoteTreeLevelUnlock"'));
-vm.runInContext('clearTimeout(badgeTimer)',context);
-console.log('Alle 25 Bäume: direkte Tier-/Ultimate-/Passivwahl, Badge-Sprünge, leere Level-50-Bäume, Level-Sperre, Way-Voraussetzungen, Rücknahme und UI geprüft.');
-
-let keepUltimate=E.change(E.fresh(),'MINING','MINING-ULT',1).state;
-keepUltimate=E.change(keepUltimate,'MINING','MINING-T1',1).state;
-keepUltimate=E.change(keepUltimate,'MINING','MINING-T1',-1).state;
-ok(keepUltimate.caps.MINING===50);ok(JSON.stringify(E.usage(keepUltimate))==='[7,1]');
-let keepTier=E.change(E.fresh(),'MINING','MINING-T3',1).state;
-keepTier=E.change(keepTier,'MINING','MINING-ULT',1).state;
-keepTier=E.change(keepTier,'MINING','MINING-ULT',-1).state;
-ok(keepTier.caps.MINING===35);ok(JSON.stringify(E.usage(keepTier))==='[5,0]');
-vm.runInContext('state=E.fresh();state.caps.MINING=50;render()',context);ok(el('overviewcontent').innerHTML.includes('overview-tree-card'));
-ok(html.includes('Amnesia Pills'));console.log('Rücknahme behält nötige Tier-Freischaltungen; Badge-Rückgabe per Amnesia dokumentiert.');
-// Display the current unlock state even when clicking can automatically plan badges.
-for(const tree of D.trees){
+ const empty=E.fresh();empty.caps[tree.id]=50;ok(!E.validate(empty));
+ for(const node of tree.nodes.filter(n=>!n.parent&&n.gate>0))ok(!!E.change(empty,tree.id,node.id,1).error);
+ const full=invested(tree,45),ultimate=tree.nodes.find(n=>n.kind==='Ultimate');
+ full.caps[tree.id]=45;const result=E.change(full,tree.id,ultimate.id,1);ok(!result.error);ok(result.state.caps[tree.id]===50);ok(result.badge.kind==='ultimate');
+ const locked=structuredClone(full);locked.levelLocked=true;locked.characterLevel=44;ok(!!E.change(locked,tree.id,ultimate.id,1).error);locked.characterLevel=45;ok(!E.change(locked,tree.id,ultimate.id,1).error);
+ const refund=E.change(result.state,tree.id,ultimate.id,-1);ok(!refund.error);ok(refund.state.caps[tree.id]===45);
+ context.lockTreeId=tree.id;vm.runInContext('state=E.fresh();current=lockTreeId;state.caps[current]=50;render()',context);
  for(const passive of tree.nodes.filter(n=>n.kind==='Passiv'&&n.gate>0)){
-  context.lockTreeId=tree.id;context.lockPassiveId=passive.id;
-  vm.runInContext('state=E.fresh();current=lockTreeId;render()',context);
-  ok(vm.runInContext('node(tree().nodes.find(n=>n.id===lockPassiveId)).includes("class=\\"skill-lock\\"")',context));
-  vm.runInContext('editNode(lockPassiveId,1)',context);
-  ok(!vm.runInContext('node(tree().nodes.find(n=>n.id===lockPassiveId)).includes("class=\\"skill-lock\\"")',context));
-  ok(vm.runInContext('state.caps[current]',context)===Math.ceil(passive.gate/5)*5);
-  vm.runInContext('editNode(lockPassiveId,-1)',context);
-  ok(vm.runInContext('node(tree().nodes.find(n=>n.id===lockPassiveId)).includes("class=\\"skill-lock\\"")',context));
-  vm.runInContext('state.caps[current]=50;render()',context);
-  ok(!vm.runInContext('node(tree().nodes.find(n=>n.id===lockPassiveId)).includes("class=\\"skill-lock\\"")',context));
+  context.lockPassiveId=passive.id;ok(vm.runInContext('node(tree().nodes.find(n=>n.id===lockPassiveId)).includes("class=\\"skill-lock\\"")',context));
  }
 }
-vm.runInContext('clearTimeout(badgeTimer)',context);
-console.log('T0-Passiva aller Bäume: Schloss vor Badge-Einsatz, direkte Freischaltung, erneutes Schloss nach Rücknahme und manuell erhöhtes Baumlevel geprüft.');
+let loss=E.fresh();loss.caps.MINING=15;loss.points.MINING={'MINING-P1':9,'MINING-T1':1,'MINING-T2':1};ok(!E.validate(loss));
+loss=E.change(loss,'MINING','MINING-P1',-1).state;ok(E.invalidSkills(loss,'MINING').includes('MINING-T2'));ok(!!E.validate(loss));ok(!E.validate(E.parse(loss),true));
+ok(!E.change(loss,'MINING','MINING-P1',1).error);
+vm.runInContext('state=E.fresh();current="MINING";editNode("MINING-ULT",1)',context);ok(!vm.runInContext('state.points.MINING?.["MINING-ULT"]',context));
+ok(html.includes('data-i18n="NoteTreeLevelUnlock"'));console.log('0.7.0.8: alle Bäume, Punkteschwellen, Ultimates, Badge-Budget, Schlösser und Rücknahme geprüft.');
 
 // Removed recoil perk must not invalidate existing builds or consume their budget.
 const legacyRecoil=E.fresh();legacyRecoil.characterLevel=10;legacyRecoil.levelLocked=true;legacyRecoil.perks={'PERK-15':3,'PERK-1':1};
@@ -309,7 +275,7 @@ ok(zeroed.some(v=>v.metricKey==='MetricCritDamage'&&v.value===30));
 ok(zeroed.some(v=>v.metricKey==='MetricAccuracy'&&v.value===30));
 ok(!zeroed.some(v=>v.metricKey==='MetricDamageBonus'));
 ok(E.effectiveSkill(E.fresh(),'RIFLES','RIFLES-ULT').values.some(v=>v.metricKey==='MetricHeadshotDamage'&&v.value===20));
-ok(D.gamePatch==='0.7.0.7');
+ok(D.gamePatch==='0.7.0.8');
 console.log('0.7.0.5: neue Grund- und Endwerte, gekennzeichnete Zwischenränge und geänderte Schadensarten geprüft.');
 // Fixed melee geometry must be displayed for ordinary skills, including professions.
 for(const id of ['AXES-T1','AXES-T2','HAMMERS-T1','HAMMERS-T3','KNIVES-T2','KNIVES-T3','SWORDS-T1','SWORDS-T3','FISH-T1','MINING-T1','BOTANY-T3','THIEVERY-T3','WOODWORKING-T1','STREETSMARTS-T1','STREETSMARTS-T3']){
@@ -329,7 +295,7 @@ for(const [id,angle] of [['SWORDS-ULT',180],['AXES-ULT',180],['HAMMERS-ULT',360]
 }
 const curare=D.trees.find(t=>t.id==='FISH').nodes.find(n=>n.id==='FISH-ULT');
 ok(curare.details.meleeAttackConeDegrees===360);ok(curare.details.attackConeDegrees===undefined);
-for(const id of ['FIRSTAID-ULT','FIRSTAID-T3','MACHINEGUNS-T3'])ok(D.trees.flatMap(t=>t.nodes).find(n=>n.id===id).details.rangeMeters===3.5);
+for(const id of ['FIRSTAID-ULT','MACHINEGUNS-T3'])ok(D.trees.flatMap(t=>t.nodes).find(n=>n.id===id).details.rangeMeters===3.5);
 ok(D.trees.find(t=>t.id==='MECHANICS').nodes.find(n=>n.id==='MECHANICS-ULT').details.vulnerableDamageBonusPercent===25);
 ok(D.trees.find(t=>t.id==='HUNTING').nodes.find(n=>n.id==='HUNTING-T3').details.radiusMeters===5);
 for(const id of ['AXES','HAMMERS','KNIVES','SWORDS'])ok(D.trees.find(t=>t.id===id).weaponAttackConeDegrees===90);
@@ -362,10 +328,50 @@ ok(vm.runInContext('encodeBuildLink(state).length<32768',context));ok(vm.runInCo
 context.localStorage=savedStorage;delete context.location;delete context.history;
 ok(vm.runInContext('buildShareURL().startsWith("https://persistplanner.com/#build=")',context));
 ok(html.indexOf('id="copyurl"')>html.indexOf('id="load"'));ok(html.includes('data-i18n="RuleBuildLinks"'));
+// 0.7.0.8 regressions: capped-rank migration, old links, exact patch bounds and reworks.
+for(const tree of D.trees.slice(0,11)){
+ const legacy=E.fresh();legacy.caps[tree.id]=50;legacy.points[tree.id]={[tree.id+'-P1']:15};
+ const migrated=E.parse(legacy);ok(migrated.points[tree.id][tree.id+'-P1']===10);ok(legacy.points[tree.id][tree.id+'-P1']===15);ok(migrated.caps[tree.id]===50);ok(E.adjustedRanks(legacy).length===1);
+ legacy.points[tree.id][tree.id+'-P1']=16;assert.throws(()=>E.parse(legacy));
+ ok(tree.nodes.find(n=>n.id===tree.id+'-P2').max===10);
+ ok(tree.levels.find(r=>r.skillId===tree.id+'-P1'&&r.rank===10).value===35);
+ const reload=tree.levels.filter(r=>r.skillId===tree.id+'-P2');ok(reload.find(r=>r.rank===10).value===(tree.category==='Fernkampf'?35:25));
+}
+const oldAid=E.fresh();oldAid.caps.FIRSTAID=20;oldAid.points.FIRSTAID={'FIRSTAID-P3':10};ok(E.parse(oldAid).points.FIRSTAID['FIRSTAID-P3']===5);
+for(const perk of ['PERK-2','PERK-10'])for(const [rank,total] of [[1,8],[2,13],[3,16]])ok(E.perkTotal(perk,rank)===total);
+vm.runInContext('state=E.fresh();state.perks={"PERK-2":3,"PERK-10":3};render()',context);ok(!el('overviewcontent').innerHTML.includes('teilweise geschätzt'));
+function patchNode(id){return D.trees.flatMap(t=>t.nodes).find(n=>n.id===id);}
+function patchRow(id,rank){return D.trees.find(t=>t.nodes.some(n=>n.id===id)).levels.find(r=>r.skillId===id&&r.rank===rank);}
+for(const [id,base,max] of [['ELECTRONICS-T2',2,4],['MINING-T2',20,60],['FIRSTAID-T1',5,20],['FIRSTAID-T2',10,25],['FIRSTAID-T3',10,60]]){
+ const plan=E.fresh(),tree=id.split('-')[0];ok(E.effectiveSkill(plan,tree,id).params.effect0===base);plan.points[tree]={[id+'-IMP']:5};ok(E.effectiveSkill(plan,tree,id).params.effect0===max);
+}
+ok(patchNode('FIRSTAID-P5').gate===10&&patchNode('FIRSTAID-P5').max===5);ok(patchRow('FIRSTAID-P5',5).value===5);
+ok(patchNode('FIRSTAID-T3').details.rangeMeters===8);ok(patchNode('FIRSTAID-T3').details.buffDurationSeconds===6);ok(!('baseHealingPercent' in patchNode('FIRSTAID-T3').details));
+ok(patchNode('FIRSTAID-T1').details.buffDurationSeconds===45);ok(patchNode('FIRSTAID-T2').details.buffDurationSeconds===10);
+ok(patchNode('BOTANY-T1').details.blockedMentalDebuffs===2);ok(patchNode('ELECTRONICS-T2').details.radiusMeters===8);
+for(const [id,metric,min,max] of [
+ ['CONSTR-P3','MetricDamageReductionRating',3,20],['ELECTRONICS-P3','MetricShieldHpRatio',3,20],['HUNTING-P3','MetricEvasion',5,50],['HUNTING-P4','MetricCreatureCritDamage',3,15],
+ ['MECHANICS-P3','MetricSkillCooldownPercent',1,7],['MINING-P3','MetricSkillStaminaReduction',1,7],['STREETSMARTS-P3','MetricTriggerCooldown',300,60],['STREETSMARTS-P4','MetricStaminaRegen',10,50],
+ ['WOODWORKING-P3','MetricCritChance',1,10],['WOODWORKING-P4','MetricEvasion',4,20],['ENDURANCE-P4','MetricSprintStaminaReduction',8,40],['FIRSTAID-P2','MetricMedicalUseTimeReduction',5,25]
+]){ok(patchRow(id,1).metricKey===metric);ok(patchRow(id,1).value===min);ok(patchRow(id,5).value===max);}
+ok(patchNode('FISH-P5').gate===10);ok(patchNode('FISH-P4').gate===20);ok(patchRow('FISH-P5',5).value===30);ok(patchRow('FISH-P4',5).metricKey==='MetricSwimSpeed');
+for(const id of ['FLEXIBLEARMOR-T2','STURDYARMOR-T2']){ok(patchNode(id).details.baseStaminaCost===50);ok(patchNode(id).details.refundStaminaIfNoTrigger);ok(patchRow(id+'-STA',1).value===43);ok(patchRow(id+'-STA',5).value===25);}
+for(const tree of D.trees)for(const node of tree.nodes.filter(n=>n.kind==='Aktiv'&&[80,120].includes(n.details.baseCooldownSeconds))){const tier=node.tier;ok(patchRow(node.id+'-CD',1).value===(tier==='T2'?70:106));ok(patchRow(node.id+'-CD',5).value===(tier==='T2'?40:60));}
+// Version 1 share links from the previous release migrate safely and report the released points.
+const legacyUrl=btoa(JSON.stringify([1,85,false,7,'rank',[['ASSAULTRIFLES',50,[['P1',15]]]],[]])).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+context.legacyPatchUrl=legacyUrl;ok(vm.runInContext('decodeBuildLink(legacyPatchUrl).points.ASSAULTRIFLES["ASSAULTRIFLES-P1"]',context)===10);
+context.location={hash:''};vm.runInContext('location.hash="#build="+legacyPatchUrl;loadSharedBuild(true)',context);ok(el('feedback').textContent.includes('reduziert'));delete context.location;
+for(const code of ['de','en']){
+ context.patchLanguage=code;vm.runInContext('switchLanguage(patchLanguage);state=E.fresh();current="FIRSTAID";showTip({getBoundingClientRect:()=>({right:100,top:100})},"FIRSTAID-T3")',context);
+ const tip=stripMarkup(el('skilltooltip').innerHTML);ok(tip.includes('8 m'));ok(tip.includes('6 s'));ok(!tip.includes('20 %'));ok(!tip.includes('3.5'));
+}
+console.log('0.7.0.8: Rangmigration/alte URLs, Perks, alle geänderten Passiva, Cooldowns, Heil-/Schild-Reworks und DE/EN-Tooltips geprüft.');
+vm.runInContext('switchLanguage("de");hideTip()',context);
 (async()=>{
  let copied='';context.navigator={clipboard:{writeText:async url=>{copied=url;}}};
  await vm.runInContext('copyBuildURL()',context);ok(copied.startsWith('https://persistplanner.com/#build='));ok(el('shareurl').hidden);ok(el('feedback').textContent.includes('kopiert'));
  context.navigator={clipboard:{writeText:async()=>{throw Error('Denied');}}};await vm.runInContext('copyBuildURL()',context);ok(!el('shareurl').hidden);ok(el('shareurl').value===copied);ok(el('feedback').textContent.includes('markierten Link'));
  delete context.navigator;vm.runInContext('state=E.fresh();render()',context);
  console.log('Build-URLs: Rundreise, Namen ausgeschlossen, DE/EN, ungültige Daten, lokale Daten geschützt, History, Hashwechsel, große/leere Builds und Kopier-Fallback geprüft.');
+console.log(n+' Prüfungen insgesamt bestanden.');
 })().catch(error=>{console.error(error);process.exitCode=1;});

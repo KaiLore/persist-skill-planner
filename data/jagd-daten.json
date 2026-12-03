@@ -7,10 +7,6 @@
     {
       "id": "HUNTING-P1",
       "nameKey": "SkillHuntingP1Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 10,
       "effectKey": "SkillHuntingP1Desc",
       "metrics": [
         {
@@ -29,15 +25,18 @@
             40
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillHuntingP1Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 10,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "HUNTING-P2",
       "nameKey": "SkillHuntingP2Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 5,
       "effectKey": "SkillHuntingP2Desc",
       "metrics": [
         {
@@ -51,64 +50,72 @@
             25
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillHuntingP2Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 5,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "HUNTING-P3",
       "nameKey": "SkillHuntingP3Name",
+      "effectKey": "SkillHuntingP3Desc",
+      "metrics": [
+        {
+          "metricKey": "MetricEvasion",
+          "unit": "%",
+          "values": [
+            5.0,
+            16.25,
+            27.5,
+            38.75,
+            50.0
+          ]
+        }
+      ],
+      "descriptionKey": "SkillHuntingP3Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "effectKey": "SkillHuntingP3Desc",
-      "unlockDisplayed": 16,
-      "metrics": [
-        {
-          "metricKey": "MetricDurabilityLossReduction",
-          "unit": "%",
-          "values": [
-            5,
-            10,
-            15,
-            20,
-            25
-          ]
-        }
-      ]
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "HUNTING-P4",
       "nameKey": "SkillHuntingP4Name",
+      "effectKey": "SkillHuntingP4Desc",
+      "unlockDisplayed": 10,
+      "metrics": [
+        {
+          "metricKey": "MetricCreatureCritDamage",
+          "unit": "%",
+          "values": [
+            3,
+            6,
+            9,
+            12,
+            15
+          ]
+        }
+      ],
+      "descriptionKey": "SkillHuntingP4Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "effectKey": "SkillHuntingP4Desc",
-      "unlockDisplayed": 16,
-      "metrics": [
-        {
-          "metricKey": "MetricAnimalCritDamage",
-          "unit": "%",
-          "values": [
-            6,
-            12,
-            18,
-            24,
-            30
-          ]
-        }
-      ]
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "HUNTING-P5",
       "nameKey": "SkillHuntingP5Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 5,
       "effectKey": "SkillHuntingP5Desc",
       "requirementKey": "ConditionRangedUnseen",
-      "unlockDisplayed": 31,
+      "unlockDisplayed": 20,
       "metrics": [
         {
           "metricKey": "MetricCritChance",
@@ -132,29 +139,35 @@
             30
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillHuntingP5Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 5,
+      "gate": 20,
+      "parent": null
     },
     {
       "id": "HUNTING-T1",
       "nameKey": "SkillHuntingT1Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T1",
-      "max": 1,
       "effectKey": "SkillHuntingT1Desc",
       "baseStaminaCost": 65,
       "baseCooldownSeconds": 50,
       "buffDurationSeconds": 4,
       "damageBonusPercent": 30,
-      "requirementKey": "ConditionMentalDebuff"
+      "requirementKey": "ConditionMentalDebuff",
+      "descriptionKey": "SkillHuntingT1Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T1",
+      "max": 1,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "HUNTING-T1-CD",
       "nameKey": "SkillHuntingT1CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T1",
-      "max": 5,
       "effectKey": "SkillHuntingT1CooldownDesc",
       "metrics": [
         {
@@ -168,15 +181,18 @@
             25
           ]
         }
-      ]
-    },
-    {
-      "id": "HUNTING-T1-STA",
-      "nameKey": "SkillHuntingT1StaminaName",
+      ],
+      "descriptionKey": "SkillHuntingT1CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "HUNTING-T1"
+    },
+    {
+      "id": "HUNTING-T1-STA",
+      "nameKey": "SkillHuntingT1StaminaName",
       "effectKey": "SkillHuntingT1StaminaDesc",
       "metrics": [
         {
@@ -191,15 +207,18 @@
             40
           ]
         }
-      ]
-    },
-    {
-      "id": "HUNTING-T1-IMP",
-      "nameKey": "SkillHuntingT1ImpactName",
+      ],
+      "descriptionKey": "SkillHuntingT1StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "HUNTING-T1"
+    },
+    {
+      "id": "HUNTING-T1-IMP",
+      "nameKey": "SkillHuntingT1ImpactName",
       "effectKey": "SkillHuntingT1ImpactDesc",
       "metrics": [
         {
@@ -213,72 +232,87 @@
             50
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillHuntingT1ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T1",
+      "max": 5,
+      "gate": 1,
+      "parent": "HUNTING-T1"
     },
     {
       "id": "HUNTING-T1-WAY-1",
       "nameKey": "SkillHuntingT1Way1Name",
+      "effectKey": "SkillHuntingT1Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillHuntingT1Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillHuntingT1Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "HUNTING-T1"
     },
     {
       "id": "HUNTING-T1-WAY-2",
       "nameKey": "SkillHuntingT1Way2Name",
+      "effectKey": "SkillHuntingT1Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillHuntingT1Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillHuntingT1Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "HUNTING-T1"
     },
     {
       "id": "HUNTING-T2",
       "nameKey": "SkillHuntingT2Name",
+      "effectKey": "SkillHuntingT2Desc",
+      "baseStaminaCost": 75,
+      "baseCooldownSeconds": 80,
+      "buffDurationSeconds": 6,
+      "criticalChanceBonusPercent": 25,
+      "requirementKey": "ConditionRangedWeapon",
+      "unlockDisplayed": 10,
+      "descriptionKey": "SkillHuntingT2Desc",
       "kind": "Aktiv",
       "kindKey": "KindActive",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillHuntingT2Desc",
-      "baseStaminaCost": 75,
-      "baseCooldownSeconds": 100,
-      "buffDurationSeconds": 6,
-      "criticalChanceBonusPercent": 25,
-      "requirementKey": "ConditionRangedWeapon",
-      "unlockDisplayed": 16
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "HUNTING-T2-CD",
       "nameKey": "SkillHuntingT2CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T2",
-      "max": 5,
       "effectKey": "SkillHuntingT2CooldownDesc",
       "metrics": [
         {
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            86,
-            74,
-            64,
-            56,
-            50
+            70,
+            60,
+            52,
+            45,
+            40
           ]
         }
-      ]
-    },
-    {
-      "id": "HUNTING-T2-STA",
-      "nameKey": "SkillHuntingT2StaminaName",
+      ],
+      "descriptionKey": "SkillHuntingT2CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "HUNTING-T2"
+    },
+    {
+      "id": "HUNTING-T2-STA",
+      "nameKey": "SkillHuntingT2StaminaName",
       "effectKey": "SkillHuntingT2StaminaDesc",
       "metrics": [
         {
@@ -293,15 +327,18 @@
             50
           ]
         }
-      ]
-    },
-    {
-      "id": "HUNTING-T2-IMP",
-      "nameKey": "SkillHuntingT2ImpactName",
+      ],
+      "descriptionKey": "SkillHuntingT2StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "HUNTING-T2"
+    },
+    {
+      "id": "HUNTING-T2-IMP",
+      "nameKey": "SkillHuntingT2ImpactName",
       "effectKey": "SkillHuntingT2ImpactDesc",
       "metrics": [
         {
@@ -315,50 +352,62 @@
             50
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillHuntingT2ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T2",
+      "max": 5,
+      "gate": 1,
+      "parent": "HUNTING-T2"
     },
     {
       "id": "HUNTING-T2-WAY-1",
       "nameKey": "SkillHuntingT2Way1Name",
+      "effectKey": "SkillHuntingT2Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillHuntingT2Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillHuntingT2Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "HUNTING-T2"
     },
     {
       "id": "HUNTING-T2-WAY-2",
       "nameKey": "SkillHuntingT2Way2Name",
+      "effectKey": "SkillHuntingT2Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillHuntingT2Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillHuntingT2Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "HUNTING-T2"
     },
     {
       "id": "HUNTING-T3",
       "nameKey": "SkillHuntingT3Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T3",
-      "max": 1,
       "effectKey": "SkillHuntingT3Desc",
       "baseStaminaCost": 50,
       "baseCooldownSeconds": 600,
       "radiusMeters": 5,
       "debuffKey": "EffectStunned",
       "debuffDurationSeconds": 3,
-      "unlockDisplayed": 31
+      "unlockDisplayed": 25,
+      "descriptionKey": "SkillHuntingT3Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T3",
+      "max": 1,
+      "gate": 25,
+      "parent": null
     },
     {
       "id": "HUNTING-T3-CD",
       "nameKey": "SkillHuntingT3CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T3",
-      "max": 5,
       "effectKey": "SkillHuntingT3CooldownDesc",
       "metrics": [
         {
@@ -372,15 +421,18 @@
             150
           ]
         }
-      ]
-    },
-    {
-      "id": "HUNTING-T3-STA",
-      "nameKey": "SkillHuntingT3StaminaName",
+      ],
+      "descriptionKey": "SkillHuntingT3CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "HUNTING-T3"
+    },
+    {
+      "id": "HUNTING-T3-STA",
+      "nameKey": "SkillHuntingT3StaminaName",
       "effectKey": "SkillHuntingT3StaminaDesc",
       "metrics": [
         {
@@ -395,15 +447,18 @@
             0
           ]
         }
-      ]
-    },
-    {
-      "id": "HUNTING-T3-IMP",
-      "nameKey": "SkillHuntingT3ImpactName",
+      ],
+      "descriptionKey": "SkillHuntingT3StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "HUNTING-T3"
+    },
+    {
+      "id": "HUNTING-T3-IMP",
+      "nameKey": "SkillHuntingT3ImpactName",
       "effectKey": "SkillHuntingT3ImpactDesc",
       "metrics": [
         {
@@ -417,40 +472,49 @@
             10
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillHuntingT3ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T3",
+      "max": 5,
+      "gate": 1,
+      "parent": "HUNTING-T3"
     },
     {
       "id": "HUNTING-T3-WAY-1",
       "nameKey": "SkillHuntingT3Way1Name",
+      "effectKey": "SkillHuntingT3Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillHuntingT3Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillHuntingT3Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "HUNTING-T3"
     },
     {
       "id": "HUNTING-T3-WAY-2",
       "nameKey": "SkillHuntingT3Way2Name",
+      "effectKey": "SkillHuntingT3Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillHuntingT3Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillHuntingT3Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "HUNTING-T3"
     },
     {
       "id": "HUNTING-ULT",
       "nameKey": "SkillHuntingUltName",
-      "kind": "Ultimate",
-      "kindKey": "KindUltimate",
-      "tier": "ULT",
-      "max": 5,
       "effectKey": "SkillHuntingUltDesc",
       "debuffKey": "EffectStunned",
       "debuffDurationSeconds": 3,
       "maxActiveMines": 1,
-      "unlockDisplayed": 46,
+      "unlockDisplayed": 45,
       "metrics": [
         {
           "metricKey": "MetricStaminaCost",
@@ -497,7 +561,14 @@
             600
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillHuntingUltDesc",
+      "kind": "Ultimate",
+      "kindKey": "KindUltimate",
+      "tier": "ULT",
+      "max": 5,
+      "gate": 45,
+      "parent": null
     }
   ],
   "levels": [
@@ -604,76 +675,6 @@
       "rank": 5,
       "metricKey": "MetricGatherSpeed",
       "value": 25,
-      "unit": "%"
-    },
-    {
-      "skillId": "HUNTING-P3",
-      "rank": 1,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 5,
-      "unit": "%"
-    },
-    {
-      "skillId": "HUNTING-P3",
-      "rank": 2,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 10,
-      "unit": "%"
-    },
-    {
-      "skillId": "HUNTING-P3",
-      "rank": 3,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 15,
-      "unit": "%"
-    },
-    {
-      "skillId": "HUNTING-P3",
-      "rank": 4,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 20,
-      "unit": "%"
-    },
-    {
-      "skillId": "HUNTING-P3",
-      "rank": 5,
-      "metricKey": "MetricDurabilityLossReduction",
-      "value": 25,
-      "unit": "%"
-    },
-    {
-      "skillId": "HUNTING-P4",
-      "rank": 1,
-      "metricKey": "MetricAnimalCritDamage",
-      "value": 6,
-      "unit": "%"
-    },
-    {
-      "skillId": "HUNTING-P4",
-      "rank": 2,
-      "metricKey": "MetricAnimalCritDamage",
-      "value": 12,
-      "unit": "%"
-    },
-    {
-      "skillId": "HUNTING-P4",
-      "rank": 3,
-      "metricKey": "MetricAnimalCritDamage",
-      "value": 18,
-      "unit": "%"
-    },
-    {
-      "skillId": "HUNTING-P4",
-      "rank": 4,
-      "metricKey": "MetricAnimalCritDamage",
-      "value": 24,
-      "unit": "%"
-    },
-    {
-      "skillId": "HUNTING-P4",
-      "rank": 5,
-      "metricKey": "MetricAnimalCritDamage",
-      "value": 30,
       "unit": "%"
     },
     {
@@ -855,41 +856,6 @@
       "metricKey": "MetricDamageBonus",
       "value": 50,
       "unit": "%"
-    },
-    {
-      "skillId": "HUNTING-T2-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 86,
-      "unit": "s"
-    },
-    {
-      "skillId": "HUNTING-T2-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 74,
-      "unit": "s"
-    },
-    {
-      "skillId": "HUNTING-T2-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 64,
-      "unit": "s"
-    },
-    {
-      "skillId": "HUNTING-T2-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 56,
-      "unit": "s"
-    },
-    {
-      "skillId": "HUNTING-T2-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 50,
-      "unit": "s"
     },
     {
       "skillId": "HUNTING-T2-STA",
@@ -1220,6 +1186,117 @@
       "metricKey": "MetricLifetime",
       "value": 600,
       "unit": "s"
+    },
+    {
+      "skillId": "HUNTING-T2-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 70
+    },
+    {
+      "skillId": "HUNTING-T2-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "HUNTING-T2-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 52,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "HUNTING-T2-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 45,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "HUNTING-T2-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 40
+    },
+    {
+      "skillId": "HUNTING-P3",
+      "rank": 1,
+      "metricKey": "MetricEvasion",
+      "unit": "%",
+      "value": 5.0
+    },
+    {
+      "skillId": "HUNTING-P3",
+      "rank": 2,
+      "metricKey": "MetricEvasion",
+      "unit": "%",
+      "value": 16.25,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "HUNTING-P3",
+      "rank": 3,
+      "metricKey": "MetricEvasion",
+      "unit": "%",
+      "value": 27.5,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "HUNTING-P3",
+      "rank": 4,
+      "metricKey": "MetricEvasion",
+      "unit": "%",
+      "value": 38.75,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "HUNTING-P3",
+      "rank": 5,
+      "metricKey": "MetricEvasion",
+      "unit": "%",
+      "value": 50.0
+    },
+    {
+      "skillId": "HUNTING-P4",
+      "rank": 1,
+      "metricKey": "MetricCreatureCritDamage",
+      "unit": "%",
+      "value": 3
+    },
+    {
+      "skillId": "HUNTING-P4",
+      "rank": 2,
+      "metricKey": "MetricCreatureCritDamage",
+      "unit": "%",
+      "value": 6
+    },
+    {
+      "skillId": "HUNTING-P4",
+      "rank": 3,
+      "metricKey": "MetricCreatureCritDamage",
+      "unit": "%",
+      "value": 9
+    },
+    {
+      "skillId": "HUNTING-P4",
+      "rank": 4,
+      "metricKey": "MetricCreatureCritDamage",
+      "unit": "%",
+      "value": 12
+    },
+    {
+      "skillId": "HUNTING-P4",
+      "rank": 5,
+      "metricKey": "MetricCreatureCritDamage",
+      "unit": "%",
+      "value": 15
     }
   ],
   "iconVariants": {

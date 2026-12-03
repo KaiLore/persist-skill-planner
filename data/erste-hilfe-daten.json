@@ -23,16 +23,16 @@
             "metricKey": "MetricExtraHealing",
             "unit": "%",
             "values": [
+              2,
               4,
+              6,
               8,
+              10,
               12,
+              14,
               16,
-              20,
-              24,
-              28,
-              32,
-              36,
-              40
+              18,
+              20
             ]
           }
         ]
@@ -55,14 +55,14 @@
         "effectKey": "SkillFirstAidP2Desc",
         "metrics": [
           {
-            "metricKey": "MetricUseSpeed",
+            "metricKey": "MetricMedicalUseTimeReduction",
             "unit": "%",
             "values": [
+              5,
               10,
+              15,
               20,
-              30,
-              40,
-              50
+              25
             ]
           }
         ]
@@ -75,8 +75,8 @@
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
-      "max": 10,
-      "gate": 16,
+      "max": 5,
+      "gate": 10,
       "parent": null,
       "order": null,
       "details": {
@@ -92,17 +92,42 @@
               4,
               6,
               8,
-              10,
-              12,
-              14,
-              16,
-              18,
-              20
+              10
             ]
           }
         ]
       },
       "descriptionKey": "SkillFirstAidP3Desc"
+    },
+    {
+      "id": "FIRSTAID-P5",
+      "nameKey": "SkillFirstAidP5Name",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 5,
+      "gate": 10,
+      "parent": null,
+      "order": null,
+      "details": {
+        "id": "FIRSTAID-P5",
+        "nameKey": "SkillFirstAidP5Name",
+        "effectKey": "SkillFirstAidP5Desc",
+        "metrics": [
+          {
+            "metricKey": "MetricMaxHpHealing",
+            "unit": "%",
+            "values": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "descriptionKey": "SkillFirstAidP5Desc"
     },
     {
       "id": "FIRSTAID-P4",
@@ -111,7 +136,7 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "gate": 31,
+      "gate": 20,
       "parent": null,
       "order": null,
       "details": {
@@ -150,10 +175,19 @@
         "effectKey": "SkillFirstAidT1Desc",
         "baseStaminaCost": 65,
         "baseCooldownSeconds": 105,
-        "buffDurationSeconds": 30,
+        "buffDurationSeconds": 45,
         "baseDebuffBlockChancePercent": 5
       },
-      "descriptionKey": "SkillFirstAidT1Desc"
+      "descriptionKey": "SkillFirstAidT1Desc",
+      "effectiveEffects": [
+        {
+          "slot": "effect0",
+          "metricKey": "MetricDebuffBlockChance",
+          "unit": "%",
+          "base": 5
+        }
+      ],
+      "effectiveDescriptionKey": "SkillFirstAidT1EffectiveDesc"
     },
     {
       "id": "FIRSTAID-T1-CD",
@@ -235,11 +269,11 @@
             "metricKey": "MetricDebuffBlockChance",
             "unit": "%",
             "values": [
-              7,
-              9,
+              8,
               11,
-              13,
-              15
+              14,
+              17,
+              20
             ]
           }
         ]
@@ -289,7 +323,7 @@
       "kindKey": "KindActive",
       "tier": "T2",
       "max": 1,
-      "gate": 16,
+      "gate": 10,
       "parent": null,
       "order": null,
       "details": {
@@ -297,11 +331,20 @@
         "nameKey": "SkillFirstAidT2Name",
         "effectKey": "SkillFirstAidT2Desc",
         "baseStaminaCost": 75,
-        "baseCooldownSeconds": 100,
-        "buffDurationSeconds": 20,
-        "baseDamageBonusPercent": 5
+        "baseCooldownSeconds": 80,
+        "buffDurationSeconds": 10,
+        "baseDamageBonusPercent": 10
       },
-      "descriptionKey": "SkillFirstAidT2Desc"
+      "descriptionKey": "SkillFirstAidT2Desc",
+      "effectiveEffects": [
+        {
+          "slot": "effect0",
+          "metricKey": "MetricDamageBonus",
+          "unit": "%",
+          "base": 10
+        }
+      ],
+      "effectiveDescriptionKey": "SkillFirstAidT2EffectiveDesc"
     },
     {
       "id": "FIRSTAID-T2-CD",
@@ -322,11 +365,11 @@
             "metricKey": "MetricCooldown",
             "unit": "s",
             "values": [
-              86,
-              74,
-              64,
-              56,
-              50
+              70,
+              60,
+              52,
+              45,
+              40
             ]
           }
         ]
@@ -383,11 +426,11 @@
             "metricKey": "MetricDamageBonus",
             "unit": "%",
             "values": [
-              6,
-              7,
-              8,
-              9,
-              10
+              13,
+              16,
+              19,
+              22,
+              25
             ]
           }
         ]
@@ -437,7 +480,7 @@
       "kindKey": "KindActive",
       "tier": "T3",
       "max": 1,
-      "gate": 31,
+      "gate": 25,
       "parent": null,
       "order": null,
       "details": {
@@ -445,12 +488,22 @@
         "nameKey": "SkillFirstAidT3Name",
         "effectKey": "SkillFirstAidT3Desc",
         "baseStaminaCost": 85,
-        "baseCooldownSeconds": 150,
-        "baseHealingPercent": 20,
-        "buffDurationSeconds": 10,
-        "rangeMeters": 3.5
+        "baseCooldownSeconds": 120,
+        "buffDurationSeconds": 6,
+        "rangeMeters": 8,
+        "baseShieldPercent": 10,
+        "regenerationBonusPercent": 5
       },
-      "descriptionKey": "SkillFirstAidT3Desc"
+      "descriptionKey": "SkillFirstAidT3Desc",
+      "effectiveEffects": [
+        {
+          "slot": "effect0",
+          "metricKey": "MetricShieldHpRatio",
+          "unit": "%",
+          "base": 10
+        }
+      ],
+      "effectiveDescriptionKey": "SkillFirstAidT3EffectiveDesc"
     },
     {
       "id": "FIRSTAID-T3-CD",
@@ -471,11 +524,11 @@
             "metricKey": "MetricCooldown",
             "unit": "s",
             "values": [
-              129,
-              111,
-              96,
-              84,
-              75
+              106,
+              91,
+              78,
+              68,
+              60
             ]
           }
         ]
@@ -529,14 +582,14 @@
         "effectKey": "SkillFirstAidT3ImpactDesc",
         "metrics": [
           {
-            "metricKey": "MetricMaxHpHealing",
+            "metricKey": "MetricShieldHpRatio",
             "unit": "%",
             "values": [
-              26,
-              32,
-              38,
-              44,
-              50
+              20,
+              30,
+              40,
+              50,
+              60
             ]
           }
         ]
@@ -586,7 +639,7 @@
       "kindKey": "KindUltimate",
       "tier": "ULT",
       "max": 5,
-      "gate": 50,
+      "gate": 45,
       "parent": null,
       "order": null,
       "details": {
@@ -648,181 +701,6 @@
   ],
   "levels": [
     {
-      "skillId": "FIRSTAID-P1",
-      "rank": 1,
-      "metricKey": "MetricExtraHealing",
-      "value": 4,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P1",
-      "rank": 2,
-      "metricKey": "MetricExtraHealing",
-      "value": 8,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P1",
-      "rank": 3,
-      "metricKey": "MetricExtraHealing",
-      "value": 12,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P1",
-      "rank": 4,
-      "metricKey": "MetricExtraHealing",
-      "value": 16,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P1",
-      "rank": 5,
-      "metricKey": "MetricExtraHealing",
-      "value": 20,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P1",
-      "rank": 6,
-      "metricKey": "MetricExtraHealing",
-      "value": 24,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P1",
-      "rank": 7,
-      "metricKey": "MetricExtraHealing",
-      "value": 28,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P1",
-      "rank": 8,
-      "metricKey": "MetricExtraHealing",
-      "value": 32,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P1",
-      "rank": 9,
-      "metricKey": "MetricExtraHealing",
-      "value": 36,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P1",
-      "rank": 10,
-      "metricKey": "MetricExtraHealing",
-      "value": 40,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P2",
-      "rank": 1,
-      "metricKey": "MetricUseSpeed",
-      "value": 10,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P2",
-      "rank": 2,
-      "metricKey": "MetricUseSpeed",
-      "value": 20,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P2",
-      "rank": 3,
-      "metricKey": "MetricUseSpeed",
-      "value": 30,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P2",
-      "rank": 4,
-      "metricKey": "MetricUseSpeed",
-      "value": 40,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P2",
-      "rank": 5,
-      "metricKey": "MetricUseSpeed",
-      "value": 50,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P3",
-      "rank": 1,
-      "metricKey": "MetricMaxHp",
-      "value": 2,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P3",
-      "rank": 2,
-      "metricKey": "MetricMaxHp",
-      "value": 4,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P3",
-      "rank": 3,
-      "metricKey": "MetricMaxHp",
-      "value": 6,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P3",
-      "rank": 4,
-      "metricKey": "MetricMaxHp",
-      "value": 8,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P3",
-      "rank": 5,
-      "metricKey": "MetricMaxHp",
-      "value": 10,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P3",
-      "rank": 6,
-      "metricKey": "MetricMaxHp",
-      "value": 12,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P3",
-      "rank": 7,
-      "metricKey": "MetricMaxHp",
-      "value": 14,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P3",
-      "rank": 8,
-      "metricKey": "MetricMaxHp",
-      "value": 16,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P3",
-      "rank": 9,
-      "metricKey": "MetricMaxHp",
-      "value": 18,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-P3",
-      "rank": 10,
-      "metricKey": "MetricMaxHp",
-      "value": 20,
-      "unit": "%"
-    },
-    {
       "skillId": "FIRSTAID-P4",
       "rank": 1,
       "metricKey": "MetricDoubleEffectChance",
@@ -856,41 +734,6 @@
       "metricKey": "MetricDoubleEffectChance",
       "value": 15,
       "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-T2-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 86,
-      "unit": "s"
-    },
-    {
-      "skillId": "FIRSTAID-T2-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 74,
-      "unit": "s"
-    },
-    {
-      "skillId": "FIRSTAID-T2-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 64,
-      "unit": "s"
-    },
-    {
-      "skillId": "FIRSTAID-T2-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 56,
-      "unit": "s"
-    },
-    {
-      "skillId": "FIRSTAID-T2-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 50,
-      "unit": "s"
     },
     {
       "skillId": "FIRSTAID-T2-STA",
@@ -933,76 +776,6 @@
       "unitKey": "UnitStamina"
     },
     {
-      "skillId": "FIRSTAID-T2-IMP",
-      "rank": 1,
-      "metricKey": "MetricDamageBonus",
-      "value": 6,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-T2-IMP",
-      "rank": 2,
-      "metricKey": "MetricDamageBonus",
-      "value": 7,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-T2-IMP",
-      "rank": 3,
-      "metricKey": "MetricDamageBonus",
-      "value": 8,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-T2-IMP",
-      "rank": 4,
-      "metricKey": "MetricDamageBonus",
-      "value": 9,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-T2-IMP",
-      "rank": 5,
-      "metricKey": "MetricDamageBonus",
-      "value": 10,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-T3-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 129,
-      "unit": "s"
-    },
-    {
-      "skillId": "FIRSTAID-T3-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 111,
-      "unit": "s"
-    },
-    {
-      "skillId": "FIRSTAID-T3-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 96,
-      "unit": "s"
-    },
-    {
-      "skillId": "FIRSTAID-T3-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 84,
-      "unit": "s"
-    },
-    {
-      "skillId": "FIRSTAID-T3-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 75,
-      "unit": "s"
-    },
-    {
       "skillId": "FIRSTAID-T3-STA",
       "rank": 1,
       "metricKey": "MetricStaminaCost",
@@ -1041,41 +814,6 @@
       "value": 60,
       "unit": "Ausdauer",
       "unitKey": "UnitStamina"
-    },
-    {
-      "skillId": "FIRSTAID-T3-IMP",
-      "rank": 1,
-      "metricKey": "MetricMaxHpHealing",
-      "value": 26,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-T3-IMP",
-      "rank": 2,
-      "metricKey": "MetricMaxHpHealing",
-      "value": 32,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-T3-IMP",
-      "rank": 3,
-      "metricKey": "MetricMaxHpHealing",
-      "value": 38,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-T3-IMP",
-      "rank": 4,
-      "metricKey": "MetricMaxHpHealing",
-      "value": 44,
-      "unit": "%"
-    },
-    {
-      "skillId": "FIRSTAID-T3-IMP",
-      "rank": 5,
-      "metricKey": "MetricMaxHpHealing",
-      "value": 50,
-      "unit": "%"
     },
     {
       "skillId": "FIRSTAID-ULT",
@@ -1298,39 +1036,369 @@
       "unitKey": "UnitStamina"
     },
     {
+      "skillId": "FIRSTAID-T2-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 70
+    },
+    {
+      "skillId": "FIRSTAID-T2-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FIRSTAID-T2-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 52,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FIRSTAID-T2-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 45,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FIRSTAID-T2-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 40
+    },
+    {
+      "skillId": "FIRSTAID-T3-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 106
+    },
+    {
+      "skillId": "FIRSTAID-T3-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 91,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FIRSTAID-T3-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 78,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FIRSTAID-T3-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 68,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FIRSTAID-T3-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60
+    },
+    {
+      "skillId": "FIRSTAID-P1",
+      "rank": 1,
+      "metricKey": "MetricExtraHealing",
+      "unit": "%",
+      "value": 2
+    },
+    {
+      "skillId": "FIRSTAID-P1",
+      "rank": 2,
+      "metricKey": "MetricExtraHealing",
+      "unit": "%",
+      "value": 4
+    },
+    {
+      "skillId": "FIRSTAID-P1",
+      "rank": 3,
+      "metricKey": "MetricExtraHealing",
+      "unit": "%",
+      "value": 6
+    },
+    {
+      "skillId": "FIRSTAID-P1",
+      "rank": 4,
+      "metricKey": "MetricExtraHealing",
+      "unit": "%",
+      "value": 8
+    },
+    {
+      "skillId": "FIRSTAID-P1",
+      "rank": 5,
+      "metricKey": "MetricExtraHealing",
+      "unit": "%",
+      "value": 10
+    },
+    {
+      "skillId": "FIRSTAID-P1",
+      "rank": 6,
+      "metricKey": "MetricExtraHealing",
+      "unit": "%",
+      "value": 12
+    },
+    {
+      "skillId": "FIRSTAID-P1",
+      "rank": 7,
+      "metricKey": "MetricExtraHealing",
+      "unit": "%",
+      "value": 14
+    },
+    {
+      "skillId": "FIRSTAID-P1",
+      "rank": 8,
+      "metricKey": "MetricExtraHealing",
+      "unit": "%",
+      "value": 16
+    },
+    {
+      "skillId": "FIRSTAID-P1",
+      "rank": 9,
+      "metricKey": "MetricExtraHealing",
+      "unit": "%",
+      "value": 18
+    },
+    {
+      "skillId": "FIRSTAID-P1",
+      "rank": 10,
+      "metricKey": "MetricExtraHealing",
+      "unit": "%",
+      "value": 20
+    },
+    {
+      "skillId": "FIRSTAID-P2",
+      "rank": 1,
+      "metricKey": "MetricMedicalUseTimeReduction",
+      "unit": "%",
+      "value": 5
+    },
+    {
+      "skillId": "FIRSTAID-P2",
+      "rank": 2,
+      "metricKey": "MetricMedicalUseTimeReduction",
+      "unit": "%",
+      "value": 10
+    },
+    {
+      "skillId": "FIRSTAID-P2",
+      "rank": 3,
+      "metricKey": "MetricMedicalUseTimeReduction",
+      "unit": "%",
+      "value": 15
+    },
+    {
+      "skillId": "FIRSTAID-P2",
+      "rank": 4,
+      "metricKey": "MetricMedicalUseTimeReduction",
+      "unit": "%",
+      "value": 20
+    },
+    {
+      "skillId": "FIRSTAID-P2",
+      "rank": 5,
+      "metricKey": "MetricMedicalUseTimeReduction",
+      "unit": "%",
+      "value": 25
+    },
+    {
+      "skillId": "FIRSTAID-P3",
+      "rank": 1,
+      "metricKey": "MetricMaxHp",
+      "unit": "%",
+      "value": 2
+    },
+    {
+      "skillId": "FIRSTAID-P3",
+      "rank": 2,
+      "metricKey": "MetricMaxHp",
+      "unit": "%",
+      "value": 4
+    },
+    {
+      "skillId": "FIRSTAID-P3",
+      "rank": 3,
+      "metricKey": "MetricMaxHp",
+      "unit": "%",
+      "value": 6
+    },
+    {
+      "skillId": "FIRSTAID-P3",
+      "rank": 4,
+      "metricKey": "MetricMaxHp",
+      "unit": "%",
+      "value": 8
+    },
+    {
+      "skillId": "FIRSTAID-P3",
+      "rank": 5,
+      "metricKey": "MetricMaxHp",
+      "unit": "%",
+      "value": 10
+    },
+    {
+      "skillId": "FIRSTAID-P5",
+      "rank": 1,
+      "metricKey": "MetricMaxHpHealing",
+      "unit": "%",
+      "value": 1
+    },
+    {
+      "skillId": "FIRSTAID-P5",
+      "rank": 2,
+      "metricKey": "MetricMaxHpHealing",
+      "unit": "%",
+      "value": 2
+    },
+    {
+      "skillId": "FIRSTAID-P5",
+      "rank": 3,
+      "metricKey": "MetricMaxHpHealing",
+      "unit": "%",
+      "value": 3
+    },
+    {
+      "skillId": "FIRSTAID-P5",
+      "rank": 4,
+      "metricKey": "MetricMaxHpHealing",
+      "unit": "%",
+      "value": 4
+    },
+    {
+      "skillId": "FIRSTAID-P5",
+      "rank": 5,
+      "metricKey": "MetricMaxHpHealing",
+      "unit": "%",
+      "value": 5
+    },
+    {
       "skillId": "FIRSTAID-T1-IMP",
       "rank": 1,
       "metricKey": "MetricDebuffBlockChance",
-      "value": 7,
-      "unit": "%"
+      "unit": "%",
+      "value": 8
     },
     {
       "skillId": "FIRSTAID-T1-IMP",
       "rank": 2,
       "metricKey": "MetricDebuffBlockChance",
-      "value": 9,
-      "unit": "%"
+      "unit": "%",
+      "value": 11,
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "FIRSTAID-T1-IMP",
       "rank": 3,
       "metricKey": "MetricDebuffBlockChance",
-      "value": 11,
-      "unit": "%"
+      "unit": "%",
+      "value": 14,
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "FIRSTAID-T1-IMP",
       "rank": 4,
       "metricKey": "MetricDebuffBlockChance",
-      "value": 13,
-      "unit": "%"
+      "unit": "%",
+      "value": 17,
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "FIRSTAID-T1-IMP",
       "rank": 5,
       "metricKey": "MetricDebuffBlockChance",
-      "value": 15,
-      "unit": "%"
+      "unit": "%",
+      "value": 20
+    },
+    {
+      "skillId": "FIRSTAID-T2-IMP",
+      "rank": 1,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 13
+    },
+    {
+      "skillId": "FIRSTAID-T2-IMP",
+      "rank": 2,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 16,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FIRSTAID-T2-IMP",
+      "rank": 3,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 19,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FIRSTAID-T2-IMP",
+      "rank": 4,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 22,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FIRSTAID-T2-IMP",
+      "rank": 5,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 25
+    },
+    {
+      "skillId": "FIRSTAID-T3-IMP",
+      "rank": 1,
+      "metricKey": "MetricShieldHpRatio",
+      "unit": "%",
+      "value": 20
+    },
+    {
+      "skillId": "FIRSTAID-T3-IMP",
+      "rank": 2,
+      "metricKey": "MetricShieldHpRatio",
+      "unit": "%",
+      "value": 30,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FIRSTAID-T3-IMP",
+      "rank": 3,
+      "metricKey": "MetricShieldHpRatio",
+      "unit": "%",
+      "value": 40,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FIRSTAID-T3-IMP",
+      "rank": 4,
+      "metricKey": "MetricShieldHpRatio",
+      "unit": "%",
+      "value": 50,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FIRSTAID-T3-IMP",
+      "rank": 5,
+      "metricKey": "MetricShieldHpRatio",
+      "unit": "%",
+      "value": 60
     }
   ],
   "iconVariants": {
@@ -1402,6 +1470,10 @@
     },
     "FIRSTAID-ULT": {
       "locked": "assets/skills/FirstAidULTResurrection.png"
+    },
+    "FIRSTAID-P5": {
+      "locked": "assets/skills/Perk4MaxHitPoints.png",
+      "unlocked": "assets/skills/Perk4MaxHitPoints.png"
     }
   }
 }

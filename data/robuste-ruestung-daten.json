@@ -7,10 +7,6 @@
     {
       "id": "STURDYARMOR-P1",
       "nameKey": "SkillSturdyArmorP1Name",
-      "kind": "Passiv",
-      "kindKey": "KindPassive",
-      "tier": "T0",
-      "max": 5,
       "effectKey": "SkillSturdyArmorP1Desc",
       "armorTables": [
         {
@@ -73,15 +69,18 @@
             ]
           ]
         }
-      ]
-    },
-    {
-      "id": "STURDYARMOR-P2",
-      "nameKey": "SkillSturdyArmorP2Name",
+      ],
+      "descriptionKey": "SkillSturdyArmorP1Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 0,
+      "parent": null
+    },
+    {
+      "id": "STURDYARMOR-P2",
+      "nameKey": "SkillSturdyArmorP2Name",
       "effectKey": "SkillSturdyArmorP2Desc",
       "buffDurationSeconds": 4,
       "maxStacks": 10,
@@ -147,15 +146,18 @@
             ]
           ]
         }
-      ]
-    },
-    {
-      "id": "STURDYARMOR-P3",
-      "nameKey": "SkillSturdyArmorP3Name",
+      ],
+      "descriptionKey": "SkillSturdyArmorP2Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 0,
+      "parent": null
+    },
+    {
+      "id": "STURDYARMOR-P3",
+      "nameKey": "SkillSturdyArmorP3Name",
       "effectKey": "SkillSturdyArmorP3Desc",
       "armorTables": [
         {
@@ -218,15 +220,18 @@
             ]
           ]
         }
-      ]
-    },
-    {
-      "id": "STURDYARMOR-P4",
-      "nameKey": "SkillSturdyArmorP4Name",
+      ],
+      "descriptionKey": "SkillSturdyArmorP3Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 10,
+      "parent": null
+    },
+    {
+      "id": "STURDYARMOR-P4",
+      "nameKey": "SkillSturdyArmorP4Name",
       "effectKey": "SkillSturdyArmorP4Desc",
       "requirementKey": "ConditionSturdyArmorMinimum",
       "buffDurationSeconds": 5,
@@ -292,15 +297,18 @@
             ]
           ]
         }
-      ]
-    },
-    {
-      "id": "STURDYARMOR-P5",
-      "nameKey": "SkillSturdyArmorP5Name",
+      ],
+      "descriptionKey": "SkillSturdyArmorP4Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 10,
+      "parent": null
+    },
+    {
+      "id": "STURDYARMOR-P5",
+      "nameKey": "SkillSturdyArmorP5Name",
       "effectKey": "SkillSturdyArmorP5Desc",
       "armorTables": [
         {
@@ -363,15 +371,18 @@
             ]
           ]
         }
-      ]
-    },
-    {
-      "id": "STURDYARMOR-P6",
-      "nameKey": "SkillSturdyArmorP6Name",
+      ],
+      "descriptionKey": "SkillSturdyArmorP5Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
+      "gate": 20,
+      "parent": null
+    },
+    {
+      "id": "STURDYARMOR-P6",
+      "nameKey": "SkillSturdyArmorP6Name",
       "effectKey": "SkillSturdyArmorP6Desc",
       "armorTables": [
         {
@@ -434,15 +445,18 @@
             ]
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillSturdyArmorP6Desc",
+      "kind": "Passiv",
+      "kindKey": "KindPassive",
+      "tier": "T0",
+      "max": 5,
+      "gate": 20,
+      "parent": null
     },
     {
       "id": "STURDYARMOR-T1",
       "nameKey": "SkillSturdyArmorT1Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T1",
-      "max": 1,
       "effectKey": "SkillSturdyArmorT1Desc",
       "baseStaminaCost": 65,
       "baseCooldownSeconds": 50,
@@ -472,15 +486,18 @@
             ]
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillSturdyArmorT1Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T1",
+      "max": 1,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "STURDYARMOR-T1-CD",
       "nameKey": "SkillSturdyArmorT1CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T1",
-      "max": 5,
       "effectKey": "SkillSturdyArmorT1CooldownDesc",
       "metrics": [
         {
@@ -494,15 +511,18 @@
             25
           ]
         }
-      ]
-    },
-    {
-      "id": "STURDYARMOR-T1-STA",
-      "nameKey": "SkillSturdyArmorT1StaminaName",
+      ],
+      "descriptionKey": "SkillSturdyArmorT1CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "STURDYARMOR-T1"
+    },
+    {
+      "id": "STURDYARMOR-T1-STA",
+      "nameKey": "SkillSturdyArmorT1StaminaName",
       "effectKey": "SkillSturdyArmorT1StaminaDesc",
       "metrics": [
         {
@@ -517,15 +537,18 @@
             40
           ]
         }
-      ]
-    },
-    {
-      "id": "STURDYARMOR-T1-IMP",
-      "nameKey": "SkillSturdyArmorT1ImpactName",
+      ],
+      "descriptionKey": "SkillSturdyArmorT1StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
+      "gate": 1,
+      "parent": "STURDYARMOR-T1"
+    },
+    {
+      "id": "STURDYARMOR-T1-IMP",
+      "nameKey": "SkillSturdyArmorT1ImpactName",
       "effectKey": "SkillSturdyArmorT1ImpactDesc",
       "metrics": [
         {
@@ -539,38 +562,47 @@
             20
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillSturdyArmorT1ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T1",
+      "max": 5,
+      "gate": 1,
+      "parent": "STURDYARMOR-T1"
     },
     {
       "id": "STURDYARMOR-T1-WAY-1",
       "nameKey": "SkillSturdyArmorT1Way1Name",
+      "effectKey": "SkillSturdyArmorT1Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillSturdyArmorT1Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillSturdyArmorT1Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "STURDYARMOR-T1"
     },
     {
       "id": "STURDYARMOR-T1-WAY-2",
       "nameKey": "SkillSturdyArmorT1Way2Name",
+      "effectKey": "SkillSturdyArmorT1Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillSturdyArmorT1Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T1",
       "max": 1,
-      "effectKey": "SkillSturdyArmorT1Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "STURDYARMOR-T1"
     },
     {
       "id": "STURDYARMOR-T2",
       "nameKey": "SkillSturdyArmorT2Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T2",
-      "max": 1,
       "effectKey": "SkillSturdyArmorT2Desc",
-      "baseStaminaCost": 75,
-      "baseCooldownSeconds": 100,
+      "baseStaminaCost": 50,
+      "baseCooldownSeconds": 80,
       "debuffDurationReductionPercent": 50,
       "armorTables": [
         {
@@ -597,60 +629,69 @@
             ]
           ]
         }
-      ]
+      ],
+      "refundStaminaIfNoTrigger": true,
+      "descriptionKey": "SkillSturdyArmorT2Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T2",
+      "max": 1,
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "STURDYARMOR-T2-CD",
       "nameKey": "SkillSturdyArmorT2CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T2",
-      "max": 5,
       "effectKey": "SkillSturdyArmorT2CooldownDesc",
       "metrics": [
         {
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            86,
-            74,
-            64,
-            56,
-            50
+            70,
+            60,
+            52,
+            45,
+            40
           ]
         }
-      ]
-    },
-    {
-      "id": "STURDYARMOR-T2-STA",
-      "nameKey": "SkillSturdyArmorT2StaminaName",
+      ],
+      "descriptionKey": "SkillSturdyArmorT2CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "STURDYARMOR-T2"
+    },
+    {
+      "id": "STURDYARMOR-T2-STA",
+      "nameKey": "SkillSturdyArmorT2StaminaName",
       "effectKey": "SkillSturdyArmorT2StaminaDesc",
       "metrics": [
         {
           "metricKey": "MetricStaminaCost",
           "unit": "Ausdauer",
-          "unitKey": "UnitStamina",
           "values": [
-            68,
-            62,
-            57,
-            53,
-            50
+            43,
+            37,
+            32,
+            28,
+            25
           ]
         }
-      ]
-    },
-    {
-      "id": "STURDYARMOR-T2-IMP",
-      "nameKey": "SkillSturdyArmorT2ImpactName",
+      ],
+      "descriptionKey": "SkillSturdyArmorT2StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
+      "gate": 1,
+      "parent": "STURDYARMOR-T2"
+    },
+    {
+      "id": "STURDYARMOR-T2-IMP",
+      "nameKey": "SkillSturdyArmorT2ImpactName",
       "effectKey": "SkillSturdyArmorT2ImpactDesc",
       "metrics": [
         {
@@ -664,38 +705,47 @@
             15
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillSturdyArmorT2ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T2",
+      "max": 5,
+      "gate": 1,
+      "parent": "STURDYARMOR-T2"
     },
     {
       "id": "STURDYARMOR-T2-WAY-1",
       "nameKey": "SkillSturdyArmorT2Way1Name",
+      "effectKey": "SkillSturdyArmorT2Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillSturdyArmorT2Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillSturdyArmorT2Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "STURDYARMOR-T2"
     },
     {
       "id": "STURDYARMOR-T2-WAY-2",
       "nameKey": "SkillSturdyArmorT2Way2Name",
+      "effectKey": "SkillSturdyArmorT2Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillSturdyArmorT2Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T2",
       "max": 1,
-      "effectKey": "SkillSturdyArmorT2Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "STURDYARMOR-T2"
     },
     {
       "id": "STURDYARMOR-T3",
       "nameKey": "SkillSturdyArmorT3Name",
-      "kind": "Aktiv",
-      "kindKey": "KindActive",
-      "tier": "T3",
-      "max": 1,
       "effectKey": "SkillSturdyArmorT3Desc",
       "baseStaminaCost": 85,
-      "baseCooldownSeconds": 150,
+      "baseCooldownSeconds": 120,
       "damageReductionPercent": 10,
       "staminaRegenerationBonusPercent": 100,
       "observedFollowupDurationSeconds": 13,
@@ -725,37 +775,43 @@
             ]
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillSturdyArmorT3Desc",
+      "kind": "Aktiv",
+      "kindKey": "KindActive",
+      "tier": "T3",
+      "max": 1,
+      "gate": 25,
+      "parent": null
     },
     {
       "id": "STURDYARMOR-T3-CD",
       "nameKey": "SkillSturdyArmorT3CooldownName",
-      "kind": "Enhancer",
-      "kindKey": "KindEnhancer",
-      "tier": "T3",
-      "max": 5,
       "effectKey": "SkillSturdyArmorT3CooldownDesc",
       "metrics": [
         {
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            129,
-            111,
-            96,
-            84,
-            75
+            106,
+            91,
+            78,
+            68,
+            60
           ]
         }
-      ]
-    },
-    {
-      "id": "STURDYARMOR-T3-STA",
-      "nameKey": "SkillSturdyArmorT3StaminaName",
+      ],
+      "descriptionKey": "SkillSturdyArmorT3CooldownDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "STURDYARMOR-T3"
+    },
+    {
+      "id": "STURDYARMOR-T3-STA",
+      "nameKey": "SkillSturdyArmorT3StaminaName",
       "effectKey": "SkillSturdyArmorT3StaminaDesc",
       "metrics": [
         {
@@ -770,15 +826,18 @@
             60
           ]
         }
-      ]
-    },
-    {
-      "id": "STURDYARMOR-T3-IMP",
-      "nameKey": "SkillSturdyArmorT3ImpactName",
+      ],
+      "descriptionKey": "SkillSturdyArmorT3StaminaDesc",
       "kind": "Enhancer",
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
+      "gate": 1,
+      "parent": "STURDYARMOR-T3"
+    },
+    {
+      "id": "STURDYARMOR-T3-IMP",
+      "nameKey": "SkillSturdyArmorT3ImpactName",
       "effectKey": "SkillSturdyArmorT3ImpactDesc",
       "metrics": [
         {
@@ -792,35 +851,44 @@
             30
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillSturdyArmorT3ImpactDesc",
+      "kind": "Enhancer",
+      "kindKey": "KindEnhancer",
+      "tier": "T3",
+      "max": 5,
+      "gate": 1,
+      "parent": "STURDYARMOR-T3"
     },
     {
       "id": "STURDYARMOR-T3-WAY-1",
       "nameKey": "SkillSturdyArmorT3Way1Name",
+      "effectKey": "SkillSturdyArmorT3Way1Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillSturdyArmorT3Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillSturdyArmorT3Way1Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "STURDYARMOR-T3"
     },
     {
       "id": "STURDYARMOR-T3-WAY-2",
       "nameKey": "SkillSturdyArmorT3Way2Name",
+      "effectKey": "SkillSturdyArmorT3Way2Desc",
+      "requiredSkillPoints": 11,
+      "descriptionKey": "SkillSturdyArmorT3Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
       "tier": "T3",
       "max": 1,
-      "effectKey": "SkillSturdyArmorT3Way2Desc",
-      "requiredSkillPoints": 11
+      "gate": 0,
+      "parent": "STURDYARMOR-T3"
     },
     {
       "id": "STURDYARMOR-ULT",
       "nameKey": "SkillSturdyArmorUltName",
-      "kind": "Ultimate",
-      "kindKey": "KindUltimate",
-      "tier": "ULT",
-      "max": 5,
       "effectKey": "SkillSturdyArmorUltDesc",
       "requirementKey": "ConditionFullSturdyArmor",
       "minimumArmorPieces": 7,
@@ -859,7 +927,14 @@
             20
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillSturdyArmorUltDesc",
+      "kind": "Ultimate",
+      "kindKey": "KindUltimate",
+      "tier": "ULT",
+      "max": 5,
+      "gate": 45,
+      "parent": null
     }
   ],
   "levels": [
@@ -2505,81 +2580,6 @@
       "unit": "s"
     },
     {
-      "skillId": "STURDYARMOR-T2-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 86,
-      "unit": "s"
-    },
-    {
-      "skillId": "STURDYARMOR-T2-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 74,
-      "unit": "s"
-    },
-    {
-      "skillId": "STURDYARMOR-T2-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 64,
-      "unit": "s"
-    },
-    {
-      "skillId": "STURDYARMOR-T2-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 56,
-      "unit": "s"
-    },
-    {
-      "skillId": "STURDYARMOR-T2-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 50,
-      "unit": "s"
-    },
-    {
-      "skillId": "STURDYARMOR-T2-STA",
-      "rank": 1,
-      "metricKey": "MetricStaminaCost",
-      "value": 68,
-      "unit": "Ausdauer",
-      "unitKey": "UnitStamina"
-    },
-    {
-      "skillId": "STURDYARMOR-T2-STA",
-      "rank": 2,
-      "metricKey": "MetricStaminaCost",
-      "value": 62,
-      "unit": "Ausdauer",
-      "unitKey": "UnitStamina"
-    },
-    {
-      "skillId": "STURDYARMOR-T2-STA",
-      "rank": 3,
-      "metricKey": "MetricStaminaCost",
-      "value": 57,
-      "unit": "Ausdauer",
-      "unitKey": "UnitStamina"
-    },
-    {
-      "skillId": "STURDYARMOR-T2-STA",
-      "rank": 4,
-      "metricKey": "MetricStaminaCost",
-      "value": 53,
-      "unit": "Ausdauer",
-      "unitKey": "UnitStamina"
-    },
-    {
-      "skillId": "STURDYARMOR-T2-STA",
-      "rank": 5,
-      "metricKey": "MetricStaminaCost",
-      "value": 50,
-      "unit": "Ausdauer",
-      "unitKey": "UnitStamina"
-    },
-    {
       "skillId": "STURDYARMOR-T2-IMP",
       "rank": 1,
       "metricKey": "MetricTooltipEffectDuration",
@@ -2612,41 +2612,6 @@
       "rank": 5,
       "metricKey": "MetricTooltipEffectDuration",
       "value": 15,
-      "unit": "s"
-    },
-    {
-      "skillId": "STURDYARMOR-T3-CD",
-      "rank": 1,
-      "metricKey": "MetricCooldown",
-      "value": 129,
-      "unit": "s"
-    },
-    {
-      "skillId": "STURDYARMOR-T3-CD",
-      "rank": 2,
-      "metricKey": "MetricCooldown",
-      "value": 111,
-      "unit": "s"
-    },
-    {
-      "skillId": "STURDYARMOR-T3-CD",
-      "rank": 3,
-      "metricKey": "MetricCooldown",
-      "value": 96,
-      "unit": "s"
-    },
-    {
-      "skillId": "STURDYARMOR-T3-CD",
-      "rank": 4,
-      "metricKey": "MetricCooldown",
-      "value": 84,
-      "unit": "s"
-    },
-    {
-      "skillId": "STURDYARMOR-T3-CD",
-      "rank": 5,
-      "metricKey": "MetricCooldown",
-      "value": 75,
       "unit": "s"
     },
     {
@@ -2833,6 +2798,125 @@
       "metricKey": "EffectDuration",
       "value": 20,
       "unit": "s"
+    },
+    {
+      "skillId": "STURDYARMOR-T2-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 70
+    },
+    {
+      "skillId": "STURDYARMOR-T2-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "STURDYARMOR-T2-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 52,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "STURDYARMOR-T2-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 45,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "STURDYARMOR-T2-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 40
+    },
+    {
+      "skillId": "STURDYARMOR-T3-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 106
+    },
+    {
+      "skillId": "STURDYARMOR-T3-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 91,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "STURDYARMOR-T3-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 78,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "STURDYARMOR-T3-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 68,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "STURDYARMOR-T3-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60
+    },
+    {
+      "skillId": "STURDYARMOR-T2-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "unit": "Ausdauer",
+      "value": 43,
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "STURDYARMOR-T2-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "unit": "Ausdauer",
+      "value": 37,
+      "noteKey": "NoteEstimatedPatchRank",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "STURDYARMOR-T2-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "unit": "Ausdauer",
+      "value": 32,
+      "noteKey": "NoteEstimatedPatchRank",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "STURDYARMOR-T2-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "unit": "Ausdauer",
+      "value": 28,
+      "noteKey": "NoteEstimatedPatchRank",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "STURDYARMOR-T2-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "unit": "Ausdauer",
+      "value": 25,
+      "unitKey": "UnitStamina"
     }
   ],
   "iconVariants": {

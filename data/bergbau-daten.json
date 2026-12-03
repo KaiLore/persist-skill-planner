@@ -11,26 +11,11 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 10,
-      "unlockDisplayed": null,
+      "unlockDisplayed": 0,
       "requirementKey": "ConditionPickaxe",
-      "metrics": [
-        {
-          "metricKey": "MetricExtraLootChance",
-          "unit": "%",
-          "values": [
-            3,
-            6,
-            9,
-            12,
-            15,
-            20,
-            25,
-            30,
-            35,
-            40
-          ]
-        }
-      ]
+      "descriptionKey": "SkillMiningP1Desc",
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "MINING-P2",
@@ -39,21 +24,11 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "unlockDisplayed": null,
+      "unlockDisplayed": 0,
       "requirementKey": "ConditionPickaxe",
-      "metrics": [
-        {
-          "metricKey": "MetricGatherSpeed",
-          "unit": "%",
-          "values": [
-            5,
-            10,
-            15,
-            20,
-            25
-          ]
-        }
-      ]
+      "descriptionKey": "SkillMiningP2Desc",
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "MINING-P3",
@@ -62,21 +37,22 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "unlockDisplayed": 16,
-      "requirementKey": "ConditionPickaxe",
       "metrics": [
         {
-          "metricKey": "MetricDurabilityLoss",
+          "metricKey": "MetricSkillStaminaReduction",
           "unit": "%",
           "values": [
-            -5,
-            -10,
-            -15,
-            -20,
-            -25
+            1.0,
+            2.5,
+            4.0,
+            5.5,
+            7.0
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillMiningP3Desc",
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "MINING-P4",
@@ -85,21 +61,11 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "unlockDisplayed": 16,
+      "unlockDisplayed": 10,
       "requirementKey": "ConditionCrouching",
-      "metrics": [
-        {
-          "metricKey": "MetricAccuracy",
-          "unit": "%",
-          "values": [
-            2,
-            4,
-            6,
-            8,
-            10
-          ]
-        }
-      ]
+      "descriptionKey": "SkillMiningP4Desc",
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "MINING-P5",
@@ -108,22 +74,12 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "unlockDisplayed": 31,
+      "unlockDisplayed": 20,
       "requirementKey": "ConditionEvasionTriggered",
-      "metrics": [
-        {
-          "metricKey": "MetricSprintStaminaCost",
-          "unit": "%",
-          "values": [
-            -20,
-            -40,
-            -60,
-            -80,
-            -100
-          ]
-        }
-      ],
-      "durationSeconds": 3
+      "durationSeconds": 3,
+      "descriptionKey": "SkillMiningP5Desc",
+      "gate": 20,
+      "parent": null
     },
     {
       "id": "MINING-T1",
@@ -148,7 +104,9 @@
       "descriptionKey": "SkillMiningT1Desc",
       "baseActiveWeaponDpsPercent": 150,
       "rangeMeters": 3.5,
-      "attackConeDegrees": 90
+      "attackConeDegrees": 90,
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "MINING-T1-CD",
@@ -158,19 +116,8 @@
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
-      "metrics": [
-        {
-          "metricKey": "MetricCooldown",
-          "unit": "s",
-          "values": [
-            43,
-            37,
-            32,
-            28,
-            25
-          ]
-        }
-      ]
+      "descriptionKey": "SkillMiningT1CooldownDesc",
+      "gate": 1
     },
     {
       "id": "MINING-T1-STA",
@@ -180,20 +127,8 @@
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
-      "metrics": [
-        {
-          "metricKey": "MetricStaminaCost",
-          "unit": "Ausdauer",
-          "unitKey": "UnitStamina",
-          "values": [
-            58,
-            52,
-            47,
-            43,
-            40
-          ]
-        }
-      ]
+      "descriptionKey": "SkillMiningT1StaminaDesc",
+      "gate": 1
     },
     {
       "id": "MINING-T1-IMP",
@@ -203,19 +138,8 @@
       "kindKey": "KindEnhancer",
       "tier": "T1",
       "max": 5,
-      "metrics": [
-        {
-          "metricKey": "MetricActiveWeaponDps",
-          "unit": "%",
-          "values": [
-            180,
-            210,
-            240,
-            270,
-            300
-          ]
-        }
-      ]
+      "descriptionKey": "SkillMiningT1ImpactDesc",
+      "gate": 1
     },
     {
       "id": "MINING-T1-WAY-BERSERKER",
@@ -228,7 +152,9 @@
       "requiredSkillPoints": 11,
       "wayOrder": 1,
       "effectKey": "SkillMiningT1WayBERSERKERDesc",
-      "additionalActiveWeaponDpsPercent": 100
+      "additionalActiveWeaponDpsPercent": 100,
+      "descriptionKey": "SkillMiningT1WayBERSERKERDesc",
+      "gate": 0
     },
     {
       "id": "MINING-T1-WAY-GHOST",
@@ -242,7 +168,9 @@
       "durationSeconds": 3,
       "evasionBonusPercent": 30,
       "effectKey": "SkillMiningT1WayGHOSTDesc",
-      "wayOrder": 2
+      "wayOrder": 2,
+      "descriptionKey": "SkillMiningT1WayGHOSTDesc",
+      "gate": 0
     },
     {
       "id": "MINING-T2",
@@ -251,12 +179,16 @@
       "kindKey": "KindActive",
       "tier": "T2",
       "max": 1,
-      "unlockDisplayed": 16,
+      "unlockDisplayed": 10,
       "baseStaminaCost": 75,
-      "baseCooldownSeconds": 100,
+      "baseCooldownSeconds": 80,
       "healingBasisKey": "TargetMissingHp",
-      "baseHealingPercent": 25,
-      "effectKey": "SkillMiningT2Desc"
+      "baseHealingPercent": 20,
+      "effectKey": "SkillMiningT2Desc",
+      "requirementKey": "ConditionPhysicalDebuff",
+      "descriptionKey": "SkillMiningT2Desc",
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "MINING-T2-CD",
@@ -271,14 +203,16 @@
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            86,
-            74,
-            64,
-            56,
-            50
+            70,
+            60,
+            52,
+            45,
+            40
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillMiningT2CooldownDesc",
+      "gate": 1
     },
     {
       "id": "MINING-T2-STA",
@@ -288,20 +222,8 @@
       "kindKey": "KindEnhancer",
       "tier": "T2",
       "max": 5,
-      "metrics": [
-        {
-          "metricKey": "MetricStaminaCost",
-          "unit": "Ausdauer",
-          "unitKey": "UnitStamina",
-          "values": [
-            68,
-            62,
-            57,
-            53,
-            50
-          ]
-        }
-      ]
+      "descriptionKey": "SkillMiningT2StaminaDesc",
+      "gate": 1
     },
     {
       "id": "MINING-T2-IMP",
@@ -316,14 +238,16 @@
           "metricKey": "MetricMissingHpHealing",
           "unit": "%",
           "values": [
-            30,
-            35,
-            40,
-            45,
-            50
+            28,
+            36,
+            44,
+            52,
+            60
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillMiningT2ImpactDesc",
+      "gate": 1
     },
     {
       "id": "MINING-T2-WAY-PHYSICIAN",
@@ -336,7 +260,9 @@
       "requiredSkillPoints": 11,
       "wayOrder": 1,
       "effectKey": "SkillMiningT2WayPHYSICIANDesc",
-      "radiusMeters": 20
+      "radiusMeters": 20,
+      "descriptionKey": "SkillMiningT2WayPHYSICIANDesc",
+      "gate": 0
     },
     {
       "id": "MINING-T2-WAY-NURTURER",
@@ -349,7 +275,9 @@
       "requiredSkillPoints": 11,
       "effectKey": "SkillMiningT2WayNURTURERDesc",
       "radiusMeters": 20,
-      "wayOrder": 2
+      "wayOrder": 2,
+      "descriptionKey": "SkillMiningT2WayNURTURERDesc",
+      "gate": 0
     },
     {
       "id": "MINING-T3",
@@ -358,13 +286,16 @@
       "kindKey": "KindActive",
       "tier": "T3",
       "max": 1,
-      "unlockDisplayed": 31,
+      "unlockDisplayed": 25,
       "baseStaminaCost": 85,
-      "baseCooldownSeconds": 150,
+      "baseCooldownSeconds": 120,
       "buffDurationSeconds": 7,
       "meleeDamageBonusPercent": 50,
       "bleedingDurationSeconds": 20,
-      "effectKey": "SkillMiningT3Desc"
+      "effectKey": "SkillMiningT3Desc",
+      "descriptionKey": "SkillMiningT3Desc",
+      "gate": 25,
+      "parent": null
     },
     {
       "id": "MINING-T3-CD",
@@ -379,14 +310,16 @@
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            129,
-            111,
-            96,
-            84,
-            75
+            106,
+            91,
+            78,
+            68,
+            60
           ]
         }
-      ]
+      ],
+      "descriptionKey": "SkillMiningT3CooldownDesc",
+      "gate": 1
     },
     {
       "id": "MINING-T3-STA",
@@ -396,20 +329,8 @@
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
-      "metrics": [
-        {
-          "metricKey": "MetricStaminaCost",
-          "unit": "Ausdauer",
-          "unitKey": "UnitStamina",
-          "values": [
-            78,
-            72,
-            67,
-            63,
-            60
-          ]
-        }
-      ]
+      "descriptionKey": "SkillMiningT3StaminaDesc",
+      "gate": 1
     },
     {
       "id": "MINING-T3-IMP",
@@ -419,19 +340,8 @@
       "kindKey": "KindEnhancer",
       "tier": "T3",
       "max": 5,
-      "metrics": [
-        {
-          "metricKey": "EffectDuration",
-          "unit": "s",
-          "values": [
-            8,
-            9,
-            10,
-            11,
-            12
-          ]
-        }
-      ]
+      "descriptionKey": "SkillMiningT3ImpactDesc",
+      "gate": 1
     },
     {
       "id": "MINING-T3-WAY-BERSERKER",
@@ -444,7 +354,9 @@
       "wayOrder": 1,
       "requiredSkillPoints": 11,
       "effectKey": "SkillMiningT3WayBERSERKERDesc",
-      "additionalDamageBonusPercent": 20
+      "additionalDamageBonusPercent": 20,
+      "descriptionKey": "SkillMiningT3WayBERSERKERDesc",
+      "gate": 0
     },
     {
       "id": "MINING-T3-WAY-ASSASSIN",
@@ -457,7 +369,9 @@
       "wayOrder": 2,
       "requiredSkillPoints": 11,
       "effectKey": "SkillMiningT3WayASSASSINDesc",
-      "criticalDamageBonusPercent": 75
+      "criticalDamageBonusPercent": 75,
+      "descriptionKey": "SkillMiningT3WayASSASSINDesc",
+      "gate": 0
     },
     {
       "id": "MINING-ULT",
@@ -466,44 +380,11 @@
       "kindKey": "KindUltimate",
       "tier": "ULT",
       "max": 5,
-      "unlockDisplayed": 46,
-      "metrics": [
-        {
-          "metricKey": "MetricStaminaCost",
-          "unit": "Ausdauer",
-          "unitKey": "UnitStamina",
-          "values": [
-            115,
-            105,
-            95,
-            85,
-            75
-          ]
-        },
-        {
-          "metricKey": "MetricCooldown",
-          "unit": "s",
-          "values": [
-            240,
-            210,
-            180,
-            150,
-            120
-          ]
-        },
-        {
-          "metricKey": "EffectDuration",
-          "unit": "s",
-          "values": [
-            5,
-            6,
-            7,
-            8,
-            9
-          ]
-        }
-      ],
-      "effectKey": "SkillMiningUltDesc"
+      "unlockDisplayed": 45,
+      "effectKey": "SkillMiningUltDesc",
+      "descriptionKey": "SkillMiningUltDesc",
+      "gate": 45,
+      "parent": null
     }
   ],
   "observedBuild": {
@@ -521,5 +402,1169 @@
       0,
       0
     ]
-  }
+  },
+  "levels": [
+    {
+      "skillId": "MINING-P1",
+      "rank": 1,
+      "metricKey": "MetricExtraLootChance",
+      "value": 3,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P1",
+      "rank": 2,
+      "metricKey": "MetricExtraLootChance",
+      "value": 6,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P1",
+      "rank": 3,
+      "metricKey": "MetricExtraLootChance",
+      "value": 9,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P1",
+      "rank": 4,
+      "metricKey": "MetricExtraLootChance",
+      "value": 12,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P1",
+      "rank": 5,
+      "metricKey": "MetricExtraLootChance",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P1",
+      "rank": 6,
+      "metricKey": "MetricExtraLootChance",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P1",
+      "rank": 7,
+      "metricKey": "MetricExtraLootChance",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P1",
+      "rank": 8,
+      "metricKey": "MetricExtraLootChance",
+      "value": 30,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P1",
+      "rank": 9,
+      "metricKey": "MetricExtraLootChance",
+      "value": 35,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P1",
+      "rank": 10,
+      "metricKey": "MetricExtraLootChance",
+      "value": 40,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P2",
+      "rank": 1,
+      "metricKey": "MetricGatherSpeed",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P2",
+      "rank": 2,
+      "metricKey": "MetricGatherSpeed",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P2",
+      "rank": 3,
+      "metricKey": "MetricGatherSpeed",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P2",
+      "rank": 4,
+      "metricKey": "MetricGatherSpeed",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P2",
+      "rank": 5,
+      "metricKey": "MetricGatherSpeed",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P4",
+      "rank": 1,
+      "metricKey": "MetricAccuracy",
+      "value": 2,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P4",
+      "rank": 2,
+      "metricKey": "MetricAccuracy",
+      "value": 4,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P4",
+      "rank": 3,
+      "metricKey": "MetricAccuracy",
+      "value": 6,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P4",
+      "rank": 4,
+      "metricKey": "MetricAccuracy",
+      "value": 8,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P4",
+      "rank": 5,
+      "metricKey": "MetricAccuracy",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P5",
+      "rank": 1,
+      "metricKey": "MetricSprintStaminaCost",
+      "value": -20,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P5",
+      "rank": 2,
+      "metricKey": "MetricSprintStaminaCost",
+      "value": -40,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P5",
+      "rank": 3,
+      "metricKey": "MetricSprintStaminaCost",
+      "value": -60,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P5",
+      "rank": 4,
+      "metricKey": "MetricSprintStaminaCost",
+      "value": -80,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-P5",
+      "rank": 5,
+      "metricKey": "MetricSprintStaminaCost",
+      "value": -100,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-T1-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "value": 43,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-T1-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "value": 37,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-T1-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "value": 32,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-T1-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "value": 28,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-T1-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "value": 25,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-T1-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 58,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-T1-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 52,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-T1-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 47,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-T1-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 43,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-T1-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 40,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-T1-IMP",
+      "rank": 1,
+      "metricKey": "MetricActiveWeaponDps",
+      "value": 180,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-T1-IMP",
+      "rank": 2,
+      "metricKey": "MetricActiveWeaponDps",
+      "value": 210,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-T1-IMP",
+      "rank": 3,
+      "metricKey": "MetricActiveWeaponDps",
+      "value": 240,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-T1-IMP",
+      "rank": 4,
+      "metricKey": "MetricActiveWeaponDps",
+      "value": 270,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-T1-IMP",
+      "rank": 5,
+      "metricKey": "MetricActiveWeaponDps",
+      "value": 300,
+      "unit": "%"
+    },
+    {
+      "skillId": "MINING-T2-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 68,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-T2-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 62,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-T2-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 57,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-T2-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 53,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-T2-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 50,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-T3-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 78,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-T3-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 72,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-T3-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 67,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-T3-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 63,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-T3-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 60,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-T3-IMP",
+      "rank": 1,
+      "metricKey": "EffectDuration",
+      "value": 8,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-T3-IMP",
+      "rank": 2,
+      "metricKey": "EffectDuration",
+      "value": 9,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-T3-IMP",
+      "rank": 3,
+      "metricKey": "EffectDuration",
+      "value": 10,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-T3-IMP",
+      "rank": 4,
+      "metricKey": "EffectDuration",
+      "value": 11,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-T3-IMP",
+      "rank": 5,
+      "metricKey": "EffectDuration",
+      "value": 12,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-ULT",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 115,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-ULT",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 105,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-ULT",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 95,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-ULT",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 85,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-ULT",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 75,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "MINING-ULT",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "value": 240,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-ULT",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "value": 210,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-ULT",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "value": 180,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-ULT",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "value": 150,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-ULT",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "value": 120,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-ULT",
+      "rank": 1,
+      "metricKey": "EffectDuration",
+      "value": 5,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-ULT",
+      "rank": 2,
+      "metricKey": "EffectDuration",
+      "value": 6,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-ULT",
+      "rank": 3,
+      "metricKey": "EffectDuration",
+      "value": 7,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-ULT",
+      "rank": 4,
+      "metricKey": "EffectDuration",
+      "value": 8,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-ULT",
+      "rank": 5,
+      "metricKey": "EffectDuration",
+      "value": 9,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 1,
+      "metricKey": "MetricExtraLootChance",
+      "value": 3,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 2,
+      "metricKey": "MetricExtraLootChance",
+      "value": 6,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 3,
+      "metricKey": "MetricExtraLootChance",
+      "value": 9,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 4,
+      "metricKey": "MetricExtraLootChance",
+      "value": 12,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 5,
+      "metricKey": "MetricExtraLootChance",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 6,
+      "metricKey": "MetricExtraLootChance",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 7,
+      "metricKey": "MetricExtraLootChance",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 8,
+      "metricKey": "MetricExtraLootChance",
+      "value": 30,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 9,
+      "metricKey": "MetricExtraLootChance",
+      "value": 35,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 10,
+      "metricKey": "MetricExtraLootChance",
+      "value": 40,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P2",
+      "rank": 1,
+      "metricKey": "MetricGatherSpeed",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P2",
+      "rank": 2,
+      "metricKey": "MetricGatherSpeed",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P2",
+      "rank": 3,
+      "metricKey": "MetricGatherSpeed",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P2",
+      "rank": 4,
+      "metricKey": "MetricGatherSpeed",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P2",
+      "rank": 5,
+      "metricKey": "MetricGatherSpeed",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 1,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 2,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -10,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 3,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 4,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 5,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 1,
+      "metricKey": "MetricSwimSpeed",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 2,
+      "metricKey": "MetricSwimSpeed",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 3,
+      "metricKey": "MetricSwimSpeed",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 4,
+      "metricKey": "MetricSwimSpeed",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 5,
+      "metricKey": "MetricSwimSpeed",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 1,
+      "metricKey": "MetricDiveDuration",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 2,
+      "metricKey": "MetricDiveDuration",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 3,
+      "metricKey": "MetricDiveDuration",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 4,
+      "metricKey": "MetricDiveDuration",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 5,
+      "metricKey": "MetricDiveDuration",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 1,
+      "metricKey": "MetricStaminaRegen",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 2,
+      "metricKey": "MetricStaminaRegen",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 3,
+      "metricKey": "MetricStaminaRegen",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 4,
+      "metricKey": "MetricStaminaRegen",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 5,
+      "metricKey": "MetricStaminaRegen",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-T1-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "value": 43,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "value": 37,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "value": 32,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "value": 28,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "value": 25,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 58,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T1-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 52,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T1-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 47,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T1-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 43,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T1-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 40,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T2-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "value": 86,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "value": 74,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "value": 64,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "value": 56,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "value": 50,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 68,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T2-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 62,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T2-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 57,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T2-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 53,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T2-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 50,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 1,
+      "metricKey": "MetricTraumatizedDuration",
+      "value": 2,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 2,
+      "metricKey": "MetricTraumatizedDuration",
+      "value": 2,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 3,
+      "metricKey": "MetricTraumatizedDuration",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 4,
+      "metricKey": "MetricTraumatizedDuration",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 5,
+      "metricKey": "MetricTraumatizedDuration",
+      "value": 4,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 1,
+      "metricKey": "MetricDazed",
+      "value": 1,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 2,
+      "metricKey": "MetricDazed",
+      "value": 2,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 3,
+      "metricKey": "MetricDazed",
+      "value": 2,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 4,
+      "metricKey": "MetricDazed",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 5,
+      "metricKey": "MetricDazed",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-IMP",
+      "rank": 1,
+      "metricKey": "EffectDuration",
+      "value": 12,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-IMP",
+      "rank": 2,
+      "metricKey": "EffectDuration",
+      "value": 14,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-IMP",
+      "rank": 3,
+      "metricKey": "EffectDuration",
+      "value": 16,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-IMP",
+      "rank": 4,
+      "metricKey": "EffectDuration",
+      "value": 18,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-IMP",
+      "rank": 5,
+      "metricKey": "EffectDuration",
+      "value": 20,
+      "unit": "s"
+    },
+    {
+      "skillId": "MINING-T2-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 70
+    },
+    {
+      "skillId": "MINING-T2-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MINING-T2-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 52,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MINING-T2-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 45,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MINING-T2-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 40
+    },
+    {
+      "skillId": "MINING-T3-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 106
+    },
+    {
+      "skillId": "MINING-T3-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 91,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MINING-T3-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 78,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MINING-T3-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 68,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MINING-T3-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60
+    },
+    {
+      "skillId": "MINING-P3",
+      "rank": 1,
+      "metricKey": "MetricSkillStaminaReduction",
+      "unit": "%",
+      "value": 1.0
+    },
+    {
+      "skillId": "MINING-P3",
+      "rank": 2,
+      "metricKey": "MetricSkillStaminaReduction",
+      "unit": "%",
+      "value": 2.5,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MINING-P3",
+      "rank": 3,
+      "metricKey": "MetricSkillStaminaReduction",
+      "unit": "%",
+      "value": 4.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MINING-P3",
+      "rank": 4,
+      "metricKey": "MetricSkillStaminaReduction",
+      "unit": "%",
+      "value": 5.5,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MINING-P3",
+      "rank": 5,
+      "metricKey": "MetricSkillStaminaReduction",
+      "unit": "%",
+      "value": 7.0
+    },
+    {
+      "skillId": "MINING-T2-IMP",
+      "rank": 1,
+      "metricKey": "MetricMissingHpHealing",
+      "unit": "%",
+      "value": 28
+    },
+    {
+      "skillId": "MINING-T2-IMP",
+      "rank": 2,
+      "metricKey": "MetricMissingHpHealing",
+      "unit": "%",
+      "value": 36,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MINING-T2-IMP",
+      "rank": 3,
+      "metricKey": "MetricMissingHpHealing",
+      "unit": "%",
+      "value": 44,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MINING-T2-IMP",
+      "rank": 4,
+      "metricKey": "MetricMissingHpHealing",
+      "unit": "%",
+      "value": 52,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MINING-T2-IMP",
+      "rank": 5,
+      "metricKey": "MetricMissingHpHealing",
+      "unit": "%",
+      "value": 60
+    }
+  ]
 }

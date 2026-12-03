@@ -5,7 +5,7 @@ function encodeBuildLink(build){
  const data=[1,build.characterLevel,!!build.levelLocked,build.armorPieces||7,build.iconMode||'rank',trees,D.perks.filter(p=>build.perks?.[p.id]>0).map(p=>[p.id,build.perks[p.id]])];
  return btoa(JSON.stringify(data)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
 }
-function decodeBuildLink(encoded){
+function decodeBuildLink(encoded,onAdjusted=()=>{}){
  const reject=()=>{throw Error('ErrBuildLink');};
  if(typeof encoded!=='string'||encoded.length>32768||!encoded.length||!/^[A-Za-z0-9_-]+$/.test(encoded))reject();
  let data;try{data=JSON.parse(atob(encoded.replace(/-/g,'+').replace(/_/g,'/')));}catch{reject();}
@@ -18,13 +18,13 @@ function decodeBuildLink(encoded){
   for(const point of row[2]){if(!Array.isArray(point)||point.length!==2||typeof point[0]!=='string')reject();const id=tree.id+'-'+point[0];if(!tree.nodes.some(n=>n.id===id)||seenNodes.has(id))reject();seenNodes.add(id);next.points[tree.id][id]=point[1];}
  }
  for(const row of data[6]){if(!Array.isArray(row)||row.length!==2||!D.perks.some(p=>p.id===row[0])||seenPerks.has(row[0]))reject();seenPerks.add(row[0]);next.perks[row[0]]=row[1];}
- return E.parse(next);
+ const parsed=E.parse(next);if(E.adjustedRanks(next).length)onAdjusted();return parsed;
 }
 function buildShareURL(){const loc=globalThis.location,url=new URL(loc&&/^https?:$/.test(loc.protocol)?loc.origin+loc.pathname:'https://persistplanner.com/');url.hash='build='+encodeBuildLink(state);return url.href;}
 function syncBuildURL(){if(!globalThis.location||!globalThis.history||!/^https?:$/.test(location.protocol))return;try{const next=buildShareURL();if(location.href!==next)history.replaceState(null,'',next);}catch{}$('shareurl').hidden=true;}
 function loadSharedBuild(renderNow=false){
  const hash=globalThis.location?.hash||'';if(!hash.startsWith('#build='))return;
- try{const next=decodeBuildLink(hash.slice(7));state=next;current=D.trees.find(t=>Object.values(next.points[t.id]||{}).some(n=>n>0)||next.caps[t.id]>10)?.id||D.trees[0].id;selected='';feedbackMessage={key:'MsgBuildLinkLoaded',params:{}};remember();}
+ try{let adjusted=false;const next=decodeBuildLink(hash.slice(7),()=>adjusted=true);state=next;current=D.trees.find(t=>Object.values(next.points[t.id]||{}).some(n=>n>0)||next.caps[t.id]>10)?.id||D.trees[0].id;selected='';feedbackMessage={key:adjusted?'MsgBuildAdjusted':'MsgBuildLinkLoaded',params:{}};remember();}
  catch{feedbackMessage={key:'MsgBuildLinkRejected',params:{}};}
  if(renderNow){hideTip();render();}
 }

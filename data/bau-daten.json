@@ -11,22 +11,13 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 10,
-      "unlockDisplayed": null,
+      "unlockDisplayed": 0,
       "requirementKey": "ConditionShovel",
       "metricKey": "MetricExtraLootIncrease",
       "unit": "%",
-      "values": [
-        3,
-        6,
-        9,
-        12,
-        15,
-        20,
-        25,
-        30,
-        35,
-        40
-      ]
+      "descriptionKey": "SkillConstructionP1Desc",
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "CONSTR-P2",
@@ -35,17 +26,13 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "unlockDisplayed": null,
+      "unlockDisplayed": 0,
       "requirementKey": "ConditionShovel",
       "metricKey": "MetricGatherSpeedIncrease",
       "unit": "%",
-      "values": [
-        5,
-        10,
-        15,
-        20,
-        25
-      ]
+      "descriptionKey": "SkillConstructionP2Desc",
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "CONSTR-P3",
@@ -54,17 +41,22 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "unlockDisplayed": 16,
-      "requirementKey": "ConditionShovel",
-      "metricKey": "MetricDurabilityLossReduction",
-      "unit": "%",
-      "values": [
-        -5,
-        -10,
-        -15,
-        -20,
-        -25
-      ]
+      "metrics": [
+        {
+          "metricKey": "MetricDamageReductionRating",
+          "unit": "%",
+          "values": [
+            3.0,
+            7.25,
+            11.5,
+            15.75,
+            20.0
+          ]
+        }
+      ],
+      "descriptionKey": "SkillConstructionP3Desc",
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "CONSTR-P4",
@@ -73,23 +65,11 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "unlockDisplayed": 16,
+      "unlockDisplayed": 10,
       "requirementKey": "ConditionDoubleTap",
       "descriptionKey": "SkillConstructionP4Desc",
-      "staminaCosts": [
-        30,
-        25,
-        20,
-        15,
-        10
-      ],
-      "cooldownSeconds": [
-        17,
-        14,
-        11,
-        8,
-        5
-      ]
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "CONSTR-P5",
@@ -98,17 +78,13 @@
       "kindKey": "KindPassive",
       "tier": "T0",
       "max": 5,
-      "unlockDisplayed": 31,
+      "unlockDisplayed": 20,
       "requirementKey": "ConditionStandingStill",
       "metricKey": "MetricDamageReductionRating",
       "unit": "%",
-      "values": [
-        4,
-        8,
-        12,
-        16,
-        20
-      ]
+      "descriptionKey": "SkillConstructionP5Desc",
+      "gate": 20,
+      "parent": null
     },
     {
       "id": "CONSTR-T1",
@@ -129,7 +105,10 @@
         "cooldown": 4,
         "stamina": 5,
         "impact": 0
-      }
+      },
+      "descriptionKey": "SkillConstructionT1Desc",
+      "gate": 0,
+      "parent": null
     },
     {
       "id": "CONSTR-T1-CD",
@@ -141,13 +120,8 @@
       "max": 5,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "values": [
-        43,
-        37,
-        32,
-        28,
-        25
-      ]
+      "descriptionKey": "SkillConstructionT1CooldownDesc",
+      "gate": 1
     },
     {
       "id": "CONSTR-T1-STA",
@@ -160,13 +134,8 @@
       "metricKey": "MetricStaminaCost",
       "unit": "Ausdauer",
       "unitKey": "UnitStamina",
-      "values": [
-        58,
-        52,
-        47,
-        43,
-        40
-      ]
+      "descriptionKey": "SkillConstructionT1StaminaDesc",
+      "gate": 1
     },
     {
       "id": "CONSTR-T1-IMP",
@@ -178,13 +147,8 @@
       "max": 5,
       "metricKey": "EffectDamageBonus",
       "unit": "%",
-      "values": [
-        34,
-        38,
-        42,
-        46,
-        50
-      ]
+      "descriptionKey": "SkillConstructionT1ImpactDesc",
+      "gate": 1
     },
     {
       "id": "CONSTR-T1-WAY-BASTION",
@@ -196,7 +160,9 @@
       "max": 1,
       "requiredSkillPoints": 11,
       "effectKey": "SkillConstructionT1WayBASTIONDesc",
-      "damageReductionPercent": 20
+      "damageReductionPercent": 20,
+      "descriptionKey": "SkillConstructionT1WayBASTIONDesc",
+      "gate": 0
     },
     {
       "id": "CONSTR-T1-WAY-UNFADING",
@@ -208,7 +174,9 @@
       "max": 1,
       "requiredSkillPoints": 11,
       "effectKey": "SkillConstructionT1WayUNFADINGDesc",
-      "buffDurationBonusSeconds": 2
+      "buffDurationBonusSeconds": 2,
+      "descriptionKey": "SkillConstructionT1WayUNFADINGDesc",
+      "gate": 0
     },
     {
       "id": "CONSTR-T2",
@@ -217,13 +185,16 @@
       "kindKey": "KindActive",
       "tier": "T2",
       "max": 1,
-      "unlockDisplayed": 16,
+      "unlockDisplayed": 10,
       "baseStaminaCost": 75,
-      "baseCooldownSeconds": 100,
+      "baseCooldownSeconds": 80,
       "buffDurationSeconds": 15,
       "damageReductionPercent": 10,
       "effectKey": "SkillConstructionT2Desc",
-      "requirement": null
+      "requirement": null,
+      "descriptionKey": "SkillConstructionT2Desc",
+      "gate": 10,
+      "parent": null
     },
     {
       "id": "CONSTR-T2-CD",
@@ -235,13 +206,21 @@
       "max": 5,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "values": [
-        86,
-        74,
-        64,
-        56,
-        50
-      ]
+      "metrics": [
+        {
+          "metricKey": "MetricCooldown",
+          "unit": "s",
+          "values": [
+            70,
+            60,
+            52,
+            45,
+            40
+          ]
+        }
+      ],
+      "descriptionKey": "SkillConstructionT2CooldownDesc",
+      "gate": 1
     },
     {
       "id": "CONSTR-T2-STA",
@@ -254,13 +233,8 @@
       "metricKey": "MetricStaminaCost",
       "unit": "Ausdauer",
       "unitKey": "UnitStamina",
-      "values": [
-        68,
-        62,
-        57,
-        53,
-        50
-      ]
+      "descriptionKey": "SkillConstructionT2StaminaDesc",
+      "gate": 1
     },
     {
       "id": "CONSTR-T2-IMP",
@@ -272,13 +246,8 @@
       "max": 5,
       "metricKey": "EffectDamageReduction",
       "unit": "%",
-      "values": [
-        14,
-        18,
-        22,
-        26,
-        30
-      ]
+      "descriptionKey": "SkillConstructionT2ImpactDesc",
+      "gate": 1
     },
     {
       "id": "CONSTR-T2-WAY-UNBOUND",
@@ -292,9 +261,11 @@
       "effectKey": "SkillConstructionT2WayUNBOUNDDesc",
       "speedReducingDebuffsNamedKeys": [
         "EffectCrippled",
-        "EffectParalyzed",
+        "EffectRooted",
         "EffectSuppressed"
-      ]
+      ],
+      "descriptionKey": "SkillConstructionT2WayUNBOUNDDesc",
+      "gate": 0
     },
     {
       "id": "CONSTR-T2-WAY-UNFADING",
@@ -306,7 +277,9 @@
       "max": 1,
       "requiredSkillPoints": 11,
       "effectKey": "SkillConstructionT2WayUNFADINGDesc",
-      "buffDurationBonusSeconds": 10
+      "buffDurationBonusSeconds": 10,
+      "descriptionKey": "SkillConstructionT2WayUNFADINGDesc",
+      "gate": 0
     },
     {
       "id": "CONSTR-T3",
@@ -315,9 +288,9 @@
       "kindKey": "KindActive",
       "tier": "T3",
       "max": 1,
-      "unlockDisplayed": 31,
+      "unlockDisplayed": 25,
       "baseStaminaCost": 85,
-      "baseCooldownSeconds": 150,
+      "baseCooldownSeconds": 120,
       "objectDurationSeconds": 60,
       "charges": 20,
       "debuffKey": "EffectRooted",
@@ -333,7 +306,10 @@
         "ConditionChargesExhausted",
         "ConditionLogout",
         "ConditionEnterBunker"
-      ]
+      ],
+      "descriptionKey": "SkillConstructionT3Desc",
+      "gate": 25,
+      "parent": null
     },
     {
       "id": "CONSTR-T3-CD",
@@ -345,13 +321,21 @@
       "max": 5,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "values": [
-        129,
-        111,
-        96,
-        84,
-        75
-      ]
+      "metrics": [
+        {
+          "metricKey": "MetricCooldown",
+          "unit": "s",
+          "values": [
+            106,
+            91,
+            78,
+            68,
+            60
+          ]
+        }
+      ],
+      "descriptionKey": "SkillConstructionT3CooldownDesc",
+      "gate": 1
     },
     {
       "id": "CONSTR-T3-STA",
@@ -364,13 +348,8 @@
       "metricKey": "MetricStaminaCost",
       "unit": "Ausdauer",
       "unitKey": "UnitStamina",
-      "values": [
-        78,
-        72,
-        67,
-        63,
-        60
-      ]
+      "descriptionKey": "SkillConstructionT3StaminaDesc",
+      "gate": 1
     },
     {
       "id": "CONSTR-T3-IMP",
@@ -382,13 +361,8 @@
       "max": 5,
       "metricKey": "MetricPuddleDuration",
       "unit": "s",
-      "values": [
-        120,
-        180,
-        240,
-        300,
-        360
-      ]
+      "descriptionKey": "SkillConstructionT3ImpactDesc",
+      "gate": 1
     },
     {
       "id": "CONSTR-T3-WAY-REAPER",
@@ -400,7 +374,9 @@
       "max": 1,
       "requiredSkillPoints": 11,
       "effectKey": "SkillConstructionT3WayREAPERDesc",
-      "puddleSizeBonusPercent": 50
+      "puddleSizeBonusPercent": 50,
+      "descriptionKey": "SkillConstructionT3WayREAPERDesc",
+      "gate": 0
     },
     {
       "id": "CONSTR-T3-WAY-SURVIVALIST",
@@ -412,7 +388,9 @@
       "max": 1,
       "requiredSkillPoints": 11,
       "effectKey": "SkillConstructionT3WaySURVIVALISTDesc",
-      "chargesMultiplier": 2
+      "chargesMultiplier": 2,
+      "descriptionKey": "SkillConstructionT3WaySURVIVALISTDesc",
+      "gate": 0
     },
     {
       "id": "CONSTR-ULT",
@@ -421,44 +399,9 @@
       "kindKey": "KindUltimate",
       "tier": "ULT",
       "max": 5,
-      "unlockDisplayed": 46,
-      "staminaCosts": [
-        115,
-        105,
-        95,
-        85,
-        75
-      ],
-      "cooldownSeconds": [
-        720,
-        630,
-        540,
-        450,
-        360
-      ],
-      "barricadeHpPercentOfOwnerMaxHp": [
-        100,
-        200,
-        300,
-        400,
-        500
-      ],
-      "weaponDpsPercent": [
-        50,
-        100,
-        150,
-        200,
-        250
-      ],
+      "unlockDisplayed": 45,
       "weaponDpsReferenceKey": "RuleBestWeaponDps",
       "debuffKey": "EffectRooted",
-      "debuffDurationSeconds": [
-        3,
-        3,
-        4,
-        4,
-        5
-      ],
       "movementSpeedReductionPercent": 60,
       "objectDurationSeconds": 720,
       "barricadeVulnerableToKey": "ConditionMeleeDamage",
@@ -471,7 +414,10 @@
         "ConditionLifetimeExpired",
         "ConditionLogout",
         "ConditionEnterSafehouse"
-      ]
+      ],
+      "descriptionKey": "SkillConstructionUltDesc",
+      "gate": 45,
+      "parent": null
     }
   ],
   "activeNamesFromOdsOnly": [],
@@ -504,5 +450,1276 @@
     "Beste Waffen-DPSKey": "RuleBestWeaponDpsDetail",
     "GelähmtKey": "EffectMovePenalty",
     "Nicht-SpielerKey": "TargetNpc"
-  }
+  },
+  "levels": [
+    {
+      "skillId": "CONSTR-P1",
+      "rank": 1,
+      "metricKey": "MetricExtraLootIncrease",
+      "value": 3,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P1",
+      "rank": 2,
+      "metricKey": "MetricExtraLootIncrease",
+      "value": 6,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P1",
+      "rank": 3,
+      "metricKey": "MetricExtraLootIncrease",
+      "value": 9,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P1",
+      "rank": 4,
+      "metricKey": "MetricExtraLootIncrease",
+      "value": 12,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P1",
+      "rank": 5,
+      "metricKey": "MetricExtraLootIncrease",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P1",
+      "rank": 6,
+      "metricKey": "MetricExtraLootIncrease",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P1",
+      "rank": 7,
+      "metricKey": "MetricExtraLootIncrease",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P1",
+      "rank": 8,
+      "metricKey": "MetricExtraLootIncrease",
+      "value": 30,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P1",
+      "rank": 9,
+      "metricKey": "MetricExtraLootIncrease",
+      "value": 35,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P1",
+      "rank": 10,
+      "metricKey": "MetricExtraLootIncrease",
+      "value": 40,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P2",
+      "rank": 1,
+      "metricKey": "MetricGatherSpeedIncrease",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P2",
+      "rank": 2,
+      "metricKey": "MetricGatherSpeedIncrease",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P2",
+      "rank": 3,
+      "metricKey": "MetricGatherSpeedIncrease",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P2",
+      "rank": 4,
+      "metricKey": "MetricGatherSpeedIncrease",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P2",
+      "rank": 5,
+      "metricKey": "MetricGatherSpeedIncrease",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P4",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 30,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-P4",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 25,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-P4",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 20,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-P4",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 15,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-P4",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 10,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-P4",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "value": 17,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-P4",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "value": 14,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-P4",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "value": 11,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-P4",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "value": 8,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-P4",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "value": 5,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-P5",
+      "rank": 1,
+      "metricKey": "MetricDamageReductionRating",
+      "value": 4,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P5",
+      "rank": 2,
+      "metricKey": "MetricDamageReductionRating",
+      "value": 8,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P5",
+      "rank": 3,
+      "metricKey": "MetricDamageReductionRating",
+      "value": 12,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P5",
+      "rank": 4,
+      "metricKey": "MetricDamageReductionRating",
+      "value": 16,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-P5",
+      "rank": 5,
+      "metricKey": "MetricDamageReductionRating",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-T1-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "value": 43,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-T1-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "value": 37,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-T1-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "value": 32,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-T1-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "value": 28,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-T1-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "value": 25,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-T1-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 58,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-T1-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 52,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-T1-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 47,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-T1-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 43,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-T1-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 40,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-T1-IMP",
+      "rank": 1,
+      "metricKey": "EffectDamageBonus",
+      "value": 34,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-T1-IMP",
+      "rank": 2,
+      "metricKey": "EffectDamageBonus",
+      "value": 38,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-T1-IMP",
+      "rank": 3,
+      "metricKey": "EffectDamageBonus",
+      "value": 42,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-T1-IMP",
+      "rank": 4,
+      "metricKey": "EffectDamageBonus",
+      "value": 46,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-T1-IMP",
+      "rank": 5,
+      "metricKey": "EffectDamageBonus",
+      "value": 50,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-T2-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 68,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-T2-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 62,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-T2-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 57,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-T2-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 53,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-T2-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 50,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-T2-IMP",
+      "rank": 1,
+      "metricKey": "EffectDamageReduction",
+      "value": 14,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-T2-IMP",
+      "rank": 2,
+      "metricKey": "EffectDamageReduction",
+      "value": 18,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-T2-IMP",
+      "rank": 3,
+      "metricKey": "EffectDamageReduction",
+      "value": 22,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-T2-IMP",
+      "rank": 4,
+      "metricKey": "EffectDamageReduction",
+      "value": 26,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-T2-IMP",
+      "rank": 5,
+      "metricKey": "EffectDamageReduction",
+      "value": 30,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-T3-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 78,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-T3-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 72,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-T3-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 67,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-T3-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 63,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-T3-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 60,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-T3-IMP",
+      "rank": 1,
+      "metricKey": "MetricPuddleDuration",
+      "value": 120,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-T3-IMP",
+      "rank": 2,
+      "metricKey": "MetricPuddleDuration",
+      "value": 180,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-T3-IMP",
+      "rank": 3,
+      "metricKey": "MetricPuddleDuration",
+      "value": 240,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-T3-IMP",
+      "rank": 4,
+      "metricKey": "MetricPuddleDuration",
+      "value": 300,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-T3-IMP",
+      "rank": 5,
+      "metricKey": "MetricPuddleDuration",
+      "value": 360,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 115,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 105,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 95,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 85,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 75,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "value": 720,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "value": 630,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "value": 540,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "value": 450,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "value": 360,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 1,
+      "metricKey": "MetricBarricadeHpRatio",
+      "value": 100,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 2,
+      "metricKey": "MetricBarricadeHpRatio",
+      "value": 200,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 3,
+      "metricKey": "MetricBarricadeHpRatio",
+      "value": 300,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 4,
+      "metricKey": "MetricBarricadeHpRatio",
+      "value": 400,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 5,
+      "metricKey": "MetricBarricadeHpRatio",
+      "value": 500,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 1,
+      "metricKey": "MetricBestWeaponDps",
+      "value": 50,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 2,
+      "metricKey": "MetricBestWeaponDps",
+      "value": 100,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 3,
+      "metricKey": "MetricBestWeaponDps",
+      "value": 150,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 4,
+      "metricKey": "MetricBestWeaponDps",
+      "value": 200,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 5,
+      "metricKey": "MetricBestWeaponDps",
+      "value": 250,
+      "unit": "%"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 1,
+      "metricKey": "MetricDebuffDuration",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 2,
+      "metricKey": "MetricDebuffDuration",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 3,
+      "metricKey": "MetricDebuffDuration",
+      "value": 4,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 4,
+      "metricKey": "MetricDebuffDuration",
+      "value": 4,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-ULT",
+      "rank": 5,
+      "metricKey": "MetricDebuffDuration",
+      "value": 5,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 1,
+      "metricKey": "MetricExtraLootChance",
+      "value": 3,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 2,
+      "metricKey": "MetricExtraLootChance",
+      "value": 6,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 3,
+      "metricKey": "MetricExtraLootChance",
+      "value": 9,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 4,
+      "metricKey": "MetricExtraLootChance",
+      "value": 12,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 5,
+      "metricKey": "MetricExtraLootChance",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 6,
+      "metricKey": "MetricExtraLootChance",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 7,
+      "metricKey": "MetricExtraLootChance",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 8,
+      "metricKey": "MetricExtraLootChance",
+      "value": 30,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 9,
+      "metricKey": "MetricExtraLootChance",
+      "value": 35,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P1",
+      "rank": 10,
+      "metricKey": "MetricExtraLootChance",
+      "value": 40,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P2",
+      "rank": 1,
+      "metricKey": "MetricGatherSpeed",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P2",
+      "rank": 2,
+      "metricKey": "MetricGatherSpeed",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P2",
+      "rank": 3,
+      "metricKey": "MetricGatherSpeed",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P2",
+      "rank": 4,
+      "metricKey": "MetricGatherSpeed",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P2",
+      "rank": 5,
+      "metricKey": "MetricGatherSpeed",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 1,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 2,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -10,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 3,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 4,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 5,
+      "metricKey": "MetricDurabilityLoss",
+      "value": -25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 1,
+      "metricKey": "MetricSwimSpeed",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 2,
+      "metricKey": "MetricSwimSpeed",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 3,
+      "metricKey": "MetricSwimSpeed",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 4,
+      "metricKey": "MetricSwimSpeed",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 5,
+      "metricKey": "MetricSwimSpeed",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 1,
+      "metricKey": "MetricDiveDuration",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 2,
+      "metricKey": "MetricDiveDuration",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 3,
+      "metricKey": "MetricDiveDuration",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 4,
+      "metricKey": "MetricDiveDuration",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P4",
+      "rank": 5,
+      "metricKey": "MetricDiveDuration",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 1,
+      "metricKey": "MetricStaminaRegen",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 2,
+      "metricKey": "MetricStaminaRegen",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 3,
+      "metricKey": "MetricStaminaRegen",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 4,
+      "metricKey": "MetricStaminaRegen",
+      "value": 20,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P5",
+      "rank": 5,
+      "metricKey": "MetricStaminaRegen",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-T1-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "value": 43,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "value": 37,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "value": 32,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "value": 28,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "value": 25,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 58,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T1-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 52,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T1-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 47,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T1-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 43,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T1-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 40,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T2-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "value": 86,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "value": 74,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "value": 64,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "value": 56,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "value": 50,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-STA",
+      "rank": 1,
+      "metricKey": "MetricStaminaCost",
+      "value": 68,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T2-STA",
+      "rank": 2,
+      "metricKey": "MetricStaminaCost",
+      "value": 62,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T2-STA",
+      "rank": 3,
+      "metricKey": "MetricStaminaCost",
+      "value": 57,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T2-STA",
+      "rank": 4,
+      "metricKey": "MetricStaminaCost",
+      "value": 53,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T2-STA",
+      "rank": 5,
+      "metricKey": "MetricStaminaCost",
+      "value": 50,
+      "unit": "Ausdauer",
+      "unitKey": "UnitStamina"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 1,
+      "metricKey": "MetricTraumatizedDuration",
+      "value": 2,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 2,
+      "metricKey": "MetricTraumatizedDuration",
+      "value": 2,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 3,
+      "metricKey": "MetricTraumatizedDuration",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 4,
+      "metricKey": "MetricTraumatizedDuration",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 5,
+      "metricKey": "MetricTraumatizedDuration",
+      "value": 4,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 1,
+      "metricKey": "MetricDazed",
+      "value": 1,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 2,
+      "metricKey": "MetricDazed",
+      "value": 2,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 3,
+      "metricKey": "MetricDazed",
+      "value": 2,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 4,
+      "metricKey": "MetricDazed",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T1-IMP",
+      "rank": 5,
+      "metricKey": "MetricDazed",
+      "value": 3,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-IMP",
+      "rank": 1,
+      "metricKey": "EffectDuration",
+      "value": 12,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-IMP",
+      "rank": 2,
+      "metricKey": "EffectDuration",
+      "value": 14,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-IMP",
+      "rank": 3,
+      "metricKey": "EffectDuration",
+      "value": 16,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-IMP",
+      "rank": 4,
+      "metricKey": "EffectDuration",
+      "value": 18,
+      "unit": "s"
+    },
+    {
+      "skillId": "FISH-T2-IMP",
+      "rank": 5,
+      "metricKey": "EffectDuration",
+      "value": 20,
+      "unit": "s"
+    },
+    {
+      "skillId": "CONSTR-T2-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 70
+    },
+    {
+      "skillId": "CONSTR-T2-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "CONSTR-T2-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 52,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "CONSTR-T2-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 45,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "CONSTR-T2-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 40
+    },
+    {
+      "skillId": "CONSTR-T3-CD",
+      "rank": 1,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 106
+    },
+    {
+      "skillId": "CONSTR-T3-CD",
+      "rank": 2,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 91,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "CONSTR-T3-CD",
+      "rank": 3,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 78,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "CONSTR-T3-CD",
+      "rank": 4,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 68,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "CONSTR-T3-CD",
+      "rank": 5,
+      "metricKey": "MetricCooldown",
+      "unit": "s",
+      "value": 60
+    },
+    {
+      "skillId": "CONSTR-P3",
+      "rank": 1,
+      "metricKey": "MetricDamageReductionRating",
+      "unit": "%",
+      "value": 3.0
+    },
+    {
+      "skillId": "CONSTR-P3",
+      "rank": 2,
+      "metricKey": "MetricDamageReductionRating",
+      "unit": "%",
+      "value": 7.25,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "CONSTR-P3",
+      "rank": 3,
+      "metricKey": "MetricDamageReductionRating",
+      "unit": "%",
+      "value": 11.5,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "CONSTR-P3",
+      "rank": 4,
+      "metricKey": "MetricDamageReductionRating",
+      "unit": "%",
+      "value": 15.75,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "CONSTR-P3",
+      "rank": 5,
+      "metricKey": "MetricDamageReductionRating",
+      "unit": "%",
+      "value": 20.0
+    }
+  ]
 }
