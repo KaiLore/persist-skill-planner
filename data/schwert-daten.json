@@ -152,7 +152,7 @@
         "effectKey": "SkillSwordT1Desc",
         "baseStaminaCost": 65,
         "baseCooldownSeconds": 50,
-        "baseActiveWeaponDpsPercent": 120,
+        "baseActiveWeaponDpsPercent": 70,
         "staminaPerTarget": 5,
         "missingHpHealingPercentPerTarget": 10,
         "requiresActiveWeaponKey": "LabelTreeSwordName",
@@ -165,7 +165,7 @@
           "slot": "effect0",
           "metricKey": "MetricActiveWeaponDps",
           "unit": "%",
-          "base": 120
+          "base": 70
         }
       ],
       "effectiveDescriptionKey": "SkillSwordT1EffectiveDesc"
@@ -250,11 +250,11 @@
             "metricKey": "MetricActiveWeaponDps",
             "unit": "%",
             "values": [
-              170,
-              190,
-              210,
-              230,
-              250
+              90.0,
+              110.0,
+              130.0,
+              150.0,
+              170.0
             ]
           }
         ]
@@ -577,10 +577,10 @@
             "unit": "%",
             "values": [
               125,
-              145,
-              145,
-              145,
-              175
+              175,
+              175,
+              175,
+              250
             ]
           },
           {
@@ -681,15 +681,16 @@
             "metricKey": "MetricActiveWeaponDps",
             "unit": "%",
             "values": [
-              140,
-              180,
-              220,
-              260,
-              300
+              80.0,
+              110.0,
+              140.0,
+              170.0,
+              200.0
             ]
           }
         ],
-        "attackConeDegrees": 180
+        "attackConeDegrees": 180,
+        "rangeMeters": 5
       },
       "descriptionKey": "SkillSwordUltDesc"
     }
@@ -924,15 +925,14 @@
       "skillId": "SWORDS-T1-IMP",
       "rank": 1,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 140.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 90.0,
+      "unit": "%"
     },
     {
       "skillId": "SWORDS-T1-IMP",
       "rank": 2,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 160.0,
+      "value": 110.0,
       "unit": "%",
       "noteKey": "NoteEstimatedPatchRank"
     },
@@ -940,7 +940,7 @@
       "skillId": "SWORDS-T1-IMP",
       "rank": 3,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 180.0,
+      "value": 130.0,
       "unit": "%",
       "noteKey": "NoteEstimatedPatchRank"
     },
@@ -948,7 +948,7 @@
       "skillId": "SWORDS-T1-IMP",
       "rank": 4,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 200.0,
+      "value": 150.0,
       "unit": "%",
       "noteKey": "NoteEstimatedPatchRank"
     },
@@ -956,7 +956,7 @@
       "skillId": "SWORDS-T1-IMP",
       "rank": 5,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 220.0,
+      "value": 170.0,
       "unit": "%"
     },
     {
@@ -1005,28 +1005,30 @@
       "skillId": "SWORDS-T3-IMP",
       "rank": 2,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 145,
+      "value": 175,
       "unit": "%"
     },
     {
       "skillId": "SWORDS-T3-IMP",
       "rank": 3,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 145,
-      "unit": "%"
+      "value": 175,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "SWORDS-T3-IMP",
       "rank": 4,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 145,
-      "unit": "%"
+      "value": 175,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "SWORDS-T3-IMP",
       "rank": 5,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 175,
+      "value": 250,
       "unit": "%"
     },
     {
@@ -1143,35 +1145,38 @@
       "skillId": "SWORDS-ULT",
       "rank": 1,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 140,
+      "value": 80.0,
       "unit": "%"
     },
     {
       "skillId": "SWORDS-ULT",
       "rank": 2,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 180,
-      "unit": "%"
+      "value": 110.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "SWORDS-ULT",
       "rank": 3,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 220,
-      "unit": "%"
+      "value": 140.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "SWORDS-ULT",
       "rank": 4,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 260,
-      "unit": "%"
+      "value": 170.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "SWORDS-ULT",
       "rank": 5,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 300,
+      "value": 200.0,
       "unit": "%"
     },
     {

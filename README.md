@@ -76,3 +76,15 @@ Die neuen Effekte aus 0.7.0.8 ergänzen die bestehende Haltbarkeitsreduktion bei
 ## Skillbaum-Reset (Planner 0.15.2)
 
 „Skillbaum zurücksetzen“ im Kopf des geöffneten Baums entfernt dessen Skillpunkte und setzt sein geplantes Baumlevel auf 10 zurück. Seine regulären und Ultimate-Badges werden dabei frei. Andere Bäume, Perks und Charaktereinstellungen bleiben erhalten. Lokale Speicherung, Build-Übersicht und teilbare URL werden sofort aktualisiert.
+
+## Spielpatch 0.7.0.9 (Planner 0.16.0)
+
+Balancewerte aus den offiziellen Patchnotes vom 04.12.2026 übernommen: Schadenswerte und Impact-Enhancer für Fernkampf-, Nahkampf- und Berufsangriffe, neue Dauern für Buffs und zugehörige Ways sowie Hammer-/Schwert-Ultimates. Hurricane Blade hat 5 m Reichweite. Gemischte Axt-/Schwert-Enhancer behalten ihre übrigen Boni. Unbekannte Zwischenränge sind weiterhin mit ≈ markiert; veröffentlichte Grund- und Randwerte werden exakt verwendet.
+
+Aktualisierte Buffs: Suppressive Fire, Breath Control, Pinpoint Precision, Mobility Kill, Provoking Hits, Rebuild, Instinct Override, Sharpen Edge, Ruffian’s Rage, Sap Rush und Outfall. Geänderte Ways enthalten unter anderem die Berserker-Boni, Tormentor, Assassin, Beast, Stalker und Unfading. Die unveränderten Mechaniken von Crit Festival wurden klarer formuliert. Passive Freischaltungen zeigen bei gesperrten Skills den bisherigen Punktefortschritt. Urban Outcast’s Maintenance erklärt jetzt die Anzeige der Auslösebereitschaft.
+
+0.7.0.8 erneut abgeglichen: Die offizielle Skill-Passage ist unverändert. Alle zehn Wartungs-Skills behalten ihre Haltbarkeitsboni; die sieben ergänzten Effekte bleiben zusätzlich erhalten. Fehlende normale T2-/T3-Cooldowns bei Angeln und veraltete kopierte Grundwerte/Abklingzeit-Texte bei Botanik wurden nachgetragen.
+
+Die Quellen nennen außerdem Maschinengewehr-Streuung (+10 %) und geringere Titan-Turret-Streuung (bis 13 %). Blackout und Sixth Sense dokumentieren die korrigierten Nutzungssperren. Neue exakte Formulierungen der Schadens-Keywords wurden nicht veröffentlicht; bestehende Definitionen werden daher nicht aus dem Patchtext abgeleitet. Welt-, Karten-, Gruppen- und sonstige UI-Änderungen beeinflussen keine Planner-Werte.
+
+Quellen: [Patchnotes 0.7.0.9](https://www.persist.online/en/blog/pre-alpha-patchnotes-v-0-7-0-9/), [Patchnotes 0.7.0.8](https://www.persist.online/en/blog/pre-alpha-patchnotes-v-0-7-0-8/).

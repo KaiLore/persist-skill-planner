@@ -470,7 +470,7 @@
         "effectKey": "SkillKnifeT3Desc",
         "baseStaminaCost": 85,
         "baseCooldownSeconds": 120,
-        "baseActiveWeaponDpsPercent": 225,
+        "baseActiveWeaponDpsPercent": 100,
         "poisonDurationSeconds": 10,
         "requiresActiveWeaponKey": "LabelTreeKnifeName",
         "rangeMeters": 3.5,
@@ -482,7 +482,7 @@
           "slot": "effect0",
           "metricKey": "MetricActiveWeaponDps",
           "unit": "%",
-          "base": 225
+          "base": 100
         }
       ],
       "effectiveDescriptionKey": "SkillKnifeT3EffectiveDesc"
@@ -567,11 +567,11 @@
             "metricKey": "MetricActiveWeaponDps",
             "unit": "%",
             "values": [
-              250,
-              275,
-              300,
-              325,
-              350
+              135.0,
+              170.0,
+              205.0,
+              240.0,
+              275.0
             ]
           }
         ]
@@ -592,7 +592,8 @@
         "id": "KNIVES-T3-WAY-1",
         "nameKey": "SkillKnifeT3Way1Name",
         "effectKey": "SkillKnifeT3Way1Desc",
-        "requiredSkillPoints": 11
+        "requiredSkillPoints": 11,
+        "additionalActiveWeaponDpsPercentPerDebuff": 50
       },
       "descriptionKey": "SkillKnifeT3Way1Desc"
     },
@@ -974,35 +975,38 @@
       "skillId": "KNIVES-T3-IMP",
       "rank": 1,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 250,
+      "value": 135.0,
       "unit": "%"
     },
     {
       "skillId": "KNIVES-T3-IMP",
       "rank": 2,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 275,
-      "unit": "%"
+      "value": 170.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "KNIVES-T3-IMP",
       "rank": 3,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 300,
-      "unit": "%"
+      "value": 205.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "KNIVES-T3-IMP",
       "rank": 4,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 325,
-      "unit": "%"
+      "value": 240.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "KNIVES-T3-IMP",
       "rank": 5,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 350,
+      "value": 275.0,
       "unit": "%"
     },
     {

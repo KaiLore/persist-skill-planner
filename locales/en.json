@@ -4,7 +4,7 @@
   "label": "English",
   "texts": {
     "LabelLanguage": "Language",
-    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.15.2",
+    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.16.0",
     "TitleCharPlanner": "Character & Skill Planner",
     "HintTreeCount": "25 trees · weapons, professions, armor, and miscellaneous · offline",
     "LabelCharakterUndBadges": "Character and Badges",
@@ -70,11 +70,11 @@
     "HintSkillInteractionDetail": "Left-click: +1 · Right-click: −1 · Passives unlock at 0/10/20 spent tree points, actives at 0/10/25, and Ultimate at 45. Ways require eleven invested branch points. Further allocation automatically expands full point budgets using badges. Hold Ctrl for effect explanations.",
     "ReqWay": "11 points in skill",
     "ReqBase": "Base required",
-    "ReqGate": "{count} spent points",
     "ReqStart": "From start",
     "SkillRankLabel": "{name}, Rank {rank} of {max}",
     "WarnSkillPrerequisites": "Prerequisites not met. This skill is unavailable in this plan. Restore the required points or remove the skill. Dependent enhancers and Ways also require valid prerequisites.",
     "TreeCount": "{spent} / {cap} points · {nodes} nodes · individually from character level {level}",
+    "ReqGate": "{count} spent points",
     "ArmorScenario": "Values with {count} pieces: {name} (armor scenario)",
     "BadgePlanned": "{badge} planned",
     "BadgeExpanded": "Tree level: {from} → {to}",
@@ -123,7 +123,8 @@
     "SourceUserReadout": "Observed in game",
 
     "TitleSources": "Sources and rules",
-    "PatchDataStatus": "Data version: game patch 0.7.0.8. Unlocks use spent skill points. Rank progressions not fully specified in patch notes are marked as estimates with ≈.",
+    "PatchDataStatus": "Data version: game patch 0.7.0.9. Unlocks use spent skill points. Rank progressions not fully specified in patch notes are marked as estimates with ≈.",
+    "RulePatch0709": "Patch 0.7.0.9: Machine guns have +10% random spray pattern deviation and an adjusted fixed pattern. Titan Turret has up to 13% less random spread on longer bursts. Blackout and Sixth Sense cannot be used during other skills, during skill locks or while using a turret.",
     "RulePatchExtras": "Patch 0.7.0.8: Survival weapon damage per bonus level is 3/4/5/6/7%. Critical damage and headshot damage perks total 8/13/16%. Medical base application time is 1 s; medical base healing increases by 20%. Offensive equipment mods and food buffs have also changed. Mods (T1/T2/T3): Lethal critical damage 2/4/8%, Davidic weapon damage vs elites/bosses 4/8/16%, Predator vs non-elite animals 5/10/20%, Ruthless vs non-elite NPCs 4/8/16%, Homicidal vs players 3/6/12%. Food: weapon damage 5/10/20%, critical chance 3/6/12%.",
     "PatchCombatRules": "Game patch 0.7.0.0: damage bonuses add within the same keyword bucket and multiply between buckets. This planner does not calculate complete combat damage. Bleeding, fire and poison bypass shields. Accuracy affects spread and camera recoil; the old recoil stat has been removed. Weapon specials are separate: all shotguns have Scattershot (projectiles spread in a cone) and knockback against NPCs; swords have Riposte and Momentum. Skills based on active weapon DPS use the Character Menu value with the required weapon drawn, rather than the item tooltip DPS. Check buffs in the Character Menu.",
     "RuleMeleeGeometry": "Since 0.7.0.6, melee weapons have a 90° attack cone. Normal melee skill attacks use a range of 3.5 m and a narrow 90° arc. Hurricane Blade and Berserker Spirit use a wide 180° arc; Bringing the Pain hits around you (360°). Curare Curse hits around you (360°) with melee weapons. Resurrection and Suppressive Fire have a 3.5 m range. Since 0.7.0.8, No One Left Behind affects party members within 8 m. Following the bugfix, Titan Turret benefits from +25% damage against Vulnerable targets.",
@@ -236,7 +237,7 @@
     "SkillAssaultRifleT1Way1Desc": "Extends the status effect by 3 s.",
 
     "SkillAssaultRifleT1Way2Name": "Way of the Berserker",
-    "SkillAssaultRifleT1Way2Desc": "Additionally grants +25% damage.",
+    "SkillAssaultRifleT1Way2Desc": "Additionally grants +30% weapon damage.",
 
     "SkillAssaultRifleT2Name": "Killshot",
     "SkillAssaultRifleT2Desc": "The next hit deals an additional 150% active weapon DPS. On a headshot, critical damage is applied.",
@@ -334,7 +335,7 @@
     "SkillMachineGunT2Way2Desc": "Extends the status effect by 5 s.",
 
     "SkillMachineGunT3Name": "Suppressive Fire",
-    "SkillMachineGunT3Desc": "Grants +30% damage for 10 s. Hits on a target or nearby objects apply Suppressed for 6 s.",
+    "SkillMachineGunT3Desc": "Grants +20% damage for 10 s. Hits on a target or nearby objects apply Suppressed for 6 s.",
     "SkillMachineGunT3EffectiveDesc": "Grants +{effect0}% damage for 10 s. Hits on a target or nearby objects apply Suppressed for 6 s.",
 
     "SkillMachineGunT3CooldownName": "Cooldown Enhancer",
@@ -391,7 +392,7 @@
     "SkillPistolT1Way2Desc": "Hits apply Vulnerable for 3 s.",
 
     "SkillPistolT2Name": "Artery Shot",
-    "SkillPistolT2Desc": "The next hit deals an additional 150% active weapon DPS and applies Bleeding for 10 s.",
+    "SkillPistolT2Desc": "The next hit deals an additional 100% active weapon DPS and applies Bleeding for 10 s.",
     "SkillPistolT2EffectiveDesc": "The next hit deals an additional {effect0}% active weapon DPS and applies Bleeding for 10 s.",
 
     "SkillPistolT2CooldownName": "Cooldown Enhancer",
@@ -448,8 +449,8 @@
     "SkillRevolverP4Desc": "Hits with an active revolver have a chance to count as a headshot.",
 
     "SkillRevolverT1Name": "Breath Control",
-    "SkillRevolverT1Desc": "Grants +50% accuracy and +25% headshot damage for 7 s. The recoil stat was removed in 0.7.0.0; possible accuracy value changes have not yet been verified.",
-    "SkillRevolverT1EffectiveDesc": "Grants +50% accuracy and +{effect0}% headshot damage for 7 s. The recoil stat was removed in 0.7.0.0; possible accuracy value changes have not yet been verified.",
+    "SkillRevolverT1Desc": "Grants +50% accuracy and +25% headshot damage for 10 s. The recoil stat was removed in 0.7.0.0; possible accuracy value changes have not yet been verified.",
+    "SkillRevolverT1EffectiveDesc": "Grants +50% accuracy and +{effect0}% headshot damage for 10 s. The recoil stat was removed in 0.7.0.0; possible accuracy value changes have not yet been verified.",
 
     "SkillRevolverT1CooldownName": "Cooldown Enhancer",
     "SkillRevolverT1CooldownDesc": "Improves cooldown.",
@@ -486,7 +487,7 @@
     "SkillRevolverT2Way2Desc": "Counts as a critical hit.",
 
     "SkillRevolverT3Name": "Neutralizing Shot",
-    "SkillRevolverT3Desc": "The next hit deals an additional 175% active weapon DPS and neutralizes the target: removes all status effects and interrupts any channeled ability.",
+    "SkillRevolverT3Desc": "The next hit deals an additional 130% active weapon DPS and neutralizes the target: removes all status effects and interrupts any channeled ability.",
     "SkillRevolverT3EffectiveDesc": "The next hit deals an additional {effect0}% active weapon DPS and neutralizes the target: removes all status effects and interrupts any channeled ability.",
 
     "SkillRevolverT3CooldownName": "Cooldown Enhancer",
@@ -524,8 +525,8 @@
     "SkillRifleP4Desc": "Increases damage on the first shot after 3 s without attacking while a rifle is active.",
 
     "SkillRifleT1Name": "Pinpoint Precision",
-    "SkillRifleT1Desc": "Grants +30% headshot damage and +50% accuracy for 8 s.",
-    "SkillRifleT1EffectiveDesc": "Grants +{effect0}% headshot damage and +50% accuracy for 8 s.",
+    "SkillRifleT1Desc": "Grants +30% headshot damage and +50% accuracy for 7 s.",
+    "SkillRifleT1EffectiveDesc": "Grants +{effect0}% headshot damage and +50% accuracy for 7 s.",
 
     "SkillRifleT1CooldownName": "Cooldown Enhancer",
     "SkillRifleT1CooldownDesc": "Improves cooldown.",
@@ -562,7 +563,7 @@
     "SkillRifleT2Way2Desc": "Hits apply Vulnerable for 5 s.",
 
     "SkillRifleT3Name": "Red Mist",
-    "SkillRifleT3Desc": "The next hit deals an additional 150% active weapon DPS and inflicts Bleeding for 20 s.",
+    "SkillRifleT3Desc": "The next hit deals an additional 170% active weapon DPS and inflicts Bleeding for 20 s.",
     "SkillRifleT3EffectiveDesc": "The next hit deals an additional {effect0}% active weapon DPS and inflicts Bleeding for 20 s.",
 
     "SkillRifleT3CooldownName": "Cooldown Enhancer",
@@ -575,7 +576,7 @@
     "SkillRifleT3ImpactDesc": "Improves additional active weapon DPS.",
 
     "SkillRifleT3Way1Name": "Way of the Stalker",
-    "SkillRifleT3Way1Desc": "Pulls a single enemy without triggering aggro from nearby enemies.",
+    "SkillRifleT3Way1Desc": "The attack deals 170% active weapon DPS and pulls a single enemy without triggering aggro from nearby enemies.",
 
     "SkillRifleT3Way2Name": "Way of the Trapper",
     "SkillRifleT3Way2Desc": "Headshots apply Paralysis for 6 s.",
@@ -597,7 +598,7 @@
     "SkillShotgunP3Desc": "Reduces durability loss when firing an active shotgun.",
 
     "SkillShotgunP4Name": "Crit Festival",
-    "SkillShotgunP4Desc": "Shots have a rank-dependent chance to grant +20% critical damage dealt for 6 s. Can trigger at most once per second and stacks up to 5 times.",
+    "SkillShotgunP4Desc": "Shots have a rank-dependent chance to grant +20% critical damage for 6 s. Stacks up to 5 times; can trigger at most once per second.",
 
     "SkillShotgunT1Name": "Trigger Control",
     "SkillShotgunT1Desc": "Grants +20% critical hit chance for 12 s.",
@@ -619,7 +620,7 @@
     "SkillShotgunT1Way2Desc": "Additionally grants +30% critical damage.",
 
     "SkillShotgunT2Name": "Peacekeeper",
-    "SkillShotgunT2Desc": "The next hit deals an additional 150 % active weapon DPS and Disarmed for 4 s.",
+    "SkillShotgunT2Desc": "The next hit deals an additional 100 % active weapon DPS and Disarmed for 4 s.",
     "SkillShotgunT2EffectiveDesc": "The next hit deals an additional {effect0} % active weapon DPS and Disarmed for 4 s.",
 
     "SkillShotgunT2CooldownName": "Cooldown Enhancer",
@@ -752,7 +753,7 @@
     "SkillAxeP4Desc": "Executioner triggers when the target's HP falls below the rank-based threshold.",
 
     "SkillAxeT1Name": "Timber!",
-    "SkillAxeT1Desc": "Attacks all targets within a narrow 90° arc up to 3.5 m with 150% active weapon DPS. Hits knock back non-player targets.",
+    "SkillAxeT1Desc": "Attacks all targets within a narrow 90° arc up to 3.5 m with 80% active weapon DPS. Hits knock back non-player targets.",
     "SkillAxeT1EffectiveDesc": "Attacks all targets within a narrow 90° arc up to 3.5 m with {effect0}% active weapon DPS. Hits knock back non-player targets.",
 
     "SkillAxeT1CooldownName": "Cooldown Enhancer",
@@ -771,7 +772,7 @@
     "SkillAxeT1Way2Desc": "On hit, gain +30% critical hit chance for 5 s.",
 
     "SkillAxeT2Name": "Exhausting Attack",
-    "SkillAxeT2Desc": "Attacks all targets within a narrow 90° arc up to 3.5 m with 250% active weapon DPS and inflicts Crippled for 4 s. A critical hit grants +25% critical damage for 5 s.",
+    "SkillAxeT2Desc": "Attacks all targets within a narrow 90° arc up to 3.5 m with 140% active weapon DPS and inflicts Crippled for 4 s. A critical hit grants +25% critical damage for 5 s.",
     "SkillAxeT2EffectiveDesc": "Attacks all targets within a narrow 90° arc up to 3.5 m with {effect0}% active weapon DPS and inflicts Crippled for {effect1} s. A critical hit grants +{effect3}% critical damage for {effect2} s.",
 
     "SkillAxeT2CooldownName": "Cooldown Enhancer",
@@ -828,7 +829,7 @@
     "SkillHammerP4Desc": "Increases Frenzy gain while a hammer is active.",
 
     "SkillHammerT1Name": "Bonebreaker",
-    "SkillHammerT1Desc": "Attacks all targets within a narrow 90° arc up to 3.5 m with 100% active weapon DPS. Hits inflict Disarmed for 3 s.",
+    "SkillHammerT1Desc": "Attacks all targets within a narrow 90° arc up to 3.5 m with 60% active weapon DPS. Hits inflict Disarmed for 3 s.",
     "SkillHammerT1EffectiveDesc": "Attacks all targets within a narrow 90° arc up to 3.5 m with {effect0}% active weapon DPS. Hits inflict Disarmed for 3 s.",
 
     "SkillHammerT1CooldownName": "Cooldown Enhancer",
@@ -847,8 +848,8 @@
     "SkillHammerT1Way2Desc": "Extends Disarmed by 3 s.",
 
     "SkillHammerT2Name": "Provoking Hits",
-    "SkillHammerT2Desc": "Grants +60% damage for 6 s.",
-    "SkillHammerT2EffectiveDesc": "Grants +{effect0}% damage for 6 s.",
+    "SkillHammerT2Desc": "Grants +70% damage for 8 s.",
+    "SkillHammerT2EffectiveDesc": "Grants +{effect0}% damage for 8 s.",
 
     "SkillHammerT2CooldownName": "Cooldown Enhancer",
     "SkillHammerT2CooldownDesc": "Improves cooldown.",
@@ -863,10 +864,10 @@
     "SkillHammerT2Way1Desc": "Hits inflict Confused for 4 s.",
 
     "SkillHammerT2Way2Name": "Way of the Unfading",
-    "SkillHammerT2Way2Desc": "Extends the status effect by 3 s.",
+    "SkillHammerT2Way2Desc": "Extends the status effect by 4 s.",
 
     "SkillHammerT3Name": "Aggressive Onslaught",
-    "SkillHammerT3Desc": "Attacks all targets within a narrow 90° arc up to 3.5 m with 350% active weapon DPS. Ignores negative movement speed effects from slowing debuffs for 8 s.",
+    "SkillHammerT3Desc": "Attacks all targets within a narrow 90° arc up to 3.5 m with 175% active weapon DPS. Ignores negative movement speed effects from slowing debuffs for 8 s.",
     "SkillHammerT3EffectiveDesc": "Attacks all targets within a narrow 90° arc up to 3.5 m with {effect0}% active weapon DPS. Ignores negative movement speed effects from slowing debuffs for 8 s.",
 
     "SkillHammerT3CooldownName": "Cooldown Enhancer",
@@ -942,7 +943,7 @@
     "SkillKnifeT2Way2Desc": "Grants +20% dodge for 6 s.",
 
     "SkillKnifeT3Name": "Moribund",
-    "SkillKnifeT3Desc": "Attacks all targets within a narrow 90° arc up to 3.5 m with 225% active weapon DPS. Hits inflict Poisoned for 10 s.",
+    "SkillKnifeT3Desc": "Attacks all targets within a narrow 90° arc up to 3.5 m with 100% active weapon DPS. Hits inflict Poisoned for 10 s.",
     "SkillKnifeT3EffectiveDesc": "Attacks all targets within a narrow 90° arc up to 3.5 m with {effect0}% active weapon DPS. Hits inflict Poisoned for 10 s.",
 
     "SkillKnifeT3CooldownName": "Cooldown Enhancer",
@@ -955,7 +956,7 @@
     "SkillKnifeT3ImpactDesc": "Improves active weapon DPS.",
 
     "SkillKnifeT3Way1Name": "Way of the Tormentor",
-    "SkillKnifeT3Way1Desc": "Adds +100% active weapon DPS per debuff on the target.",
+    "SkillKnifeT3Way1Desc": "Adds +50% active weapon DPS per debuff on the target.",
 
     "SkillKnifeT3Way2Name": "Way of the Petrifier",
     "SkillKnifeT3Way2Desc": "Hits inflict Stunned for 3 s.",
@@ -980,7 +981,7 @@
     "SkillSwordP4Desc": "Increases riposte damage while a sword is active.",
 
     "SkillSwordT1Name": "Savage Sweeps",
-    "SkillSwordT1Desc": "Attacks all targets within a narrow 90° arc up to 3.5 m with 120% active weapon DPS. Restores 5 stamina and heals 10% of missing HP per target hit and damaged.",
+    "SkillSwordT1Desc": "Attacks all targets within a narrow 90° arc up to 3.5 m with 70% active weapon DPS. Restores 5 stamina and heals 10% of missing HP per target hit and damaged.",
     "SkillSwordT1EffectiveDesc": "Attacks all targets within a narrow 90° arc up to 3.5 m with {effect0}% active weapon DPS. Restores 5 stamina and heals 10% of missing HP per target hit and damaged.",
 
     "SkillSwordT1CooldownName": "Cooldown Enhancer",
@@ -1037,7 +1038,7 @@
     "SkillSwordT3Way2Desc": "Immunity to physical debuffs during the status effect.",
 
     "SkillSwordUltName": "Hurricane Blade",
-    "SkillSwordUltDesc": "Performs three attacks against all targets within a wide 180° arc. Each attack can hit up to twice as many targets as the weapon normally allows. Hits apply Paralysis for 4 s. Grants +100% dodge during the attacks and ignores abilities that would normally bypass dodge.",
+    "SkillSwordUltDesc": "Performs three attacks against all targets within a wide 180° arc up to 5 m. Each attack can hit up to twice as many targets as the weapon normally allows. Hits apply Paralysis for 4 s. Grants +100% dodge during the attacks and ignores abilities that would normally bypass dodge.",
 
     "LabelTreeSwordName": "Sword",
 
@@ -1078,8 +1079,8 @@
     "SkillFishingT1WayABHORRENTDesc": "Disgusted lasts 2 s longer.",
 
     "SkillFishingT2Name": "Steadfast",
-    "SkillFishingT2Desc": "Blocks new physical debuffs for 10 s. Does not remove existing debuffs. Base: 75 stamina, 100 s cooldown.",
-    "SkillFishingT2EffectiveDesc": "Blocks new physical debuffs for {effect0} s. Does not remove existing debuffs. Base: 75 stamina, 100 s cooldown.",
+    "SkillFishingT2Desc": "Blocks new physical debuffs for 10 s. Does not remove existing debuffs. Base: 75 stamina, 80 s cooldown.",
+    "SkillFishingT2EffectiveDesc": "Blocks new physical debuffs for {effect0} s. Does not remove existing debuffs. Base: 75 stamina, 80 s cooldown.",
 
     "SkillFishingT2CooldownName": "Cooldown",
     "SkillFishingT2CooldownDesc": "Reduces cooldown.",
@@ -1097,8 +1098,8 @@
     "SkillFishingT2WayBASTIONDesc": "A blocked debuff grants +25% damage reduction for 5 s.",
 
     "SkillFishingT3Name": "Clean Catch",
-    "SkillFishingT3Desc": "Requires an active ranged weapon. Next hit: additionally deals 100% active weapon DPS and applies Neutralized. Base: 85 stamina, 150 s cooldown.",
-    "SkillFishingT3EffectiveDesc": "Requires an active ranged weapon. Next hit: additionally deals {effect0}% active weapon DPS and applies Neutralized. Base: 85 stamina, 150 s cooldown.",
+    "SkillFishingT3Desc": "Requires an active ranged weapon. Next hit: additionally deals 100% active weapon DPS and applies Neutralized. Base: 85 stamina, 120 s cooldown.",
+    "SkillFishingT3EffectiveDesc": "Requires an active ranged weapon. Next hit: additionally deals {effect0}% active weapon DPS and applies Neutralized. Base: 85 stamina, 120 s cooldown.",
 
     "SkillFishingT3CooldownName": "Cooldown",
     "SkillFishingT3CooldownDesc": "Improves the associated active skill. Requires its base point.",
@@ -1136,8 +1137,8 @@
     "SkillConstructionP5Desc": "While standing still",
 
     "SkillConstructionT1Name": "Rebuild",
-    "SkillConstructionT1Desc": "Removes the most recent physical debuff. Grants increased damage for 4 seconds.",
-    "SkillConstructionT1EffectiveDesc": "Removes the most recent physical debuff. Grants increased damage for 4 seconds. Status effect damage bonus: {effect0} %.",
+    "SkillConstructionT1Desc": "Removes the most recent physical debuff. Grants increased damage for 5 seconds.",
+    "SkillConstructionT1EffectiveDesc": "Removes the most recent physical debuff. Grants increased damage for 5 seconds. Status effect damage bonus: {effect0} %.",
 
     "SkillConstructionT1CooldownName": "Cooldown Enhancer",
     "SkillConstructionT1CooldownDesc": "",
@@ -1152,7 +1153,7 @@
     "SkillConstructionT1WayBASTIONDesc": "+20% damage reduction during the status effect.",
 
     "SkillConstructionT1WayUNFADINGName": "Way of the Unfading",
-    "SkillConstructionT1WayUNFADINGDesc": "+2 seconds status effect duration; 6 seconds total.",
+    "SkillConstructionT1WayUNFADINGDesc": "Extends the status effect by 5 s.",
 
     "SkillConstructionT2Name": "Tough as Nails",
     "SkillConstructionT2Desc": "Grants +10% damage reduction for 15 seconds.",
@@ -1215,7 +1216,7 @@
     "SkillMiningP5Desc": "When dodge is triggered",
 
     "SkillMiningT1Name": "Orebreaker",
-    "SkillMiningT1Desc": "Attack against all targets within a narrow 90° arc up to 3.5 m; initially deals 150% active weapon DPS.",
+    "SkillMiningT1Desc": "Attack against all targets within a narrow 90° arc up to 3.5 m; initially deals 90% active weapon DPS.",
     "SkillMiningT1EffectiveDesc": "Attack against all targets within a narrow 90° arc up to 3.5 m; initially deals {effect0}% active weapon DPS.",
 
     "SkillMiningT1CooldownName": "Cooldown Enhancer",
@@ -1228,7 +1229,7 @@
     "SkillMiningT1ImpactDesc": "",
 
     "SkillMiningT1WayBERSERKERName": "Way of the Berserker",
-    "SkillMiningT1WayBERSERKERDesc": "Additionally +100% active weapon DPS.",
+    "SkillMiningT1WayBERSERKERDesc": "Additionally grants +50% active weapon DPS.",
 
     "SkillMiningT1WayGHOSTName": "Way of the Ghost",
     "SkillMiningT1WayGHOSTDesc": "Grants +30% dodge for 3 seconds. Dodge: chance to completely negate damage from all attacks except abilities.",
@@ -1253,7 +1254,7 @@
     "SkillMiningT2WayNURTURERDesc": "Also heals group members within 20 m.",
 
     "SkillMiningT3Name": "Sharpen Edge",
-    "SkillMiningT3Desc": "For 7 s, gain +50% melee weapon damage. Melee weapon hits cause Bleeding for 20 s.",
+    "SkillMiningT3Desc": "For 5 s, gain +50% melee weapon damage. Melee weapon hits cause Bleeding for 20 s.",
     "SkillMiningT3EffectiveDesc": "For {effect0} s, gain +50% melee weapon damage. Melee weapon hits cause Bleeding for 20 s.",
 
     "SkillMiningT3CooldownName": "Cooldown Enhancer",
@@ -1266,10 +1267,10 @@
     "SkillMiningT3ImpactDesc": "",
 
     "SkillMiningT3WayBERSERKERName": "Way of the Berserker",
-    "SkillMiningT3WayBERSERKERDesc": "Additionally +20% damage.",
+    "SkillMiningT3WayBERSERKERDesc": "Additionally grants +40% weapon damage.",
 
     "SkillMiningT3WayASSASSINName": "Way of the Assassin",
-    "SkillMiningT3WayASSASSINDesc": "+75% critical damage.",
+    "SkillMiningT3WayASSASSINDesc": "Additionally grants +40% critical damage.",
 
     "SkillMiningUltName": "A Hard Day in the Mine",
     "SkillMiningUltDesc": "During the status effect, using skills costs no stamina.",
@@ -1332,8 +1333,8 @@
     "SkillBotanyT2WaySTRATEGISTDesc": "−5 s cooldown per blinded target; can reduce cooldown to 0.",
 
     "SkillBotanyT3Name": "Poison Coating",
-    "SkillBotanyT3Desc": "Requires an active melee weapon. Single-target attack: deals 100% active weapon DPS; hit applies Poisoned for 10 s. Base: 85 stamina, 150 s cooldown.",
-    "SkillBotanyT3EffectiveDesc": "Requires an active melee weapon. Single-target attack: deals {effect0}% active weapon DPS; hit applies Poisoned for 10 s. Base: 85 stamina, 150 s cooldown.",
+    "SkillBotanyT3Desc": "Requires an active melee weapon. Single-target attack: deals 125% active weapon DPS; hit applies Poisoned for 10 s. Base: 85 stamina, 120 s cooldown.",
+    "SkillBotanyT3EffectiveDesc": "Requires an active melee weapon. Single-target attack: deals {effect0}% active weapon DPS; hit applies Poisoned for 10 s. Base: 85 stamina, 120 s cooldown.",
 
     "SkillBotanyT3CooldownName": "Cooldown Enhancer",
     "SkillBotanyT3CooldownDesc": "",
@@ -1373,8 +1374,8 @@
     "SkillThieveryP5Desc": "Requires an active ranged weapon. Increases shooting accuracy.",
 
     "SkillThieveryT1Name": "Sixth Sense",
-    "SkillThieveryT1Desc": "Marks all harvestable objects in the area and makes them easier to spot, even through walls, cover, or obstacles. Base duration: 10 s; base cost: 65 AP (stamina).",
-    "SkillThieveryT1EffectiveDesc": "Marks all harvestable objects in the area and makes them easier to spot, even through walls, cover, or obstacles. Base duration: {effect0} s; base cost: 65 AP (stamina).",
+    "SkillThieveryT1Desc": "Marks all harvestable objects in the area and makes them easier to spot, even through walls, cover, or obstacles. Base duration: 10 s; base cost: 65 AP (stamina). Cannot be used during other skills, during skill locks or while using a turret.",
+    "SkillThieveryT1EffectiveDesc": "Marks all harvestable objects in the area and makes them easier to spot, even through walls, cover, or obstacles. Base duration: {effect0} s; base cost: 65 AP (stamina). Cannot be used during other skills, during skill locks or while using a turret.",
 
     "SkillThieveryT1CooldownName": "Cooldown Enhancer",
     "SkillThieveryT1CooldownDesc": "Improves cooldown.",
@@ -1452,7 +1453,7 @@
     "SkillElectronicsP5Desc": "Increases the chance to extend the duration of mental and physical debuffs you apply by 20%. Rank affects the chance, not the extension amount.",
 
     "SkillElectronicsT1Name": "Taste the Arc",
-    "SkillElectronicsT1Desc": "Requires an active ranged weapon. On the next hit: initially +150% weapon damage based on active weapon DPS and Disgusted for 4 s. Base cost: 65 stamina; base cooldown: 50 s.",
+    "SkillElectronicsT1Desc": "Requires an active ranged weapon. On the next hit: initially +70% weapon damage based on active weapon DPS and Disgusted for 4 s. Base cost: 65 stamina; base cooldown: 50 s.",
     "SkillElectronicsT1EffectiveDesc": "Requires an active ranged weapon. On the next hit: initially +{effect0}% weapon damage based on active weapon DPS and Disgusted for 4 s. Base cost: 65 stamina; base cooldown: 50 s.",
 
     "SkillElectronicsT1CooldownName": "Cooldown Enhancer",
@@ -1531,7 +1532,7 @@
     "SkillWoodworkingP5Desc": "Increases the dodge rating bonus.",
 
     "SkillWoodworkingT1Name": "Bleeding Strike",
-    "SkillWoodworkingT1Desc": "Requires an active melee weapon. Attack against all targets within a narrow 90° arc up to 3.5 m: initially grants 100% bonus damage based on active weapon DPS and applies Bleeding for 10 s. Base cost: 65 stamina; base cooldown: 50 s.",
+    "SkillWoodworkingT1Desc": "Requires an active melee weapon. Attack against all targets within a narrow 90° arc up to 3.5 m: initially grants 80% bonus damage based on active weapon DPS and applies Bleeding for 10 s. Base cost: 65 stamina; base cooldown: 50 s.",
     "SkillWoodworkingT1EffectiveDesc": "Requires an active melee weapon. Attack against all targets within a narrow 90° arc up to 3.5 m: initially grants {effect0}% bonus damage based on active weapon DPS and applies Bleeding for 10 s. Base cost: 65 stamina; base cooldown: 50 s.",
 
     "SkillWoodworkingT1CooldownName": "Cooldown Enhancer",
@@ -1569,8 +1570,8 @@
     "SkillWoodworkingT2Way2Desc": "Also applies the status effect to nearby group members. No specific range is given in the tooltip.",
 
     "SkillWoodworkingT3Name": "Sap Rush",
-    "SkillWoodworkingT3Desc": "Grants +50% damage for 6 s.",
-    "SkillWoodworkingT3EffectiveDesc": "Grants +{effect0}% damage for 6 s.",
+    "SkillWoodworkingT3Desc": "Grants +50% damage for 10 s.",
+    "SkillWoodworkingT3EffectiveDesc": "Grants +{effect0}% damage for 10 s.",
 
     "SkillWoodworkingT3CooldownName": "Cooldown Enhancer",
     "SkillWoodworkingT3CooldownDesc": "Improves cooldown.",
@@ -1581,8 +1582,8 @@
     "SkillWoodworkingT3ImpactName": "Impact Enhancer",
     "SkillWoodworkingT3ImpactDesc": "Improves damage bonus.",
 
-    "SkillWoodworkingT3Way1Name": "Way of the Ravager",
-    "SkillWoodworkingT3Way1Desc": "Extends the status effect by 2 s (base 6 s, total 8 s).",
+    "SkillWoodworkingT3Way1Name": "Way of the Unfading",
+    "SkillWoodworkingT3Way1Desc": "Extends the status effect by 5 s.",
 
     "SkillWoodworkingT3Way2Name": "Way of the Shieldbreaker",
     "SkillWoodworkingT3Way2Desc": "On hit: removes the target's shield.",
@@ -1610,8 +1611,8 @@
     "SkillHuntingP5Desc": "Requires an active ranged weapon and a position outside the target's line of sight. Increases critical hit chance and critical damage.",
 
     "SkillHuntingT1Name": "Instinct Override",
-    "SkillHuntingT1Desc": "Requires an active mental debuff. Removes the most recent mental debuff and grants +30% damage for 4 s. Can also be used while affected by a debuff that would prevent skill usage.",
-    "SkillHuntingT1EffectiveDesc": "Requires an active mental debuff. Removes the most recent mental debuff and grants +{effect0}% damage for 4 s. Can also be used while affected by a debuff that would prevent skill usage.",
+    "SkillHuntingT1Desc": "Requires an active mental debuff. Removes the most recent mental debuff and grants +25% damage for 5 s. Can also be used while affected by a debuff that would prevent skill usage.",
+    "SkillHuntingT1EffectiveDesc": "Requires an active mental debuff. Removes the most recent mental debuff and grants +{effect0}% damage for 5 s. Can also be used while affected by a debuff that would prevent skill usage.",
 
     "SkillHuntingT1CooldownName": "Cooldown Enhancer",
     "SkillHuntingT1CooldownDesc": "Improves cooldown.",
@@ -1626,7 +1627,7 @@
     "SkillHuntingT1Way1Desc": "+20% dodge during the status effect.",
 
     "SkillHuntingT1Way2Name": "Way of the Unfading",
-    "SkillHuntingT1Way2Desc": "Extends the status effect by 2 s (base 4 s, total 6 s).",
+    "SkillHuntingT1Way2Desc": "Extends the status effect by 5 s.",
 
     "SkillHuntingT2Name": "Heart Shots",
     "SkillHuntingT2Desc": "Requires an active ranged weapon. Grants +25% critical chance for 6 s.",
@@ -1727,8 +1728,8 @@
     "SkillMechanicsT2Way2Desc": "When the Decoy Robot disappears, it applies Vulnerable for 4 s to all targets within range.",
 
     "SkillMechanicsT3Name": "Blackout",
-    "SkillMechanicsT3Desc": "On the next hit: applies Confused for 3 s, Dazed for 3 s, and Blinded for 2 s. No additional weapon requirement is mentioned in the displayed tooltip.",
-    "SkillMechanicsT3EffectiveDesc": "On the next hit: applies Confused for 3 s, Dazed for {effect1} s, and Blinded for {effect0} s. No additional weapon requirement is mentioned in the displayed tooltip.",
+    "SkillMechanicsT3Desc": "On the next hit: applies Confused for 3 s, Dazed for 3 s, and Blinded for 2 s. No additional weapon requirement is mentioned in the displayed tooltip. Cannot be used during other skills, during skill locks or while using a turret.",
+    "SkillMechanicsT3EffectiveDesc": "On the next hit: applies Confused for 3 s, Dazed for {effect1} s, and Blinded for {effect0} s. No additional weapon requirement is mentioned in the displayed tooltip. Cannot be used during other skills, during skill locks or while using a turret.",
 
     "SkillMechanicsT3CooldownName": "Cooldown Enhancer",
     "SkillMechanicsT3CooldownDesc": "Reduces cooldown.",
@@ -1759,7 +1760,7 @@
     "SkillStreetSmartsP2Desc": "Increases gathering speed when harvesting with crowbars.",
 
     "SkillStreetSmartsP3Name": "Urban Outcast’s Maintenance",
-    "SkillStreetSmartsP3Desc": "Reduces durability loss when harvesting with crowbars. Additionally: While below 25% HP, hits apply Distracted for 4 s. Trigger cooldown depends on rank.",
+    "SkillStreetSmartsP3Desc": "Reduces durability loss when harvesting with crowbars. Additionally: While below 25% HP, hits apply Distracted for 4 s. Trigger cooldown depends on rank. A status effect indicates readiness when HP is below 25% and the cooldown has expired.",
 
     "SkillStreetSmartsP4Name": "Taking Shelter",
     "SkillStreetSmartsP4Desc": "Grants increased stamina regeneration while below 25% HP.",
@@ -1787,8 +1788,8 @@
     "SkillStreetSmartsT1Way2Desc": "Applies Distracted for 4 s.",
 
     "SkillStreetSmartsT2Name": "Ruffian’s Rage",
-    "SkillStreetSmartsT2Desc": "Grants +0.5% damage for each percent of HP missing, for 15 s.",
-    "SkillStreetSmartsT2EffectiveDesc": "Grants +0.5% damage for each percent of HP missing, for {effect0} s.",
+    "SkillStreetSmartsT2Desc": "Grants +1% damage for each percent of HP missing, for 10 s.",
+    "SkillStreetSmartsT2EffectiveDesc": "Grants +1% damage for each percent of HP missing, for {effect0} s.",
 
     "SkillStreetSmartsT2CooldownName": "Cooldown Enhancer",
     "SkillStreetSmartsT2CooldownDesc": "Improves cooldown.",
@@ -1803,10 +1804,10 @@
     "SkillStreetSmartsT2Way1Desc": "Additionally grants +0.5% critical chance for each percent of HP missing.",
 
     "SkillStreetSmartsT2Way2Name": "Way of the Beast",
-    "SkillStreetSmartsT2Way2Desc": "Additionally grants +0.5% critical damage for each percent of HP missing.",
+    "SkillStreetSmartsT2Way2Desc": "Additionally grants +1% critical damage for each percent of HP missing.",
 
     "SkillStreetSmartsT3Name": "Mock and Maim",
-    "SkillStreetSmartsT3Desc": "Requires an active melee weapon. Attack against all targets within a narrow 90° arc up to 3.5 m: deals 400% active weapon DPS; hits apply Vulnerable for 4 s.",
+    "SkillStreetSmartsT3Desc": "Requires an active melee weapon. Attack against all targets within a narrow 90° arc up to 3.5 m: deals 150% active weapon DPS; hits apply Vulnerable for 4 s.",
     "SkillStreetSmartsT3EffectiveDesc": "Requires an active melee weapon. Attack against all targets within a narrow 90° arc up to 3.5 m: deals {effect0}% active weapon DPS; hits apply Vulnerable for 4 s.",
 
     "SkillStreetSmartsT3CooldownName": "Cooldown Enhancer",
@@ -1865,8 +1866,8 @@
     "SkillFlexibleArmorT1Way1Name": "Way of the Vanguard",
     "SkillFlexibleArmorT1Way1Desc": "+7 % shield.",
 
-    "SkillFlexibleArmorT1Way2Name": "Way of the Vindicator",
-    "SkillFlexibleArmorT1Way2Desc": "+5% damage.",
+    "SkillFlexibleArmorT1Way2Name": "Way of the Berserker",
+    "SkillFlexibleArmorT1Way2Desc": "Additionally grants +12% weapon damage.",
 
     "SkillFlexibleArmorT2Name": "Negating Ward",
     "SkillFlexibleArmorT2Desc": "Blocks the next mental or physical debuff. Base duration depends on flexible armor pieces worn. The barrier is consumed after one block. Stamina is refunded if no debuff was blocked.",
@@ -1888,8 +1889,8 @@
     "SkillFlexibleArmorT2Way2Desc": "Can block two additional physical debuffs.",
 
     "SkillFlexibleArmorT3Name": "Outfall",
-    "SkillFlexibleArmorT3Desc": "Grants +10% dodge and +30% damage. Base duration depends on the number of flexible pieces worn according to the table. Afterwards, a follow-up effect applies −20% dodge; its displayed duration with seven pieces is 13 s.",
-    "SkillFlexibleArmorT3EffectiveDesc": "Grants +{effect0}% dodge and +30% damage. Base duration depends on the number of flexible pieces worn according to the table. Afterwards, a follow-up effect applies −20% dodge; its displayed duration with seven pieces is 13 s.",
+    "SkillFlexibleArmorT3Desc": "Grants +10% dodge and +50% damage. Base duration depends on the number of flexible pieces worn according to the table. Afterwards, a follow-up effect applies −20% dodge; its displayed duration with seven pieces is 13 s.",
+    "SkillFlexibleArmorT3EffectiveDesc": "Grants +{effect0}% dodge and +50% damage. Base duration depends on the number of flexible pieces worn according to the table. Afterwards, a follow-up effect applies −20% dodge; its displayed duration with seven pieces is 13 s.",
 
     "SkillFlexibleArmorT3CooldownName": "Cooldown Enhancer",
     "SkillFlexibleArmorT3CooldownDesc": "Improves cooldown.",
@@ -1901,7 +1902,7 @@
     "SkillFlexibleArmorT3ImpactDesc": "Improves dodge.",
 
     "SkillFlexibleArmorT3Way1Name": "Way of the Berserker",
-    "SkillFlexibleArmorT3Way1Desc": "Additionally +15% damage.",
+    "SkillFlexibleArmorT3Way1Desc": "Additionally grants +25% weapon damage.",
 
     "SkillFlexibleArmorT3Way2Name": "Way of the Unburdened",
     "SkillFlexibleArmorT3Way2Desc": "The follow-up effect does not occur.",
@@ -2445,6 +2446,7 @@
     "PlanPerks": "{count} perk points for the entire plan",
     "PlanRequiredLevel": "Required character level: {level}",
     "PlanTooManyUltimates": "The plan requires more than five Ultimate badges; confirmed awards are at 45, 55, 65, 75 and 85.",
+    "ReqGateProgress": "{spent}/{count} spent points",
     "SourceSharedBaseValues": "Shared base values of active skills",
     "StatusPatchConfirmed": "Confirmed by patch 0.7.0.8",
     "TitleKnownIssues": "Known issues",

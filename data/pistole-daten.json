@@ -310,7 +310,7 @@
         "effectKey": "SkillPistolT2Desc",
         "baseStaminaCost": 75,
         "baseCooldownSeconds": 80,
-        "baseActiveWeaponDpsPercent": 150,
+        "baseActiveWeaponDpsPercent": 100,
         "bleedDurationSeconds": 10,
         "requiresActiveWeaponKey": "LabelTreePistolName"
       },
@@ -320,7 +320,7 @@
           "slot": "effect0",
           "metricKey": "MetricExtraActiveWeaponDps",
           "unit": "%",
-          "base": 150
+          "base": 100
         }
       ],
       "effectiveDescriptionKey": "SkillPistolT2EffectiveDesc"
@@ -405,11 +405,11 @@
             "metricKey": "MetricExtraActiveWeaponDps",
             "unit": "%",
             "values": [
-              170,
-              190,
-              210,
-              230,
-              250
+              130.0,
+              160.0,
+              190.0,
+              220.0,
+              250.0
             ]
           }
         ]
@@ -910,35 +910,38 @@
       "skillId": "PISTOLS-T2-IMP",
       "rank": 1,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 170,
+      "value": 130.0,
       "unit": "%"
     },
     {
       "skillId": "PISTOLS-T2-IMP",
       "rank": 2,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 190,
-      "unit": "%"
+      "value": 160.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "PISTOLS-T2-IMP",
       "rank": 3,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 210,
-      "unit": "%"
+      "value": 190.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "PISTOLS-T2-IMP",
       "rank": 4,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 230,
-      "unit": "%"
+      "value": 220.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "PISTOLS-T2-IMP",
       "rank": 5,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 250,
+      "value": 250.0,
       "unit": "%"
     },
     {

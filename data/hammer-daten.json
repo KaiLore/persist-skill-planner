@@ -152,7 +152,7 @@
         "effectKey": "SkillHammerT1Desc",
         "baseStaminaCost": 65,
         "baseCooldownSeconds": 50,
-        "baseActiveWeaponDpsPercent": 100,
+        "baseActiveWeaponDpsPercent": 60,
         "disarmedDurationSeconds": 3,
         "requiresActiveWeaponKey": "LabelTreeHammerName",
         "rangeMeters": 3.5,
@@ -164,7 +164,7 @@
           "slot": "effect0",
           "metricKey": "MetricActiveWeaponDps",
           "unit": "%",
-          "base": 100
+          "base": 60
         }
       ],
       "effectiveDescriptionKey": "SkillHammerT1EffectiveDesc"
@@ -249,11 +249,11 @@
             "metricKey": "MetricActiveWeaponDps",
             "unit": "%",
             "values": [
-              68,
-              76,
-              84,
-              92,
-              100
+              80.0,
+              100.0,
+              120.0,
+              140.0,
+              160.0
             ]
           }
         ]
@@ -312,8 +312,8 @@
         "effectKey": "SkillHammerT2Desc",
         "baseStaminaCost": 75,
         "baseCooldownSeconds": 80,
-        "buffDurationSeconds": 6,
-        "baseDamageBonusPercent": 60,
+        "buffDurationSeconds": 8,
+        "baseDamageBonusPercent": 70,
         "requiresActiveWeaponKey": "LabelTreeHammerName"
       },
       "descriptionKey": "SkillHammerT2Desc",
@@ -322,7 +322,7 @@
           "slot": "effect0",
           "metricKey": "MetricDamageBonus",
           "unit": "%",
-          "base": 60
+          "base": 70
         }
       ],
       "effectiveDescriptionKey": "SkillHammerT2EffectiveDesc"
@@ -407,11 +407,11 @@
             "metricKey": "MetricDamageBonus",
             "unit": "%",
             "values": [
-              58,
-              66,
-              74,
-              82,
-              90
+              84.0,
+              98.0,
+              112.0,
+              126.0,
+              140.0
             ]
           }
         ]
@@ -450,7 +450,8 @@
         "id": "HAMMERS-T2-WAY-2",
         "nameKey": "SkillHammerT2Way2Name",
         "effectKey": "SkillHammerT2Way2Desc",
-        "requiredSkillPoints": 11
+        "requiredSkillPoints": 11,
+        "buffDurationBonusSeconds": 4
       },
       "descriptionKey": "SkillHammerT2Way2Desc"
     },
@@ -470,7 +471,7 @@
         "effectKey": "SkillHammerT3Desc",
         "baseStaminaCost": 85,
         "baseCooldownSeconds": 120,
-        "baseActiveWeaponDpsPercent": 350,
+        "baseActiveWeaponDpsPercent": 175,
         "buffDurationSeconds": 8,
         "requiresActiveWeaponKey": "LabelTreeHammerName",
         "rangeMeters": 3.5,
@@ -482,7 +483,7 @@
           "slot": "effect0",
           "metricKey": "MetricActiveWeaponDps",
           "unit": "%",
-          "base": 350
+          "base": 175
         }
       ],
       "effectiveDescriptionKey": "SkillHammerT3EffectiveDesc"
@@ -567,11 +568,11 @@
             "metricKey": "MetricActiveWeaponDps",
             "unit": "%",
             "values": [
-              390,
-              430,
-              470,
-              510,
-              550
+              210.0,
+              245.0,
+              280.0,
+              315.0,
+              350.0
             ]
           }
         ]
@@ -657,11 +658,11 @@
             "metricKey": "MetricActiveWeaponDps",
             "unit": "%",
             "values": [
-              500,
-              550,
-              600,
-              650,
-              700
+              200.0,
+              260.0,
+              320.0,
+              380.0,
+              440.0
             ]
           },
           {
@@ -807,15 +808,14 @@
       "skillId": "HAMMERS-T2-IMP",
       "rank": 1,
       "metricKey": "MetricDamageBonus",
-      "value": 72.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 84.0,
+      "unit": "%"
     },
     {
       "skillId": "HAMMERS-T2-IMP",
       "rank": 2,
       "metricKey": "MetricDamageBonus",
-      "value": 84.0,
+      "value": 98.0,
       "unit": "%",
       "noteKey": "NoteEstimatedPatchRank"
     },
@@ -823,7 +823,7 @@
       "skillId": "HAMMERS-T2-IMP",
       "rank": 3,
       "metricKey": "MetricDamageBonus",
-      "value": 96.0,
+      "value": 112.0,
       "unit": "%",
       "noteKey": "NoteEstimatedPatchRank"
     },
@@ -831,7 +831,7 @@
       "skillId": "HAMMERS-T2-IMP",
       "rank": 4,
       "metricKey": "MetricDamageBonus",
-      "value": 108.0,
+      "value": 126.0,
       "unit": "%",
       "noteKey": "NoteEstimatedPatchRank"
     },
@@ -839,7 +839,7 @@
       "skillId": "HAMMERS-T2-IMP",
       "rank": 5,
       "metricKey": "MetricDamageBonus",
-      "value": 120.0,
+      "value": 140.0,
       "unit": "%"
     },
     {
@@ -886,35 +886,38 @@
       "skillId": "HAMMERS-T3-IMP",
       "rank": 1,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 390,
+      "value": 210.0,
       "unit": "%"
     },
     {
       "skillId": "HAMMERS-T3-IMP",
       "rank": 2,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 430,
-      "unit": "%"
+      "value": 245.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "HAMMERS-T3-IMP",
       "rank": 3,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 470,
-      "unit": "%"
+      "value": 280.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "HAMMERS-T3-IMP",
       "rank": 4,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 510,
-      "unit": "%"
+      "value": 315.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "HAMMERS-T3-IMP",
       "rank": 5,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 550,
+      "value": 350.0,
       "unit": "%"
     },
     {
@@ -996,35 +999,38 @@
       "skillId": "HAMMERS-ULT",
       "rank": 1,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 500,
+      "value": 200.0,
       "unit": "%"
     },
     {
       "skillId": "HAMMERS-ULT",
       "rank": 2,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 550,
-      "unit": "%"
+      "value": 260.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "HAMMERS-ULT",
       "rank": 3,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 600,
-      "unit": "%"
+      "value": 320.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "HAMMERS-ULT",
       "rank": 4,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 650,
-      "unit": "%"
+      "value": 380.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "HAMMERS-ULT",
       "rank": 5,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 700,
+      "value": 440.0,
       "unit": "%"
     },
     {
@@ -1176,15 +1182,14 @@
       "skillId": "HAMMERS-T1-IMP",
       "rank": 1,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 120.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 80.0,
+      "unit": "%"
     },
     {
       "skillId": "HAMMERS-T1-IMP",
       "rank": 2,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 140.0,
+      "value": 100.0,
       "unit": "%",
       "noteKey": "NoteEstimatedPatchRank"
     },
@@ -1192,7 +1197,7 @@
       "skillId": "HAMMERS-T1-IMP",
       "rank": 3,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 160.0,
+      "value": 120.0,
       "unit": "%",
       "noteKey": "NoteEstimatedPatchRank"
     },
@@ -1200,7 +1205,7 @@
       "skillId": "HAMMERS-T1-IMP",
       "rank": 4,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 180.0,
+      "value": 140.0,
       "unit": "%",
       "noteKey": "NoteEstimatedPatchRank"
     },
@@ -1208,7 +1213,7 @@
       "skillId": "HAMMERS-T1-IMP",
       "rank": 5,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 200.0,
+      "value": 160.0,
       "unit": "%"
     },
     {

@@ -153,13 +153,7 @@
       "effectKey": "SkillWoodworkingT1Desc",
       "baseStaminaCost": 65,
       "baseCooldownSeconds": 50,
-      "baseActiveWeaponDpsPercent": 100,
-      "observedActiveWeaponDpsPercent": 180,
-      "observedEnhancerRanks": {
-        "cooldown": 5,
-        "stamina": 5,
-        "impact": 5
-      },
+      "baseActiveWeaponDpsPercent": 80,
       "requirementKey": "ConditionMeleeWeapon",
       "bleedingDurationSeconds": 10,
       "rangeMeters": 3.5,
@@ -232,11 +226,11 @@
           "metricKey": "MetricActiveWeaponDamage",
           "unit": "%",
           "values": [
-            116,
-            132,
-            148,
-            164,
-            180
+            100.0,
+            120.0,
+            140.0,
+            160.0,
+            180.0
           ]
         }
       ],
@@ -399,7 +393,7 @@
       "effectKey": "SkillWoodworkingT3Desc",
       "baseStaminaCost": 85,
       "baseCooldownSeconds": 120,
-      "buffDurationSeconds": 6,
+      "buffDurationSeconds": 10,
       "damageBonusPercent": 50,
       "unlockDisplayed": 25,
       "descriptionKey": "SkillWoodworkingT3Desc",
@@ -491,6 +485,7 @@
       "nameKey": "SkillWoodworkingT3Way1Name",
       "effectKey": "SkillWoodworkingT3Way1Desc",
       "requiredSkillPoints": 11,
+      "buffDurationBonusSeconds": 5,
       "descriptionKey": "SkillWoodworkingT3Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
@@ -782,35 +777,38 @@
       "skillId": "WOODWORKING-T1-IMP",
       "rank": 1,
       "metricKey": "MetricActiveWeaponDamage",
-      "value": 116,
+      "value": 100.0,
       "unit": "%"
     },
     {
       "skillId": "WOODWORKING-T1-IMP",
       "rank": 2,
       "metricKey": "MetricActiveWeaponDamage",
-      "value": 132,
-      "unit": "%"
+      "value": 120.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "WOODWORKING-T1-IMP",
       "rank": 3,
       "metricKey": "MetricActiveWeaponDamage",
-      "value": 148,
-      "unit": "%"
+      "value": 140.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "WOODWORKING-T1-IMP",
       "rank": 4,
       "metricKey": "MetricActiveWeaponDamage",
-      "value": 164,
-      "unit": "%"
+      "value": 160.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "WOODWORKING-T1-IMP",
       "rank": 5,
       "metricKey": "MetricActiveWeaponDamage",
-      "value": 180,
+      "value": 180.0,
       "unit": "%"
     },
     {

@@ -104,17 +104,9 @@
       "effectKey": "SkillMiningT1Desc",
       "baseStaminaCost": 65,
       "baseCooldownSeconds": 50,
-      "baseDamageWeaponDpsPercent": 150,
-      "observedStaminaCost": 43,
-      "observedCooldownSeconds": 50,
-      "observedDamageWeaponDpsPercent": 300,
-      "observedEnhancerRanks": {
-        "cooldown": 0,
-        "stamina": 4,
-        "impact": 5
-      },
+      "baseDamageWeaponDpsPercent": 90,
       "descriptionKey": "SkillMiningT1Desc",
-      "baseActiveWeaponDpsPercent": 150,
+      "baseActiveWeaponDpsPercent": 90,
       "rangeMeters": 3.5,
       "attackConeDegrees": 90,
       "gate": 0,
@@ -164,7 +156,7 @@
       "requiredSkillPoints": 11,
       "wayOrder": 1,
       "effectKey": "SkillMiningT1WayBERSERKERDesc",
-      "additionalActiveWeaponDpsPercent": 100,
+      "additionalActiveWeaponDpsPercent": 50,
       "descriptionKey": "SkillMiningT1WayBERSERKERDesc",
       "gate": 0
     },
@@ -301,7 +293,7 @@
       "unlockDisplayed": 25,
       "baseStaminaCost": 85,
       "baseCooldownSeconds": 120,
-      "buffDurationSeconds": 7,
+      "buffDurationSeconds": 5,
       "meleeDamageBonusPercent": 50,
       "bleedingDurationSeconds": 20,
       "effectKey": "SkillMiningT3Desc",
@@ -366,7 +358,7 @@
       "wayOrder": 1,
       "requiredSkillPoints": 11,
       "effectKey": "SkillMiningT3WayBERSERKERDesc",
-      "additionalDamageBonusPercent": 20,
+      "additionalDamageBonusPercent": 40,
       "descriptionKey": "SkillMiningT3WayBERSERKERDesc",
       "gate": 0
     },
@@ -381,7 +373,7 @@
       "wayOrder": 2,
       "requiredSkillPoints": 11,
       "effectKey": "SkillMiningT3WayASSASSINDesc",
-      "criticalDamageBonusPercent": 75,
+      "criticalDamageBonusPercent": 40,
       "descriptionKey": "SkillMiningT3WayASSASSINDesc",
       "gate": 0
     },
@@ -670,35 +662,38 @@
       "skillId": "MINING-T1-IMP",
       "rank": 1,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 180,
+      "value": 110.0,
       "unit": "%"
     },
     {
       "skillId": "MINING-T1-IMP",
       "rank": 2,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 210,
-      "unit": "%"
+      "value": 130.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "MINING-T1-IMP",
       "rank": 3,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 240,
-      "unit": "%"
+      "value": 150.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "MINING-T1-IMP",
       "rank": 4,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 270,
-      "unit": "%"
+      "value": 170.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "MINING-T1-IMP",
       "rank": 5,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 300,
+      "value": 190.0,
       "unit": "%"
     },
     {
@@ -785,35 +780,38 @@
       "skillId": "MINING-T3-IMP",
       "rank": 1,
       "metricKey": "EffectDuration",
-      "value": 8,
+      "value": 7.0,
       "unit": "s"
     },
     {
       "skillId": "MINING-T3-IMP",
       "rank": 2,
       "metricKey": "EffectDuration",
-      "value": 9,
-      "unit": "s"
+      "value": 9.0,
+      "unit": "s",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "MINING-T3-IMP",
       "rank": 3,
       "metricKey": "EffectDuration",
-      "value": 10,
-      "unit": "s"
+      "value": 11.0,
+      "unit": "s",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "MINING-T3-IMP",
       "rank": 4,
       "metricKey": "EffectDuration",
-      "value": 11,
-      "unit": "s"
+      "value": 13.0,
+      "unit": "s",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "MINING-T3-IMP",
       "rank": 5,
       "metricKey": "EffectDuration",
-      "value": 12,
+      "value": 15.0,
       "unit": "s"
     },
     {

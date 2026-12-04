@@ -4,7 +4,7 @@
   "label": "Deutsch",
   "texts": {
     "LabelLanguage": "Sprache",
-    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.15.2",
+    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.16.0",
     "TitleCharPlanner": "Charakter & Skill Planner",
     "HintTreeCount": "25 Bäume · Waffen, Berufe, Rüstungen und Sonstiges · offline",
     "LabelCharakterUndBadges": "Charakter und Badges",
@@ -70,11 +70,11 @@
     "HintSkillInteractionDetail": "Linksklick: +1 · Rechtsklick: −1 · Passiva ab 0/10/20 vergebenen Baumpunkten, aktive Fähigkeiten ab 0/10/25 und Ultimate ab 45. Ways benötigen elf investierte Zweigpunkte. Volle Punktebudgets werden bei weiterer Skillvergabe automatisch per Badge erweitert. Strg halten für Effekt-Erklärungen.",
     "ReqWay": "11 P. im Skill",
     "ReqBase": "Basis nötig",
-    "ReqGate": "{count} vergebene P.",
     "ReqStart": "Ab Start",
     "SkillRankLabel": "{name}, Rang {rank} von {max}",
     "WarnSkillPrerequisites": "Voraussetzungen nicht erfüllt. Dieser Skill ist im Plan nicht nutzbar. Investiere die erforderlichen Punkte erneut oder entferne den Skill. Auch abhängige Verstärker und Ways benötigen gültige Voraussetzungen.",
     "TreeCount": "{spent} / {cap} Punkte · {nodes} Knoten · einzeln ab Charakterstufe {level}",
+    "ReqGate": "{count} vergebene P.",
     "ArmorScenario": "Werte bei {count} Teilen: {name} (Rüstungsszenario)",
     "BadgePlanned": "{badge} eingeplant",
     "BadgeExpanded": "Baumlevel: {from} → {to}",
@@ -123,7 +123,8 @@
     "SourceUserReadout": "Im Spiel abgelesen",
 
     "TitleSources": "Quellen und Regeln",
-    "PatchDataStatus": "Datenstand: Spielpatch 0.7.0.8. Freischaltungen verwenden ausgegebene Skillpunkte. Nicht vollständig veröffentlichte Rangstaffeln sind als Schätzwerte mit ≈ gekennzeichnet.",
+    "PatchDataStatus": "Datenstand: Spielpatch 0.7.0.9. Freischaltungen verwenden ausgegebene Skillpunkte. Nicht vollständig veröffentlichte Rangstaffeln sind als Schätzwerte mit ≈ gekennzeichnet.",
+    "RulePatch0709": "Patch 0.7.0.9: Maschinengewehre haben +10 % zufällige Streuungsabweichung und ein angepasstes festes Muster. Titan Turret hat bei längeren Salven bis zu 13 % weniger zufällige Streuung. Blackout und Sixth Sense können nicht während anderer Fähigkeiten, bei Fähigkeitsblockade oder an einem Geschütz eingesetzt werden.",
     "RulePatchExtras": "Patch 0.7.0.8: Survival-Waffenschaden je Bonuslevel 3/4/5/6/7 %. Kritischer Schaden und Kopfschussschaden als Perks insgesamt 8/13/16 %. Die medizinische Grund-Anwendungszeit beträgt 1 s; medizinische Grundheilung steigt um 20 %. Offensivmods und Nahrungsbuffs wurden ebenfalls angepasst. Modifikationen (T1/T2/T3): Lethal kritischer Schaden 2/4/8 %, Davidic Waffenschaden gegen Elite/Bosse 4/8/16 %, Predator gegen Nicht-Elite-Tiere 5/10/20 %, Ruthless gegen Nicht-Elite-NPCs 4/8/16 %, Homicidal gegen Spieler 3/6/12 %. Nahrung: Waffenschaden 5/10/20 %, kritische Trefferchance 3/6/12 %.",
     "PatchCombatRules": "Spielpatch 0.7.0.0: Schadensboni werden innerhalb desselben Keyword-Buckets addiert und zwischen Buckets multipliziert. Der Planner berechnet keine vollständigen Kampfschäden. Blutung, Feuer und Gift umgehen Schilde. Genauigkeit beeinflusst Streuung und Kamerarückstoß; der frühere Rückstoß-Stat entfällt. Waffenspecials bleiben davon getrennt: Alle Schrotflinten besitzen Streuschuss (kegelförmige Projektile) und Rückstoß (Zurückstoßen von Nicht-Spielern); Schwerter besitzen Riposte und Momentum. Bei Fähigkeiten mit aktiven Waffen-DPS ist der Wert im Charaktermenü mit gezogener passender Waffe maßgeblich, nicht die DPS im Gegenstands-Tooltip. Buffs werden im Charaktermenü geprüft.",
     "RuleMeleeGeometry": "Seit 0.7.0.6 haben Nahkampfwaffen einen 90°-Angriffswinkel. Normale Nahkampf-Skillangriffe verwenden 3,5 m Reichweite und einen schmalen 90°-Bogen. Hurricane Blade und Berserker Spirit treffen im weiten 180°-Bogen, Bringing the Pain rund um dich (360°). Curare Curse trifft mit Nahkampfwaffen rund um dich (360°). Resurrection und Suppressive Fire haben 3,5 m Reichweite. No One Left Behind wirkt seit 0.7.0.8 auf Gruppenmitglieder im Umkreis von 8 m. Titan Turret profitiert seit dem Bugfix von +25 % Schaden gegen Verwundbare Ziele.",
@@ -236,7 +237,7 @@
     "SkillAssaultRifleT1Way1Desc": "Verlängert den Statuseffekt um 3 s.",
 
     "SkillAssaultRifleT1Way2Name": "Weg des Berserkers",
-    "SkillAssaultRifleT1Way2Desc": "Zusätzlich +25 % Schaden.",
+    "SkillAssaultRifleT1Way2Desc": "Zusätzlich +30 % Waffenschaden.",
 
     "SkillAssaultRifleT2Name": "Todesschuss",
     "SkillAssaultRifleT2Desc": "Der nächste Treffer verursacht zusätzlich 150 % aktive Waffen-DPS. Bei Kopfschuss wird kritischer Schaden angewendet.",
@@ -334,7 +335,7 @@
     "SkillMachineGunT2Way2Desc": "Verlängert den Statuseffekt um 5 s.",
 
     "SkillMachineGunT3Name": "Sperrfeuer",
-    "SkillMachineGunT3Desc": "Gewährt für 10 s +30 % Schaden. Treffer auf ein Ziel oder nahe Objekte wenden Unterdrückt für 6 s an.",
+    "SkillMachineGunT3Desc": "Gewährt für 10 s +20 % Schaden. Treffer auf ein Ziel oder nahe Objekte wenden Unterdrückt für 6 s an.",
     "SkillMachineGunT3EffectiveDesc": "Gewährt für 10 s +{effect0} % Schaden. Treffer auf ein Ziel oder nahe Objekte wenden Unterdrückt für 6 s an.",
 
     "SkillMachineGunT3CooldownName": "Abklingzeitverstärker",
@@ -391,7 +392,7 @@
     "SkillPistolT1Way2Desc": "Treffer verursachen Verwundbar für 3 s.",
 
     "SkillPistolT2Name": "Arterienschuss",
-    "SkillPistolT2Desc": "Der nächste Treffer verursacht zusätzlich 150 % aktive Waffen-DPS und Blutung für 10 s.",
+    "SkillPistolT2Desc": "Der nächste Treffer verursacht zusätzlich 100 % aktive Waffen-DPS und Blutung für 10 s.",
     "SkillPistolT2EffectiveDesc": "Der nächste Treffer verursacht zusätzlich {effect0} % aktive Waffen-DPS und Blutung für 10 s.",
 
     "SkillPistolT2CooldownName": "Abklingzeitverstärker",
@@ -448,8 +449,8 @@
     "SkillRevolverP4Desc": "Treffer mit aktivem Revolver haben eine Chance, als Kopfschuss zu zählen.",
 
     "SkillRevolverT1Name": "Atemkontrolle",
-    "SkillRevolverT1Desc": "Gewährt für 7 s +50 % Genauigkeit und +25 % Kopfschussschaden. Seit 0.7.0.0 entfällt der Rückstoß-Stat; mögliche Änderungen der Genauigkeitswerte sind noch nicht geprüft.",
-    "SkillRevolverT1EffectiveDesc": "Gewährt für 7 s +50 % Genauigkeit und +{effect0} % Kopfschussschaden. Seit 0.7.0.0 entfällt der Rückstoß-Stat; mögliche Änderungen der Genauigkeitswerte sind noch nicht geprüft.",
+    "SkillRevolverT1Desc": "Gewährt für 10 s +50 % Genauigkeit und +25 % Kopfschussschaden. Seit 0.7.0.0 entfällt der Rückstoß-Stat; mögliche Änderungen der Genauigkeitswerte sind noch nicht geprüft.",
+    "SkillRevolverT1EffectiveDesc": "Gewährt für 10 s +50 % Genauigkeit und +{effect0} % Kopfschussschaden. Seit 0.7.0.0 entfällt der Rückstoß-Stat; mögliche Änderungen der Genauigkeitswerte sind noch nicht geprüft.",
 
     "SkillRevolverT1CooldownName": "Abklingzeitverstärker",
     "SkillRevolverT1CooldownDesc": "Verbessert Abklingzeit.",
@@ -486,7 +487,7 @@
     "SkillRevolverT2Way2Desc": "Zählt als kritischer Treffer.",
 
     "SkillRevolverT3Name": "Neutralisierender Schuss",
-    "SkillRevolverT3Desc": "Der nächste Treffer verursacht zusätzlich 175 % aktive Waffen-DPS und neutralisiert das Ziel: Entfernt alle Statuseffekte und unterbricht jede Fähigkeitskanalisierung.",
+    "SkillRevolverT3Desc": "Der nächste Treffer verursacht zusätzlich 130 % aktive Waffen-DPS und neutralisiert das Ziel: Entfernt alle Statuseffekte und unterbricht jede Fähigkeitskanalisierung.",
     "SkillRevolverT3EffectiveDesc": "Der nächste Treffer verursacht zusätzlich {effect0} % aktive Waffen-DPS und neutralisiert das Ziel: Entfernt alle Statuseffekte und unterbricht jede Fähigkeitskanalisierung.",
 
     "SkillRevolverT3CooldownName": "Abklingzeitverstärker",
@@ -524,8 +525,8 @@
     "SkillRifleP4Desc": "Erhöht den Schaden beim ersten Schuss nach 3 s ohne Angriff mit aktivem Gewehr.",
 
     "SkillRifleT1Name": "Punktgenaue Präzision",
-    "SkillRifleT1Desc": "Gewährt für 8 s +30 % Kopfschussschaden und +50 % Genauigkeit.",
-    "SkillRifleT1EffectiveDesc": "Gewährt für 8 s +{effect0} % Kopfschussschaden und +50 % Genauigkeit.",
+    "SkillRifleT1Desc": "Gewährt für 7 s +30 % Kopfschussschaden und +50 % Genauigkeit.",
+    "SkillRifleT1EffectiveDesc": "Gewährt für 7 s +{effect0} % Kopfschussschaden und +50 % Genauigkeit.",
 
     "SkillRifleT1CooldownName": "Abklingzeitverstärker",
     "SkillRifleT1CooldownDesc": "Verbessert Abklingzeit.",
@@ -562,7 +563,7 @@
     "SkillRifleT2Way2Desc": "Treffer wenden Verwundbar für 5 s an.",
 
     "SkillRifleT3Name": "Roter Nebel",
-    "SkillRifleT3Desc": "Der nächste Treffer verursacht zusätzlich 150 % aktive Waffen-DPS sowie Blutung für 20 s.",
+    "SkillRifleT3Desc": "Der nächste Treffer verursacht zusätzlich 170 % aktive Waffen-DPS sowie Blutung für 20 s.",
     "SkillRifleT3EffectiveDesc": "Der nächste Treffer verursacht zusätzlich {effect0} % aktive Waffen-DPS sowie Blutung für 20 s.",
 
     "SkillRifleT3CooldownName": "Abklingzeitverstärker",
@@ -575,7 +576,7 @@
     "SkillRifleT3ImpactDesc": "Verbessert Zusätzliche aktive Waffen-DPS.",
 
     "SkillRifleT3Way1Name": "Weg des Pirschers",
-    "SkillRifleT3Way1Desc": "Zieht einen einzelnen Feind, ohne Aggro bei anderen Feinden in der Nähe auszulösen.",
+    "SkillRifleT3Way1Desc": "Der Angriff verursacht 170 % aktive Waffen-DPS und zieht einen einzelnen Gegner, ohne Aggro bei Gegnern in der Nähe auszulösen.",
 
     "SkillRifleT3Way2Name": "Weg des Fallenstellers",
     "SkillRifleT3Way2Desc": "Kopfschüsse wenden Gelähmt für 6 s an.",
@@ -597,7 +598,7 @@
     "SkillShotgunP3Desc": "Reduziert den Haltbarkeitsverlust beim Schießen mit aktivem Schrotflinte.",
 
     "SkillShotgunP4Name": "Krit-Festival",
-    "SkillShotgunP4Desc": "Schüsse haben eine rangabhängige Chance, für 6 s +20 % verursachten kritischen Schaden zu gewähren. Höchstens einmal pro Sekunde auslösbar und bis zu 5-mal stapelbar.",
+    "SkillShotgunP4Desc": "Schüsse können mit rangabhängiger Chance für 6 s +20 % kritischen Schaden gewähren. Bis zu 5-mal stapelbar; höchstens eine Auslösung pro Sekunde.",
 
     "SkillShotgunT1Name": "Abzugs-Kontrolle",
     "SkillShotgunT1Desc": "Gewährt für 12 s +20 % kritische Trefferchance.",
@@ -619,7 +620,7 @@
     "SkillShotgunT1Way2Desc": "Zusätzlich +30 % kritischer Schaden.",
 
     "SkillShotgunT2Name": "Friedenswächter",
-    "SkillShotgunT2Desc": "Der nächste Treffer verursacht zusätzlich 150 % aktive Waffen-DPS und Entwaffnet für 4 s.",
+    "SkillShotgunT2Desc": "Der nächste Treffer verursacht zusätzlich 100 % aktive Waffen-DPS und Entwaffnet für 4 s.",
     "SkillShotgunT2EffectiveDesc": "Der nächste Treffer verursacht zusätzlich {effect0} % aktive Waffen-DPS und Entwaffnet für 4 s.",
 
     "SkillShotgunT2CooldownName": "Abklingzeitverstärker",
@@ -752,7 +753,7 @@
     "SkillAxeP4Desc": "Henker löst aus, wenn die HP des Ziels unter dem rangabhängigen Schwellenwert liegen.",
 
     "SkillAxeT1Name": "Baum fällt!",
-    "SkillAxeT1Desc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit 150 % aktiver Waffen-DPS an. Treffer schlagen Nicht-Spieler zurück.",
+    "SkillAxeT1Desc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit 80 % aktiver Waffen-DPS an. Treffer schlagen Nicht-Spieler zurück.",
     "SkillAxeT1EffectiveDesc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit {effect0} % aktiver Waffen-DPS an. Treffer schlagen Nicht-Spieler zurück.",
 
     "SkillAxeT1CooldownName": "Abklingzeitverstärker",
@@ -771,7 +772,7 @@
     "SkillAxeT1Way2Desc": "Bei einem Treffer erhältst du für 5 s +30 % kritische Trefferchance.",
 
     "SkillAxeT2Name": "Erschöpfender Angriff",
-    "SkillAxeT2Desc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit 250 % aktiver Waffen-DPS an und verursacht Verkrüppelt für 4 s. Ein kritischer Treffer gewährt für 5 s +25 % kritischen Schaden.",
+    "SkillAxeT2Desc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit 140 % aktiver Waffen-DPS an und verursacht Verkrüppelt für 4 s. Ein kritischer Treffer gewährt für 5 s +25 % kritischen Schaden.",
     "SkillAxeT2EffectiveDesc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit {effect0} % aktiver Waffen-DPS an und verursacht Verkrüppelt für {effect1} s. Ein kritischer Treffer gewährt für {effect2} s +{effect3} % kritischen Schaden.",
 
     "SkillAxeT2CooldownName": "Abklingzeitverstärker",
@@ -828,7 +829,7 @@
     "SkillHammerP4Desc": "Erhöht den Raserei-Gewinn mit aktivem Hammer.",
 
     "SkillHammerT1Name": "Knochenbrecher",
-    "SkillHammerT1Desc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit 100 % aktiver Waffen-DPS an. Treffer verursachen Entwaffnet für 3 s.",
+    "SkillHammerT1Desc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit 60 % aktiver Waffen-DPS an. Treffer verursachen Entwaffnet für 3 s.",
     "SkillHammerT1EffectiveDesc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit {effect0} % aktiver Waffen-DPS an. Treffer verursachen Entwaffnet für 3 s.",
 
     "SkillHammerT1CooldownName": "Abklingzeitverstärker",
@@ -847,8 +848,8 @@
     "SkillHammerT1Way2Desc": "Verlängert Entwaffnet um 3 s.",
 
     "SkillHammerT2Name": "Provozierende Treffer",
-    "SkillHammerT2Desc": "Gewährt für 6 s +60 % Schaden.",
-    "SkillHammerT2EffectiveDesc": "Gewährt für 6 s +{effect0} % Schaden.",
+    "SkillHammerT2Desc": "Gewährt für 8 s +70 % Schaden.",
+    "SkillHammerT2EffectiveDesc": "Gewährt für 8 s +{effect0} % Schaden.",
 
     "SkillHammerT2CooldownName": "Abklingzeitverstärker",
     "SkillHammerT2CooldownDesc": "Verbessert Abklingzeit.",
@@ -863,10 +864,10 @@
     "SkillHammerT2Way1Desc": "Treffer verursachen Verwirrt für 4 s.",
 
     "SkillHammerT2Way2Name": "Weg des Unvergänglichen",
-    "SkillHammerT2Way2Desc": "Verlängert den Statuseffekt um 3 s.",
+    "SkillHammerT2Way2Desc": "Verlängert den Statuseffekt um 4 s.",
 
     "SkillHammerT3Name": "Aggressiver Ansturm",
-    "SkillHammerT3Desc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit 350 % aktiver Waffen-DPS an. Ignoriert für 8 s negative Bewegungsgeschwindigkeitseffekte durch verlangsamende Debuffs.",
+    "SkillHammerT3Desc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit 175 % aktiver Waffen-DPS an. Ignoriert für 8 s negative Bewegungsgeschwindigkeitseffekte durch verlangsamende Debuffs.",
     "SkillHammerT3EffectiveDesc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit {effect0} % aktiver Waffen-DPS an. Ignoriert für 8 s negative Bewegungsgeschwindigkeitseffekte durch verlangsamende Debuffs.",
 
     "SkillHammerT3CooldownName": "Abklingzeitverstärker",
@@ -942,7 +943,7 @@
     "SkillKnifeT2Way2Desc": "Gewährt für 6 s +20 % Ausweichen.",
 
     "SkillKnifeT3Name": "Todgeweiht",
-    "SkillKnifeT3Desc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit 225 % aktiver Waffen-DPS an. Treffer verursachen Vergiftet für 10 s.",
+    "SkillKnifeT3Desc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit 100 % aktiver Waffen-DPS an. Treffer verursachen Vergiftet für 10 s.",
     "SkillKnifeT3EffectiveDesc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit {effect0} % aktiver Waffen-DPS an. Treffer verursachen Vergiftet für 10 s.",
 
     "SkillKnifeT3CooldownName": "Abklingzeitverstärker",
@@ -955,7 +956,7 @@
     "SkillKnifeT3ImpactDesc": "Verbessert Aktive Waffen-DPS.",
 
     "SkillKnifeT3Way1Name": "Weg des Peinigers",
-    "SkillKnifeT3Way1Desc": "Fügt +100 % aktive Waffen-DPS pro Debuff auf dem Ziel hinzu.",
+    "SkillKnifeT3Way1Desc": "Zusätzlich +50 % aktive Waffen-DPS je Debuff auf dem Ziel.",
 
     "SkillKnifeT3Way2Name": "Way of the Petrifier",
     "SkillKnifeT3Way2Desc": "Treffer verursachen Betäubt für 3 s.",
@@ -980,7 +981,7 @@
     "SkillSwordP4Desc": "Erhöht den Riposte-Schaden mit aktivem Schwert.",
 
     "SkillSwordT1Name": "Wilde HIebe",
-    "SkillSwordT1Desc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit 120 % aktiver Waffen-DPS an. Gibt 5 Ausdauer zurück und heilt 10 % fehlende HP pro getroffenem und beschädigtem Ziel.",
+    "SkillSwordT1Desc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit 70 % aktiver Waffen-DPS an. Gibt 5 Ausdauer zurück und heilt 10 % fehlende HP pro getroffenem und beschädigtem Ziel.",
     "SkillSwordT1EffectiveDesc": "Greift alle Ziele im schmalen 90°-Bogen bis 3,5 m mit {effect0} % aktiver Waffen-DPS an. Gibt 5 Ausdauer zurück und heilt 10 % fehlende HP pro getroffenem und beschädigtem Ziel.",
 
     "SkillSwordT1CooldownName": "Abklingzeitverstärker",
@@ -1037,7 +1038,7 @@
     "SkillSwordT3Way2Desc": "Immunität gegen physische Debuffs während des Statuseffekts.",
 
     "SkillSwordUltName": "Orkanklinge",
-    "SkillSwordUltDesc": "Drei Angriffe gegen alle Ziele in einem weiten 180°-Bogen. Jeder Angriff trifft bis zu doppelt so viele Ziele wie die Waffe. Treffer wenden Gelähmt für 4 s an. Während der Angriffe +100 % Ausweichen; ignoriert Fähigkeiten, die normalerweise Ausweichen ignorieren.",
+    "SkillSwordUltDesc": "Drei Angriffe gegen alle Ziele in einem weiten 180°-Bogen bis 5 m. Jeder Angriff trifft bis zu doppelt so viele Ziele wie die Waffe. Treffer wenden Gelähmt für 4 s an. Während der Angriffe +100 % Ausweichen; ignoriert Fähigkeiten, die normalerweise Ausweichen ignorieren.",
 
     "LabelTreeSwordName": "Schwert",
 
@@ -1078,8 +1079,8 @@
     "SkillFishingT1WayABHORRENTDesc": "Angewidert hält 2 s länger an.",
 
     "SkillFishingT2Name": "Standfest",
-    "SkillFishingT2Desc": "Blockiert 10 s lang neue physische Debuffs. Entfernt keine bestehenden Debuffs. Basis: 75 Ausdauer, 100 s Abklingzeit.",
-    "SkillFishingT2EffectiveDesc": "Blockiert {effect0} s lang neue physische Debuffs. Entfernt keine bestehenden Debuffs. Basis: 75 Ausdauer, 100 s Abklingzeit.",
+    "SkillFishingT2Desc": "Blockiert 10 s lang neue physische Debuffs. Entfernt keine bestehenden Debuffs. Basis: 75 Ausdauer, 80 s Abklingzeit.",
+    "SkillFishingT2EffectiveDesc": "Blockiert {effect0} s lang neue physische Debuffs. Entfernt keine bestehenden Debuffs. Basis: 75 Ausdauer, 80 s Abklingzeit.",
 
     "SkillFishingT2CooldownName": "Abklingzeit",
     "SkillFishingT2CooldownDesc": "Verringert die Abklingzeit.",
@@ -1097,8 +1098,8 @@
     "SkillFishingT2WayBASTIONDesc": "Ein blockierter Debuff gewährt +25 % Schadensreduktion für 5 s.",
 
     "SkillFishingT3Name": "Sauberer Fang",
-    "SkillFishingT3Desc": "Benötigt eine aktive Fernkampfwaffe. Nächster Treffer: zusätzlich 100 % aktive Waffen-DPS und Neutralisiert. Basis: 85 Ausdauer, 150 s Abklingzeit.",
-    "SkillFishingT3EffectiveDesc": "Benötigt eine aktive Fernkampfwaffe. Nächster Treffer: zusätzlich {effect0} % aktive Waffen-DPS und Neutralisiert. Basis: 85 Ausdauer, 150 s Abklingzeit.",
+    "SkillFishingT3Desc": "Benötigt eine aktive Fernkampfwaffe. Nächster Treffer: zusätzlich 100 % aktive Waffen-DPS und Neutralisiert. Basis: 85 Ausdauer, 120 s Abklingzeit.",
+    "SkillFishingT3EffectiveDesc": "Benötigt eine aktive Fernkampfwaffe. Nächster Treffer: zusätzlich {effect0} % aktive Waffen-DPS und Neutralisiert. Basis: 85 Ausdauer, 120 s Abklingzeit.",
 
     "SkillFishingT3CooldownName": "Abklingzeit",
     "SkillFishingT3CooldownDesc": "Verstärkt den zugehörigen aktiven Skill. Benötigt dessen Basispunkt.",
@@ -1136,8 +1137,8 @@
     "SkillConstructionP5Desc": "Während du stillstehst",
 
     "SkillConstructionT1Name": "Wiederaufbau",
-    "SkillConstructionT1Desc": "Entfernt den letzten physischen Debuff. Gewährt für 4 Sekunden erhöhten Schaden.",
-    "SkillConstructionT1EffectiveDesc": "Entfernt den letzten physischen Debuff. Gewährt für 4 Sekunden erhöhten Schaden. Schadensbonus des Statuseffekts: {effect0} %.",
+    "SkillConstructionT1Desc": "Entfernt den letzten physischen Debuff. Gewährt für 5 Sekunden erhöhten Schaden.",
+    "SkillConstructionT1EffectiveDesc": "Entfernt den letzten physischen Debuff. Gewährt für 5 Sekunden erhöhten Schaden. Schadensbonus des Statuseffekts: {effect0} %.",
 
     "SkillConstructionT1CooldownName": "Abklingzeitverstärker",
     "SkillConstructionT1CooldownDesc": "",
@@ -1152,7 +1153,7 @@
     "SkillConstructionT1WayBASTIONDesc": "+20 % Schadensreduzierung während des Statuseffekts.",
 
     "SkillConstructionT1WayUNFADINGName": "Weg des Unvergänglichen",
-    "SkillConstructionT1WayUNFADINGDesc": "+2 Sekunden Statuseffektdauer; insgesamt 6 Sekunden.",
+    "SkillConstructionT1WayUNFADINGDesc": "Verlängert den Statuseffekt um 5 s.",
 
     "SkillConstructionT2Name": "Hart im Nehmen",
     "SkillConstructionT2Desc": "Gewährt für 15 Sekunden +10 % Schadensreduzierung.",
@@ -1215,7 +1216,7 @@
     "SkillMiningP5Desc": "Wenn Ausweichen ausgelöst wird",
 
     "SkillMiningT1Name": "Erzbrecher",
-    "SkillMiningT1Desc": "Angriff gegen alle Ziele im schmalen 90°-Bogen bis 3,5 m; ursprünglich 150 % aktive Waffen-DPS.",
+    "SkillMiningT1Desc": "Angriff gegen alle Ziele im schmalen 90°-Bogen bis 3,5 m; ursprünglich 90 % aktive Waffen-DPS.",
     "SkillMiningT1EffectiveDesc": "Angriff gegen alle Ziele im schmalen 90°-Bogen bis 3,5 m; {effect0} % aktive Waffen-DPS.",
 
     "SkillMiningT1CooldownName": "Abklingzeitverstärker",
@@ -1228,7 +1229,7 @@
     "SkillMiningT1ImpactDesc": "",
 
     "SkillMiningT1WayBERSERKERName": "Weg des Berserkers",
-    "SkillMiningT1WayBERSERKERDesc": "Zusätzlich +100 % aktive Waffen-DPS.",
+    "SkillMiningT1WayBERSERKERDesc": "Zusätzlich +50 % aktive Waffen-DPS.",
 
     "SkillMiningT1WayGHOSTName": "Weg des Geistes",
     "SkillMiningT1WayGHOSTDesc": "Gewährt für 3 Sekunden +30 % Ausweichen. Ausweichen: Chance, Schaden von allen Angriffen außer Fähigkeiten vollständig zu negieren.",
@@ -1253,7 +1254,7 @@
     "SkillMiningT2WayNURTURERDesc": "Heilt auch Gruppenmitglieder im Umkreis von 20 m.",
 
     "SkillMiningT3Name": "Schneide schärfen",
-    "SkillMiningT3Desc": "Für 7 s +50 % Schaden mit Nahkampfwaffen. Treffer mit Nahkampfwaffen verursachen Blutung für 20 s.",
+    "SkillMiningT3Desc": "Für 5 s +50 % Schaden mit Nahkampfwaffen. Treffer mit Nahkampfwaffen verursachen Blutung für 20 s.",
     "SkillMiningT3EffectiveDesc": "Für {effect0} s +50 % Schaden mit Nahkampfwaffen. Treffer mit Nahkampfwaffen verursachen Blutung für 20 s.",
 
     "SkillMiningT3CooldownName": "Abklingzeitverstärker",
@@ -1266,10 +1267,10 @@
     "SkillMiningT3ImpactDesc": "",
 
     "SkillMiningT3WayBERSERKERName": "Weg des Berserkers",
-    "SkillMiningT3WayBERSERKERDesc": "Zusätzlich +20 % Schaden.",
+    "SkillMiningT3WayBERSERKERDesc": "Zusätzlich +40 % Waffenschaden.",
 
     "SkillMiningT3WayASSASSINName": "Weg des Assassinen",
-    "SkillMiningT3WayASSASSINDesc": "+75 % kritischer Schaden.",
+    "SkillMiningT3WayASSASSINDesc": "Zusätzlich +40 % kritischer Schaden.",
 
     "SkillMiningUltName": "Ein harter Tag in der Mine",
     "SkillMiningUltDesc": "Während des Statuseffekts kostet das Einsetzen von Fähigkeiten keine Ausdauer.",
@@ -1332,8 +1333,8 @@
     "SkillBotanyT2WaySTRATEGISTDesc": "−5 s Abklingzeit je geblendetem Ziel; kann Abklingzeit auf 0 senken.",
 
     "SkillBotanyT3Name": "Giftbeschichtung",
-    "SkillBotanyT3Desc": "Benötigt eine aktive Nahkampfwaffe. Angriff gegen ein einzelnes Ziel: verursacht 100 % aktive Waffen-DPS; Treffer verursacht Vergiftet für 10 s. Basis: 85 Ausdauer, 150 s Abklingzeit.",
-    "SkillBotanyT3EffectiveDesc": "Benötigt eine aktive Nahkampfwaffe. Angriff gegen ein einzelnes Ziel: verursacht {effect0} % aktive Waffen-DPS; Treffer verursacht Vergiftet für 10 s. Basis: 85 Ausdauer, 150 s Abklingzeit.",
+    "SkillBotanyT3Desc": "Benötigt eine aktive Nahkampfwaffe. Angriff gegen ein einzelnes Ziel: verursacht 125 % aktive Waffen-DPS; Treffer verursacht Vergiftet für 10 s. Basis: 85 Ausdauer, 120 s Abklingzeit.",
+    "SkillBotanyT3EffectiveDesc": "Benötigt eine aktive Nahkampfwaffe. Angriff gegen ein einzelnes Ziel: verursacht {effect0} % aktive Waffen-DPS; Treffer verursacht Vergiftet für 10 s. Basis: 85 Ausdauer, 120 s Abklingzeit.",
 
     "SkillBotanyT3CooldownName": "Abklingzeitverstärker",
     "SkillBotanyT3CooldownDesc": "",
@@ -1373,8 +1374,8 @@
     "SkillThieveryP5Desc": "Benötigt aktive Fernkampfwaffe. Erhöht Genauigkeit beim Schießen.",
 
     "SkillThieveryT1Name": "Sechster Sinn",
-    "SkillThieveryT1Desc": "Markiert alle erntbaren Objekte im Gebiet und macht sie leichter erkennbar, auch hinter Wänden, Deckung oder Hindernissen. Grunddauer: 10 s; Grundkosten: 65 AP (Ausdauer).",
-    "SkillThieveryT1EffectiveDesc": "Markiert alle erntbaren Objekte im Gebiet und macht sie leichter erkennbar, auch hinter Wänden, Deckung oder Hindernissen. Grunddauer: {effect0} s; Grundkosten: 65 AP (Ausdauer).",
+    "SkillThieveryT1Desc": "Markiert alle erntbaren Objekte im Gebiet und macht sie leichter erkennbar, auch hinter Wänden, Deckung oder Hindernissen. Grunddauer: 10 s; Grundkosten: 65 AP (Ausdauer). Nicht während anderer Fähigkeiten, bei Fähigkeitsblockade oder an einem Geschütz nutzbar.",
+    "SkillThieveryT1EffectiveDesc": "Markiert alle erntbaren Objekte im Gebiet und macht sie leichter erkennbar, auch hinter Wänden, Deckung oder Hindernissen. Grunddauer: {effect0} s; Grundkosten: 65 AP (Ausdauer). Nicht während anderer Fähigkeiten, bei Fähigkeitsblockade oder an einem Geschütz nutzbar.",
 
     "SkillThieveryT1CooldownName": "Abklingzeitverstärker",
     "SkillThieveryT1CooldownDesc": "Verstärkt abklingzeit.",
@@ -1452,7 +1453,7 @@
     "SkillElectronicsP5Desc": "Erhöht die Chance, beim Anwenden mentaler Debuffs und physischer Debuffs deren Dauer um 20 % zu verlängern. Die Rangwerte verändern die Chance, nicht die Verlängerung.",
 
     "SkillElectronicsT1Name": "Schmeck den Lichtbogen",
-    "SkillElectronicsT1Desc": "Benötigt eine aktive Fernkampfwaffe. Beim nächsten Treffer: ursprünglich +150 % Waffenschaden anhand aktiver Waffen-DPS und Angewidert für 4 s. Grundkosten: 65 Ausdauer; Grund-Abklingzeit: 50 s.",
+    "SkillElectronicsT1Desc": "Benötigt eine aktive Fernkampfwaffe. Beim nächsten Treffer: ursprünglich +70 % Waffenschaden anhand aktiver Waffen-DPS und Angewidert für 4 s. Grundkosten: 65 Ausdauer; Grund-Abklingzeit: 50 s.",
     "SkillElectronicsT1EffectiveDesc": "Benötigt eine aktive Fernkampfwaffe. Beim nächsten Treffer: +{effect0} % Waffenschaden anhand aktiver Waffen-DPS und Angewidert für 4 s. Grundkosten: 65 Ausdauer; Grund-Abklingzeit: 50 s.",
 
     "SkillElectronicsT1CooldownName": "Abklingzeitverstärker",
@@ -1531,7 +1532,7 @@
     "SkillWoodworkingP5Desc": "Erhöht den Bonus auf Ausweichwertung.",
 
     "SkillWoodworkingT1Name": "Blutender Schlag",
-    "SkillWoodworkingT1Desc": "Benötigt aktive Nahkampfwaffe. Angriff gegen alle Ziele im schmalen 90°-Bogen bis 3,5 m: ursprünglich 100 % Bonus anhand aktiver Waffen-DPS und Blutung für 10 s. Grundkosten: 65 Ausdauer; Grund-Abklingzeit: 50 s.",
+    "SkillWoodworkingT1Desc": "Benötigt aktive Nahkampfwaffe. Angriff gegen alle Ziele im schmalen 90°-Bogen bis 3,5 m: ursprünglich 80 % Bonus anhand aktiver Waffen-DPS und Blutung für 10 s. Grundkosten: 65 Ausdauer; Grund-Abklingzeit: 50 s.",
     "SkillWoodworkingT1EffectiveDesc": "Benötigt aktive Nahkampfwaffe. Angriff gegen alle Ziele im schmalen 90°-Bogen bis 3,5 m: {effect0} % Bonus anhand aktiver Waffen-DPS und Blutung für 10 s. Grundkosten: 65 Ausdauer; Grund-Abklingzeit: 50 s.",
 
     "SkillWoodworkingT1CooldownName": "Abklingzeitverstärker",
@@ -1569,8 +1570,8 @@
     "SkillWoodworkingT2Way2Desc": "Wendet den Statuseffekt auch auf Gruppenmitglieder in Reichweite an. Keine konkrete Meterangabe im Tooltip.",
 
     "SkillWoodworkingT3Name": "Saftrausch",
-    "SkillWoodworkingT3Desc": "Gewährt für 6 s +50 % Schaden.",
-    "SkillWoodworkingT3EffectiveDesc": "Gewährt für 6 s +{effect0} % Schaden.",
+    "SkillWoodworkingT3Desc": "Gewährt für 10 s +50 % Schaden.",
+    "SkillWoodworkingT3EffectiveDesc": "Gewährt für 10 s +{effect0} % Schaden.",
 
     "SkillWoodworkingT3CooldownName": "Abklingzeitverstärker",
     "SkillWoodworkingT3CooldownDesc": "Verstärkt abklingzeit.",
@@ -1581,8 +1582,8 @@
     "SkillWoodworkingT3ImpactName": "Aufprallverstärker",
     "SkillWoodworkingT3ImpactDesc": "Verstärkt schadensbonus.",
 
-    "SkillWoodworkingT3Way1Name": "Weg des Verwüsters",
-    "SkillWoodworkingT3Way1Desc": "Verlängert den Statuseffekt um 2 s (Basis 6 s, insgesamt 8 s).",
+    "SkillWoodworkingT3Way1Name": "Weg des Unvergänglichen",
+    "SkillWoodworkingT3Way1Desc": "Verlängert den Statuseffekt um 5 s.",
 
     "SkillWoodworkingT3Way2Name": "Weg des Schildbrechers",
     "SkillWoodworkingT3Way2Desc": "Bei Treffer: entfernt Schild des Ziels.",
@@ -1610,8 +1611,8 @@
     "SkillHuntingP5Desc": "Benötigt aktive Fernkampfwaffe und eine Position außerhalb der Sichtlinie des Ziels. Erhöht kritische Chance und kritischen Schaden.",
 
     "SkillHuntingT1Name": "Instinktübersteuerung",
-    "SkillHuntingT1Desc": "Benötigt einen aktiven mentalen Debuff. Entfernt den letzten mentalen Debuff und gewährt für 4 s +30 % Schaden. Kann auch verwendet werden, wenn ein Debuff die Fähigkeitsnutzung verhindern würde.",
-    "SkillHuntingT1EffectiveDesc": "Benötigt einen aktiven mentalen Debuff. Entfernt den letzten mentalen Debuff und gewährt für 4 s +{effect0} % Schaden. Kann auch verwendet werden, wenn ein Debuff die Fähigkeitsnutzung verhindern würde.",
+    "SkillHuntingT1Desc": "Benötigt einen aktiven mentalen Debuff. Entfernt den letzten mentalen Debuff und gewährt für 5 s +25 % Schaden. Kann auch verwendet werden, wenn ein Debuff die Fähigkeitsnutzung verhindern würde.",
+    "SkillHuntingT1EffectiveDesc": "Benötigt einen aktiven mentalen Debuff. Entfernt den letzten mentalen Debuff und gewährt für 5 s +{effect0} % Schaden. Kann auch verwendet werden, wenn ein Debuff die Fähigkeitsnutzung verhindern würde.",
 
     "SkillHuntingT1CooldownName": "Abklingzeitverstärker",
     "SkillHuntingT1CooldownDesc": "Verstärkt abklingzeit.",
@@ -1626,7 +1627,7 @@
     "SkillHuntingT1Way1Desc": "+20 % Ausweichen während des Statuseffekts.",
 
     "SkillHuntingT1Way2Name": "Weg des Unvergänglichen",
-    "SkillHuntingT1Way2Desc": "Verlängert den Statuseffekt um 2 s (Basis 4 s, insgesamt 6 s).",
+    "SkillHuntingT1Way2Desc": "Verlängert den Statuseffekt um 5 s.",
 
     "SkillHuntingT2Name": "Herzschüsse",
     "SkillHuntingT2Desc": "Benötigt aktive Fernkampfwaffe. Gewährt für 6 s +25 % kritische Chance.",
@@ -1727,8 +1728,8 @@
     "SkillMechanicsT2Way2Desc": "Wenn der Ablenkungsroboter verschwindet, wendet er Verwundbar für 4 s auf alle Ziele in Reichweite an.",
 
     "SkillMechanicsT3Name": "Blackout",
-    "SkillMechanicsT3Desc": "Beim nächsten Treffer: verursacht Verwirrt für 3 s, Benommen für 3 s und Geblendet für 2 s. Keine zusätzliche Waffenanforderung im gezeigten Tooltip genannt.",
-    "SkillMechanicsT3EffectiveDesc": "Beim nächsten Treffer: verursacht Verwirrt für 3 s, Benommen für {effect1} s und Geblendet für {effect0} s. Keine zusätzliche Waffenanforderung im gezeigten Tooltip genannt.",
+    "SkillMechanicsT3Desc": "Beim nächsten Treffer: verursacht Verwirrt für 3 s, Benommen für 3 s und Geblendet für 2 s. Keine zusätzliche Waffenanforderung im gezeigten Tooltip genannt. Nicht während anderer Fähigkeiten, bei Fähigkeitsblockade oder an einem Geschütz nutzbar.",
+    "SkillMechanicsT3EffectiveDesc": "Beim nächsten Treffer: verursacht Verwirrt für 3 s, Benommen für {effect1} s und Geblendet für {effect0} s. Keine zusätzliche Waffenanforderung im gezeigten Tooltip genannt. Nicht während anderer Fähigkeiten, bei Fähigkeitsblockade oder an einem Geschütz nutzbar.",
 
     "SkillMechanicsT3CooldownName": "Abklingzeitverstärker",
     "SkillMechanicsT3CooldownDesc": "Reduziert die Abklingzeit.",
@@ -1759,7 +1760,7 @@
     "SkillStreetSmartsP2Desc": "Erhöht beim Ernten mit Brechstangen die Sammelgeschwindigkeit.",
 
     "SkillStreetSmartsP3Name": "Stadtstreicher-Wartung",
-    "SkillStreetSmartsP3Desc": "Reduziert beim Ernten mit Brechstangen den Haltbarkeitsverlust. Zusätzlich: Bei weniger als 25 % HP verursachen Treffer Abgelenkt für 4 s. Auslöse-Abklingzeit abhängig vom Rang.",
+    "SkillStreetSmartsP3Desc": "Reduziert beim Ernten mit Brechstangen den Haltbarkeitsverlust. Zusätzlich: Bei weniger als 25 % HP verursachen Treffer Abgelenkt für 4 s. Auslöse-Abklingzeit abhängig vom Rang. Ein Statuseffekt zeigt die Auslösebereitschaft an, wenn deine HP unter 25 % liegen und die Abklingzeit abgelaufen ist.",
 
     "SkillStreetSmartsP4Name": "Schutz suchen",
     "SkillStreetSmartsP4Desc": "Gewährt bei weniger als 25 % HP erhöhte Ausdauerregeneration.",
@@ -1787,8 +1788,8 @@
     "SkillStreetSmartsT1Way2Desc": "Wendet Abgelenkt für 4 s an.",
 
     "SkillStreetSmartsT2Name": "Wut des Raufbolds",
-    "SkillStreetSmartsT2Desc": "Gewährt für 15 s +0,5 % Schaden pro fehlendem Prozent deiner HP.",
-    "SkillStreetSmartsT2EffectiveDesc": "Gewährt für {effect0} s +0,5 % Schaden pro fehlendem Prozent deiner HP.",
+    "SkillStreetSmartsT2Desc": "Gewährt für 10 s +1 % Schaden pro fehlendem Prozent deiner HP.",
+    "SkillStreetSmartsT2EffectiveDesc": "Gewährt für {effect0} s +1 % Schaden pro fehlendem Prozent deiner HP.",
 
     "SkillStreetSmartsT2CooldownName": "Abklingzeitverstärker",
     "SkillStreetSmartsT2CooldownDesc": "Verstärkt abklingzeit.",
@@ -1803,10 +1804,10 @@
     "SkillStreetSmartsT2Way1Desc": "Zusätzlich +0,5 % kritische Chance pro fehlendem Prozent deiner HP.",
 
     "SkillStreetSmartsT2Way2Name": "Weg der Bestie",
-    "SkillStreetSmartsT2Way2Desc": "Zusätzlich +0,5 % kritischer Schaden pro fehlendem Prozent deiner HP.",
+    "SkillStreetSmartsT2Way2Desc": "Zusätzlich +1 % kritischer Schaden je Prozent fehlender HP.",
 
     "SkillStreetSmartsT3Name": "Spotten und Verstümmeln",
-    "SkillStreetSmartsT3Desc": "Benötigt aktive Nahkampfwaffe. Angriff gegen alle Ziele im schmalen 90°-Bogen bis 3,5 m: verursacht 400 % aktive Waffen-DPS; Treffer verursacht Verwundbar für 4 s.",
+    "SkillStreetSmartsT3Desc": "Benötigt aktive Nahkampfwaffe. Angriff gegen alle Ziele im schmalen 90°-Bogen bis 3,5 m: verursacht 150 % aktive Waffen-DPS; Treffer verursacht Verwundbar für 4 s.",
     "SkillStreetSmartsT3EffectiveDesc": "Benötigt aktive Nahkampfwaffe. Angriff gegen alle Ziele im schmalen 90°-Bogen bis 3,5 m: verursacht {effect0} % aktive Waffen-DPS; Treffer verursacht Verwundbar für 4 s.",
 
     "SkillStreetSmartsT3CooldownName": "Abklingzeitverstärker",
@@ -1865,8 +1866,8 @@
     "SkillFlexibleArmorT1Way1Name": "Weg der Vorhut",
     "SkillFlexibleArmorT1Way1Desc": "+7 % Schild.",
 
-    "SkillFlexibleArmorT1Way2Name": "Weg des Verfechters",
-    "SkillFlexibleArmorT1Way2Desc": "+5 % Schaden.",
+    "SkillFlexibleArmorT1Way2Name": "Weg des Berserkers",
+    "SkillFlexibleArmorT1Way2Desc": "Zusätzlich +12 % Waffenschaden.",
 
     "SkillFlexibleArmorT2Name": "Negierende Barriere",
     "SkillFlexibleArmorT2Desc": "Blockiert den nächsten mentalen oder physischen Debuff. Die Grunddauer hängt von den getragenen flexiblen Rüstungsteilen ab. Nach einem Block wird die Barriere verbraucht. Wird kein Debuff blockiert, werden die Ausdauerkosten erstattet.",
@@ -1888,8 +1889,8 @@
     "SkillFlexibleArmorT2Way2Desc": "Kann zwei zusätzliche physische Debuffs blocken.",
 
     "SkillFlexibleArmorT3Name": "Auslauf",
-    "SkillFlexibleArmorT3Desc": "Gewährt +10 % Ausweichen und +30 % Schaden. Grunddauer abhängig von flexiblen Teilen laut Tabelle. Danach Folgeeffekt mit −20 % Ausweichen; dessen angezeigte Dauer bei sieben Teilen beträgt 13 s.",
-    "SkillFlexibleArmorT3EffectiveDesc": "Gewährt +{effect0} % Ausweichen und +30 % Schaden. Grunddauer abhängig von flexiblen Teilen laut Tabelle. Danach Folgeeffekt mit −20 % Ausweichen; dessen angezeigte Dauer bei sieben Teilen beträgt 13 s.",
+    "SkillFlexibleArmorT3Desc": "Gewährt +10 % Ausweichen und +50 % Schaden. Grunddauer abhängig von flexiblen Teilen laut Tabelle. Danach Folgeeffekt mit −20 % Ausweichen; dessen angezeigte Dauer bei sieben Teilen beträgt 13 s.",
+    "SkillFlexibleArmorT3EffectiveDesc": "Gewährt +{effect0} % Ausweichen und +50 % Schaden. Grunddauer abhängig von flexiblen Teilen laut Tabelle. Danach Folgeeffekt mit −20 % Ausweichen; dessen angezeigte Dauer bei sieben Teilen beträgt 13 s.",
 
     "SkillFlexibleArmorT3CooldownName": "Abklingzeitverstärker",
     "SkillFlexibleArmorT3CooldownDesc": "Verstärkt abklingzeit.",
@@ -1901,7 +1902,7 @@
     "SkillFlexibleArmorT3ImpactDesc": "Verstärkt ausweichen.",
 
     "SkillFlexibleArmorT3Way1Name": "Weg des Berserkers",
-    "SkillFlexibleArmorT3Way1Desc": "Zusätzlich +15 % Schaden.",
+    "SkillFlexibleArmorT3Way1Desc": "Zusätzlich +25 % Waffenschaden.",
 
     "SkillFlexibleArmorT3Way2Name": "Weg des Unbelasteten",
     "SkillFlexibleArmorT3Way2Desc": "Der Folgeeffekt tritt nicht ein.",
@@ -2445,6 +2446,7 @@
     "PlanPerks": "{count} Perk-Punkte für den gesamten Plan",
     "PlanRequiredLevel": "Benötigte Charakterstufe: {level}",
     "PlanTooManyUltimates": "Der Plan benötigt mehr als fünf Ultimate Badges; bestätigt sind nur die Vergaben auf 45, 55, 65, 75 und 85.",
+    "ReqGateProgress": "{spent}/{count} vergebene P.",
     "SourceSharedBaseValues": "Gemeinsame Grundwerte aktiver Fähigkeiten",
     "StatusPatchConfirmed": "Durch Patch 0.7.0.8 bestätigt",
     "TitleKnownIssues": "Bekannte Probleme",

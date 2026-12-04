@@ -153,7 +153,7 @@
         "effectKey": "SkillRifleT1Desc",
         "baseStaminaCost": 65,
         "baseCooldownSeconds": 50,
-        "buffDurationSeconds": 8,
+        "buffDurationSeconds": 7,
         "accuracyBonusPercent": 50,
         "requiresActiveWeaponKey": "LabelTreeRifleName",
         "baseHeadshotDamageBonusPercent": 30
@@ -408,11 +408,11 @@
             "metricKey": "MetricDamageBonus",
             "unit": "%",
             "values": [
-              68,
-              76,
-              84,
-              92,
-              100
+              72.0,
+              84.0,
+              96.0,
+              108.0,
+              120.0
             ]
           }
         ]
@@ -471,7 +471,7 @@
         "effectKey": "SkillRifleT3Desc",
         "baseStaminaCost": 85,
         "baseCooldownSeconds": 120,
-        "baseActiveWeaponDpsPercent": 150,
+        "baseActiveWeaponDpsPercent": 170,
         "requiresActiveWeaponKey": "LabelTreeRifleName",
         "bleedDurationSeconds": 20
       },
@@ -481,7 +481,7 @@
           "slot": "effect0",
           "metricKey": "MetricExtraActiveWeaponDps",
           "unit": "%",
-          "base": 150
+          "base": 170
         }
       ],
       "effectiveDescriptionKey": "SkillRifleT3EffectiveDesc"
@@ -566,11 +566,11 @@
             "metricKey": "MetricExtraActiveWeaponDps",
             "unit": "%",
             "values": [
-              170,
-              190,
-              210,
-              230,
-              250
+              190.0,
+              210.0,
+              230.0,
+              250.0,
+              270.0
             ]
           }
         ]
@@ -591,7 +591,8 @@
         "id": "RIFLES-T3-WAY-1",
         "nameKey": "SkillRifleT3Way1Name",
         "effectKey": "SkillRifleT3Way1Desc",
-        "requiredSkillPoints": 11
+        "requiredSkillPoints": 11,
+        "baseActiveWeaponDpsPercent": 170
       },
       "descriptionKey": "SkillRifleT3Way1Desc"
     },
@@ -830,21 +831,12 @@
       "skillId": "RIFLES-T1-IMP",
       "rank": 1,
       "metricKey": "MetricHeadshotDamage",
-      "value": 34.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 36.0,
+      "unit": "%"
     },
     {
       "skillId": "RIFLES-T1-IMP",
       "rank": 2,
-      "metricKey": "MetricHeadshotDamage",
-      "value": 38.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
-    },
-    {
-      "skillId": "RIFLES-T1-IMP",
-      "rank": 3,
       "metricKey": "MetricHeadshotDamage",
       "value": 42.0,
       "unit": "%",
@@ -852,9 +844,17 @@
     },
     {
       "skillId": "RIFLES-T1-IMP",
+      "rank": 3,
+      "metricKey": "MetricHeadshotDamage",
+      "value": 48.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "RIFLES-T1-IMP",
       "rank": 4,
       "metricKey": "MetricHeadshotDamage",
-      "value": 46.0,
+      "value": 54.0,
       "unit": "%",
       "noteKey": "NoteEstimatedPatchRank"
     },
@@ -862,7 +862,7 @@
       "skillId": "RIFLES-T1-IMP",
       "rank": 5,
       "metricKey": "MetricHeadshotDamage",
-      "value": 50.0,
+      "value": 60.0,
       "unit": "%"
     },
     {
@@ -909,35 +909,38 @@
       "skillId": "RIFLES-T2-IMP",
       "rank": 1,
       "metricKey": "MetricDamageBonus",
-      "value": 68,
+      "value": 72.0,
       "unit": "%"
     },
     {
       "skillId": "RIFLES-T2-IMP",
       "rank": 2,
       "metricKey": "MetricDamageBonus",
-      "value": 76,
-      "unit": "%"
+      "value": 84.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "RIFLES-T2-IMP",
       "rank": 3,
       "metricKey": "MetricDamageBonus",
-      "value": 84,
-      "unit": "%"
+      "value": 96.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "RIFLES-T2-IMP",
       "rank": 4,
       "metricKey": "MetricDamageBonus",
-      "value": 92,
-      "unit": "%"
+      "value": 108.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "RIFLES-T2-IMP",
       "rank": 5,
       "metricKey": "MetricDamageBonus",
-      "value": 100,
+      "value": 120.0,
       "unit": "%"
     },
     {
@@ -984,35 +987,38 @@
       "skillId": "RIFLES-T3-IMP",
       "rank": 1,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 170,
+      "value": 190.0,
       "unit": "%"
     },
     {
       "skillId": "RIFLES-T3-IMP",
       "rank": 2,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 190,
-      "unit": "%"
+      "value": 210.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "RIFLES-T3-IMP",
       "rank": 3,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 210,
-      "unit": "%"
+      "value": 230.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "RIFLES-T3-IMP",
       "rank": 4,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 230,
-      "unit": "%"
+      "value": 250.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "RIFLES-T3-IMP",
       "rank": 5,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 250,
+      "value": 270.0,
       "unit": "%"
     },
     {

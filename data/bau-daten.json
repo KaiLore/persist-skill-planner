@@ -107,17 +107,10 @@
       "max": 1,
       "requirementKey": "ConditionPhysicalDebuff",
       "effectKey": "SkillConstructionT1Desc",
-      "damageBonusPercent": 30,
-      "buffDurationSeconds": 4,
+      "damageBonusPercent": 25,
+      "buffDurationSeconds": 5,
       "baseStaminaCost": 65,
       "baseCooldownSeconds": 50,
-      "observedStaminaCost": 40,
-      "observedCooldownSeconds": 28,
-      "observedEnhancerRanks": {
-        "cooldown": 4,
-        "stamina": 5,
-        "impact": 0
-      },
       "descriptionKey": "SkillConstructionT1Desc",
       "gate": 0,
       "parent": null
@@ -186,7 +179,7 @@
       "max": 1,
       "requiredSkillPoints": 11,
       "effectKey": "SkillConstructionT1WayUNFADINGDesc",
-      "buffDurationBonusSeconds": 2,
+      "buffDurationBonusSeconds": 5,
       "descriptionKey": "SkillConstructionT1WayUNFADINGDesc",
       "gate": 0
     },
@@ -758,35 +751,38 @@
       "skillId": "CONSTR-T1-IMP",
       "rank": 1,
       "metricKey": "EffectDamageBonus",
-      "value": 34,
+      "value": 35.0,
       "unit": "%"
     },
     {
       "skillId": "CONSTR-T1-IMP",
       "rank": 2,
       "metricKey": "EffectDamageBonus",
-      "value": 38,
-      "unit": "%"
+      "value": 45.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "CONSTR-T1-IMP",
       "rank": 3,
       "metricKey": "EffectDamageBonus",
-      "value": 42,
-      "unit": "%"
+      "value": 55.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "CONSTR-T1-IMP",
       "rank": 4,
       "metricKey": "EffectDamageBonus",
-      "value": 46,
-      "unit": "%"
+      "value": 65.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "CONSTR-T1-IMP",
       "rank": 5,
       "metricKey": "EffectDamageBonus",
-      "value": 50,
+      "value": 75.0,
       "unit": "%"
     },
     {

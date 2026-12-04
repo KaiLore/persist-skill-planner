@@ -498,7 +498,7 @@
         "baseStaminaCost": 85,
         "baseCooldownSeconds": 120,
         "buffDurationSeconds": 10,
-        "baseDamageBonusPercent": 30,
+        "baseDamageBonusPercent": 20,
         "requiresActiveWeaponKey": "LabelTreeMachineGunName",
         "rangeMeters": 3.5
       },
@@ -508,7 +508,7 @@
           "slot": "effect0",
           "metricKey": "MetricDamageBonus",
           "unit": "%",
-          "base": 30
+          "base": 20
         }
       ],
       "effectiveDescriptionKey": "SkillMachineGunT3EffectiveDesc"
@@ -593,11 +593,11 @@
             "metricKey": "MetricDamageBonus",
             "unit": "%",
             "values": [
-              34,
-              38,
-              42,
-              46,
-              50
+              32.0,
+              44.0,
+              56.0,
+              68.0,
+              80.0
             ]
           }
         ]
@@ -1050,35 +1050,38 @@
       "skillId": "MACHINEGUNS-T3-IMP",
       "rank": 1,
       "metricKey": "MetricDamageBonus",
-      "value": 34,
+      "value": 32.0,
       "unit": "%"
     },
     {
       "skillId": "MACHINEGUNS-T3-IMP",
       "rank": 2,
       "metricKey": "MetricDamageBonus",
-      "value": 38,
-      "unit": "%"
+      "value": 44.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "MACHINEGUNS-T3-IMP",
       "rank": 3,
       "metricKey": "MetricDamageBonus",
-      "value": 42,
-      "unit": "%"
+      "value": 56.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "MACHINEGUNS-T3-IMP",
       "rank": 4,
       "metricKey": "MetricDamageBonus",
-      "value": 46,
-      "unit": "%"
+      "value": 68.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "MACHINEGUNS-T3-IMP",
       "rank": 5,
       "metricKey": "MetricDamageBonus",
-      "value": 50,
+      "value": 80.0,
       "unit": "%"
     },
     {

@@ -90,6 +90,7 @@
       "hpBelowPercent": 25,
       "debuffKey": "EffectDistracted",
       "debuffDurationSeconds": 4,
+      "availabilityIndicatorWhenReady": true,
       "descriptionKey": "SkillStreetSmartsP3Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
@@ -294,8 +295,8 @@
       "effectKey": "SkillStreetSmartsT2Desc",
       "baseStaminaCost": 75,
       "baseCooldownSeconds": 80,
-      "buffDurationSeconds": 15,
-      "damageBonusPercentPerMissingHpPercent": 0.5,
+      "buffDurationSeconds": 10,
+      "damageBonusPercentPerMissingHpPercent": 1,
       "unlockDisplayed": 10,
       "descriptionKey": "SkillStreetSmartsT2Desc",
       "kind": "Aktiv",
@@ -365,11 +366,11 @@
           "metricKey": "EffectDuration",
           "unit": "s",
           "values": [
-            18,
-            21,
-            24,
-            27,
-            30
+            12.0,
+            14.0,
+            16.0,
+            18.0,
+            20.0
           ]
         }
       ],
@@ -399,6 +400,7 @@
       "nameKey": "SkillStreetSmartsT2Way2Name",
       "effectKey": "SkillStreetSmartsT2Way2Desc",
       "requiredSkillPoints": 11,
+      "criticalDamagePercentPerMissingHpPercent": 1,
       "descriptionKey": "SkillStreetSmartsT2Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
@@ -413,7 +415,7 @@
       "effectKey": "SkillStreetSmartsT3Desc",
       "baseStaminaCost": 85,
       "baseCooldownSeconds": 120,
-      "baseActiveWeaponDpsPercent": 400,
+      "baseActiveWeaponDpsPercent": 150,
       "requirementKey": "ConditionMeleeWeapon",
       "debuffKey": "EffectVulnerable",
       "debuffDurationSeconds": 4,
@@ -488,11 +490,11 @@
           "metricKey": "MetricActiveWeaponDamage",
           "unit": "%",
           "values": [
-            450,
-            500,
-            550,
-            600,
-            650
+            185.0,
+            220.0,
+            255.0,
+            290.0,
+            325.0
           ]
         }
       ],
@@ -922,35 +924,38 @@
       "skillId": "STREETSMARTS-T2-IMP",
       "rank": 1,
       "metricKey": "EffectDuration",
-      "value": 18,
+      "value": 12.0,
       "unit": "s"
     },
     {
       "skillId": "STREETSMARTS-T2-IMP",
       "rank": 2,
       "metricKey": "EffectDuration",
-      "value": 21,
-      "unit": "s"
+      "value": 14.0,
+      "unit": "s",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "STREETSMARTS-T2-IMP",
       "rank": 3,
       "metricKey": "EffectDuration",
-      "value": 24,
-      "unit": "s"
+      "value": 16.0,
+      "unit": "s",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "STREETSMARTS-T2-IMP",
       "rank": 4,
       "metricKey": "EffectDuration",
-      "value": 27,
-      "unit": "s"
+      "value": 18.0,
+      "unit": "s",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "STREETSMARTS-T2-IMP",
       "rank": 5,
       "metricKey": "EffectDuration",
-      "value": 30,
+      "value": 20.0,
       "unit": "s"
     },
     {
@@ -997,35 +1002,38 @@
       "skillId": "STREETSMARTS-T3-IMP",
       "rank": 1,
       "metricKey": "MetricActiveWeaponDamage",
-      "value": 450,
+      "value": 185.0,
       "unit": "%"
     },
     {
       "skillId": "STREETSMARTS-T3-IMP",
       "rank": 2,
       "metricKey": "MetricActiveWeaponDamage",
-      "value": 500,
-      "unit": "%"
+      "value": 220.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "STREETSMARTS-T3-IMP",
       "rank": 3,
       "metricKey": "MetricActiveWeaponDamage",
-      "value": 550,
-      "unit": "%"
+      "value": 255.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "STREETSMARTS-T3-IMP",
       "rank": 4,
       "metricKey": "MetricActiveWeaponDamage",
-      "value": 600,
-      "unit": "%"
+      "value": 290.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "STREETSMARTS-T3-IMP",
       "rank": 5,
       "metricKey": "MetricActiveWeaponDamage",
-      "value": 650,
+      "value": 325.0,
       "unit": "%"
     },
     {

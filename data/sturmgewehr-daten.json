@@ -290,7 +290,8 @@
         "id": "ASSAULTRIFLES-T1-WAY-2",
         "nameKey": "SkillAssaultRifleT1Way2Name",
         "effectKey": "SkillAssaultRifleT1Way2Desc",
-        "requiredSkillPoints": 11
+        "requiredSkillPoints": 11,
+        "additionalDamageBonusPercent": 30
       },
       "descriptionKey": "SkillAssaultRifleT1Way2Desc"
     },
@@ -405,11 +406,11 @@
             "metricKey": "MetricExtraActiveWeaponDps",
             "unit": "%",
             "values": [
-              230,
-              260,
-              290,
-              320,
-              350
+              175.0,
+              200.0,
+              225.0,
+              250.0,
+              275.0
             ]
           }
         ]
@@ -903,15 +904,14 @@
       "skillId": "ASSAULTRIFLES-T2-IMP",
       "rank": 1,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 170.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 175.0,
+      "unit": "%"
     },
     {
       "skillId": "ASSAULTRIFLES-T2-IMP",
       "rank": 2,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 190.0,
+      "value": 200.0,
       "unit": "%",
       "noteKey": "NoteEstimatedPatchRank"
     },
@@ -919,7 +919,7 @@
       "skillId": "ASSAULTRIFLES-T2-IMP",
       "rank": 3,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 210.0,
+      "value": 225.0,
       "unit": "%",
       "noteKey": "NoteEstimatedPatchRank"
     },
@@ -927,7 +927,7 @@
       "skillId": "ASSAULTRIFLES-T2-IMP",
       "rank": 4,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 230.0,
+      "value": 250.0,
       "unit": "%",
       "noteKey": "NoteEstimatedPatchRank"
     },
@@ -935,7 +935,7 @@
       "skillId": "ASSAULTRIFLES-T2-IMP",
       "rank": 5,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 250.0,
+      "value": 275.0,
       "unit": "%"
     },
     {

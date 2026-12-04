@@ -152,7 +152,7 @@
         "effectKey": "SkillRevolverT1Desc",
         "baseStaminaCost": 65,
         "baseCooldownSeconds": 50,
-        "buffDurationSeconds": 7,
+        "buffDurationSeconds": 10,
         "baseHeadshotDamageBonusPercent": 25,
         "accuracyBonusPercent": 50,
         "requiresActiveWeaponKey": "LabelTreeRevolverName"
@@ -469,7 +469,7 @@
         "effectKey": "SkillRevolverT3Desc",
         "baseStaminaCost": 85,
         "baseCooldownSeconds": 120,
-        "baseActiveWeaponDpsPercent": 175,
+        "baseActiveWeaponDpsPercent": 130,
         "requiresActiveWeaponKey": "LabelTreeRevolverName"
       },
       "descriptionKey": "SkillRevolverT3Desc",
@@ -478,7 +478,7 @@
           "slot": "effect0",
           "metricKey": "MetricExtraActiveWeaponDps",
           "unit": "%",
-          "base": 175
+          "base": 130
         }
       ],
       "effectiveDescriptionKey": "SkillRevolverT3EffectiveDesc"
@@ -563,11 +563,11 @@
             "metricKey": "MetricExtraActiveWeaponDps",
             "unit": "%",
             "values": [
-              190,
-              205,
-              220,
-              235,
-              250
+              160.0,
+              190.0,
+              220.0,
+              250.0,
+              280.0
             ]
           }
         ]
@@ -976,15 +976,14 @@
       "skillId": "REVOLVERS-T3-IMP",
       "rank": 1,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 200.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 160.0,
+      "unit": "%"
     },
     {
       "skillId": "REVOLVERS-T3-IMP",
       "rank": 2,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 225.0,
+      "value": 190.0,
       "unit": "%",
       "noteKey": "NoteEstimatedPatchRank"
     },
@@ -992,7 +991,7 @@
       "skillId": "REVOLVERS-T3-IMP",
       "rank": 3,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 250.0,
+      "value": 220.0,
       "unit": "%",
       "noteKey": "NoteEstimatedPatchRank"
     },
@@ -1000,7 +999,7 @@
       "skillId": "REVOLVERS-T3-IMP",
       "rank": 4,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 275.0,
+      "value": 250.0,
       "unit": "%",
       "noteKey": "NoteEstimatedPatchRank"
     },
@@ -1008,7 +1007,7 @@
       "skillId": "REVOLVERS-T3-IMP",
       "rank": 5,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 300.0,
+      "value": 280.0,
       "unit": "%"
     },
     {

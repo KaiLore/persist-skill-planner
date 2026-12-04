@@ -159,13 +159,7 @@
       "effectKey": "SkillElectronicsT1Desc",
       "baseStaminaCost": 65,
       "baseCooldownSeconds": 50,
-      "baseActiveWeaponDpsPercent": 150,
-      "observedActiveWeaponDpsPercent": 200,
-      "observedEnhancerRanks": {
-        "cooldown": 3,
-        "stamina": 5,
-        "impact": 5
-      },
+      "baseActiveWeaponDpsPercent": 70,
       "debuffKey": "EffectDisgusted",
       "debuffDurationSeconds": 4,
       "requirementKey": "ConditionRangedWeapon",
@@ -237,11 +231,11 @@
           "metricKey": "MetricBonusActiveWeaponDamage",
           "unit": "%",
           "values": [
-            160,
-            170,
-            180,
-            190,
-            200
+            90.0,
+            110.0,
+            130.0,
+            150.0,
+            170.0
           ]
         }
       ],
@@ -848,35 +842,38 @@
       "skillId": "ELECTRONICS-T1-IMP",
       "rank": 1,
       "metricKey": "MetricBonusActiveWeaponDamage",
-      "value": 160,
+      "value": 90.0,
       "unit": "%"
     },
     {
       "skillId": "ELECTRONICS-T1-IMP",
       "rank": 2,
       "metricKey": "MetricBonusActiveWeaponDamage",
-      "value": 170,
-      "unit": "%"
+      "value": 110.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "ELECTRONICS-T1-IMP",
       "rank": 3,
       "metricKey": "MetricBonusActiveWeaponDamage",
-      "value": 180,
-      "unit": "%"
+      "value": 130.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "ELECTRONICS-T1-IMP",
       "rank": 4,
       "metricKey": "MetricBonusActiveWeaponDamage",
-      "value": 190,
-      "unit": "%"
+      "value": 150.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "ELECTRONICS-T1-IMP",
       "rank": 5,
       "metricKey": "MetricBonusActiveWeaponDamage",
-      "value": 200,
+      "value": 170.0,
       "unit": "%"
     },
     {

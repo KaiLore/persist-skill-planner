@@ -165,8 +165,8 @@
       "effectKey": "SkillHuntingT1Desc",
       "baseStaminaCost": 65,
       "baseCooldownSeconds": 50,
-      "buffDurationSeconds": 4,
-      "damageBonusPercent": 30,
+      "buffDurationSeconds": 5,
+      "damageBonusPercent": 25,
       "requirementKey": "ConditionMentalDebuff",
       "descriptionKey": "SkillHuntingT1Desc",
       "kind": "Aktiv",
@@ -236,11 +236,11 @@
           "metricKey": "MetricDamageBonus",
           "unit": "%",
           "values": [
-            34,
-            38,
-            42,
-            46,
-            50
+            35.0,
+            45.0,
+            55.0,
+            65.0,
+            75.0
           ]
         }
       ],
@@ -270,6 +270,7 @@
       "nameKey": "SkillHuntingT1Way2Name",
       "effectKey": "SkillHuntingT1Way2Desc",
       "requiredSkillPoints": 11,
+      "buffDurationBonusSeconds": 5,
       "descriptionKey": "SkillHuntingT1Way2Desc",
       "kind": "Way",
       "kindKey": "KindWay",
@@ -837,35 +838,38 @@
       "skillId": "HUNTING-T1-IMP",
       "rank": 1,
       "metricKey": "MetricDamageBonus",
-      "value": 34,
+      "value": 35.0,
       "unit": "%"
     },
     {
       "skillId": "HUNTING-T1-IMP",
       "rank": 2,
       "metricKey": "MetricDamageBonus",
-      "value": 38,
-      "unit": "%"
+      "value": 45.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "HUNTING-T1-IMP",
       "rank": 3,
       "metricKey": "MetricDamageBonus",
-      "value": 42,
-      "unit": "%"
+      "value": 55.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "HUNTING-T1-IMP",
       "rank": 4,
       "metricKey": "MetricDamageBonus",
-      "value": 46,
-      "unit": "%"
+      "value": 65.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "HUNTING-T1-IMP",
       "rank": 5,
       "metricKey": "MetricDamageBonus",
-      "value": 50,
+      "value": 75.0,
       "unit": "%"
     },
     {

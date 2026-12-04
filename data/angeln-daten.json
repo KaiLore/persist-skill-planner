@@ -161,6 +161,8 @@
       "effectiveDescriptionKey": "SkillFishingT1EffectiveDesc",
       "rangeMeters": 3.5,
       "attackConeDegrees": 90,
+      "baseStaminaCost": 65,
+      "baseCooldownSeconds": 50,
       "gate": 0,
       "parent": null
     },
@@ -295,6 +297,8 @@
         }
       ],
       "effectiveDescriptionKey": "SkillFishingT2EffectiveDesc",
+      "baseStaminaCost": 75,
+      "baseCooldownSeconds": 80,
       "gate": 10,
       "parent": null
     },
@@ -313,11 +317,11 @@
           "metricKey": "MetricCooldown",
           "unit": "s",
           "values": [
-            86,
-            74,
-            64,
-            56,
-            50
+            70,
+            60,
+            52,
+            45,
+            40
           ]
         }
       ],
@@ -409,6 +413,8 @@
       "max": 1,
       "requiredTreePoints": 25,
       "descriptionKey": "SkillFishingT3Desc",
+      "baseStaminaCost": 85,
+      "baseCooldownSeconds": 120,
       "gate": 25,
       "parent": null
     },
@@ -493,42 +499,45 @@
       "skillId": "FISH-T3-CD",
       "rank": 0,
       "metricKey": "MetricCooldown",
-      "value": 150,
+      "value": 120,
       "unit": "s"
     },
     {
       "skillId": "FISH-T3-CD",
       "rank": 1,
       "metricKey": "MetricCooldown",
-      "value": 129,
+      "value": 106,
       "unit": "s"
     },
     {
       "skillId": "FISH-T3-CD",
       "rank": 2,
       "metricKey": "MetricCooldown",
-      "value": 111,
-      "unit": "s"
+      "value": 91,
+      "unit": "s",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "FISH-T3-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
-      "value": 96,
-      "unit": "s"
+      "value": 78,
+      "unit": "s",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "FISH-T3-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
-      "value": 84,
-      "unit": "s"
+      "value": 68,
+      "unit": "s",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "FISH-T3-CD",
       "rank": 5,
       "metricKey": "MetricCooldown",
-      "value": 75,
+      "value": 60,
       "unit": "s"
     },
     {
@@ -590,35 +599,38 @@
       "skillId": "FISH-T3-IMP",
       "rank": 1,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 110,
+      "value": 120.0,
       "unit": "%"
     },
     {
       "skillId": "FISH-T3-IMP",
       "rank": 2,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 120,
-      "unit": "%"
+      "value": 140.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "FISH-T3-IMP",
       "rank": 3,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 130,
-      "unit": "%"
+      "value": 160.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "FISH-T3-IMP",
       "rank": 4,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 140,
-      "unit": "%"
+      "value": 180.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "FISH-T3-IMP",
       "rank": 5,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 150,
+      "value": 200.0,
       "unit": "%"
     },
     {
@@ -1055,35 +1067,38 @@
       "skillId": "FISH-T2-CD",
       "rank": 1,
       "metricKey": "MetricCooldown",
-      "value": 86,
+      "value": 70,
       "unit": "s"
     },
     {
       "skillId": "FISH-T2-CD",
       "rank": 2,
       "metricKey": "MetricCooldown",
-      "value": 74,
-      "unit": "s"
+      "value": 60,
+      "unit": "s",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "FISH-T2-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
-      "value": 64,
-      "unit": "s"
+      "value": 52,
+      "unit": "s",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "FISH-T2-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
-      "value": 56,
-      "unit": "s"
+      "value": 45,
+      "unit": "s",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "FISH-T2-CD",
       "rank": 5,
       "metricKey": "MetricCooldown",
-      "value": 50,
+      "value": 40,
       "unit": "s"
     },
     {

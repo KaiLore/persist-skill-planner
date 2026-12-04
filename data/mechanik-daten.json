@@ -397,6 +397,7 @@
       "dazedDurationSeconds": 3,
       "blindedDurationSeconds": 2,
       "unlockDisplayed": 25,
+      "cannotUseDuringOtherSkillsOrSkillLockOrTurret": true,
       "descriptionKey": "SkillMechanicsT3Desc",
       "kind": "Aktiv",
       "kindKey": "KindActive",

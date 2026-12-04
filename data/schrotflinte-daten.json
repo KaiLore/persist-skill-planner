@@ -314,7 +314,7 @@
         "effectKey": "SkillShotgunT2Desc",
         "baseStaminaCost": 85,
         "baseCooldownSeconds": 80,
-        "baseActiveWeaponDpsPercent": 150,
+        "baseActiveWeaponDpsPercent": 100,
         "disarmedDurationSeconds": 4,
         "requiresActiveWeaponKey": "LabelTreeShotgunName"
       },
@@ -324,7 +324,7 @@
           "slot": "effect0",
           "metricKey": "MetricExtraActiveWeaponDps",
           "unit": "%",
-          "base": 150
+          "base": 100
         }
       ],
       "effectiveDescriptionKey": "SkillShotgunT2EffectiveDesc"
@@ -409,11 +409,11 @@
             "metricKey": "MetricExtraActiveWeaponDps",
             "unit": "%",
             "values": [
-              180,
-              200,
-              220,
-              240,
-              260
+              125.0,
+              150.0,
+              175.0,
+              200.0,
+              225.0
             ]
           }
         ]
@@ -909,35 +909,38 @@
       "skillId": "SHOTGUNS-T2-IMP",
       "rank": 1,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 180,
+      "value": 125.0,
       "unit": "%"
     },
     {
       "skillId": "SHOTGUNS-T2-IMP",
       "rank": 2,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 200,
-      "unit": "%"
+      "value": 150.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "SHOTGUNS-T2-IMP",
       "rank": 3,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 220,
-      "unit": "%"
+      "value": 175.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "SHOTGUNS-T2-IMP",
       "rank": 4,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 240,
-      "unit": "%"
+      "value": 200.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "SHOTGUNS-T2-IMP",
       "rank": 5,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 260,
+      "value": 225.0,
       "unit": "%"
     },
     {

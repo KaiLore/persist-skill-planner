@@ -152,6 +152,7 @@
         "stamina": 4,
         "impact": 5
       },
+      "cannotUseDuringOtherSkillsOrSkillLockOrTurret": true,
       "descriptionKey": "SkillThieveryT1Desc",
       "kind": "Aktiv",
       "kindKey": "KindActive",

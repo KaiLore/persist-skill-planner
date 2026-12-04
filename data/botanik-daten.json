@@ -257,7 +257,7 @@
       "effectKey": "SkillBotanyT3Desc",
       "descriptionKey": "SkillBotanyT3Desc",
       "requirementKey": "ConditionMeleeWeapon",
-      "baseActiveWeaponDpsPercent": 100,
+      "baseActiveWeaponDpsPercent": 125,
       "targetTypeKey": "TargetSingle",
       "debuffKey": "EffectPoisoned",
       "debuffDurationSeconds": 10,
@@ -883,35 +883,38 @@
       "skillId": "BOTANY-T3-IMP",
       "rank": 1,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 120,
+      "value": 160.0,
       "unit": "%"
     },
     {
       "skillId": "BOTANY-T3-IMP",
       "rank": 2,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 140,
-      "unit": "%"
+      "value": 195.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "BOTANY-T3-IMP",
       "rank": 3,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 160,
-      "unit": "%"
+      "value": 230.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "BOTANY-T3-IMP",
       "rank": 4,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 180,
-      "unit": "%"
+      "value": 265.0,
+      "unit": "%",
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "BOTANY-T3-IMP",
       "rank": 5,
       "metricKey": "MetricActiveWeaponDps",
-      "value": 200,
+      "value": 300.0,
       "unit": "%"
     },
     {

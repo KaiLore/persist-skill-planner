@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "version": "0.15.2",
+  "version": "0.16.0",
   "trees": [
     {
       "id": "ASSAULTRIFLES",
@@ -294,7 +294,8 @@
             "id": "ASSAULTRIFLES-T1-WAY-2",
             "nameKey": "SkillAssaultRifleT1Way2Name",
             "effectKey": "SkillAssaultRifleT1Way2Desc",
-            "requiredSkillPoints": 11
+            "requiredSkillPoints": 11,
+            "additionalDamageBonusPercent": 30
           },
           "descriptionKey": "SkillAssaultRifleT1Way2Desc"
         },
@@ -409,11 +410,11 @@
                 "metricKey": "MetricExtraActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  230,
-                  260,
-                  290,
-                  320,
-                  350
+                  175.0,
+                  200.0,
+                  225.0,
+                  250.0,
+                  275.0
                 ]
               }
             ]
@@ -907,15 +908,14 @@
           "skillId": "ASSAULTRIFLES-T2-IMP",
           "rank": 1,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 170.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 175.0,
+          "unit": "%"
         },
         {
           "skillId": "ASSAULTRIFLES-T2-IMP",
           "rank": 2,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 190.0,
+          "value": 200.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -923,7 +923,7 @@
           "skillId": "ASSAULTRIFLES-T2-IMP",
           "rank": 3,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 210.0,
+          "value": 225.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -931,7 +931,7 @@
           "skillId": "ASSAULTRIFLES-T2-IMP",
           "rank": 4,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 230.0,
+          "value": 250.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -939,7 +939,7 @@
           "skillId": "ASSAULTRIFLES-T2-IMP",
           "rank": 5,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 250.0,
+          "value": 275.0,
           "unit": "%"
         },
         {
@@ -2045,7 +2045,7 @@
             "baseStaminaCost": 85,
             "baseCooldownSeconds": 120,
             "buffDurationSeconds": 10,
-            "baseDamageBonusPercent": 30,
+            "baseDamageBonusPercent": 20,
             "requiresActiveWeaponKey": "LabelTreeMachineGunName",
             "rangeMeters": 3.5
           },
@@ -2055,7 +2055,7 @@
               "slot": "effect0",
               "metricKey": "MetricDamageBonus",
               "unit": "%",
-              "base": 30
+              "base": 20
             }
           ],
           "effectiveDescriptionKey": "SkillMachineGunT3EffectiveDesc"
@@ -2140,11 +2140,11 @@
                 "metricKey": "MetricDamageBonus",
                 "unit": "%",
                 "values": [
-                  34,
-                  38,
-                  42,
-                  46,
-                  50
+                  32.0,
+                  44.0,
+                  56.0,
+                  68.0,
+                  80.0
                 ]
               }
             ]
@@ -2597,35 +2597,38 @@
           "skillId": "MACHINEGUNS-T3-IMP",
           "rank": 1,
           "metricKey": "MetricDamageBonus",
-          "value": 34,
+          "value": 32.0,
           "unit": "%"
         },
         {
           "skillId": "MACHINEGUNS-T3-IMP",
           "rank": 2,
           "metricKey": "MetricDamageBonus",
-          "value": 38,
-          "unit": "%"
+          "value": 44.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "MACHINEGUNS-T3-IMP",
           "rank": 3,
           "metricKey": "MetricDamageBonus",
-          "value": 42,
-          "unit": "%"
+          "value": 56.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "MACHINEGUNS-T3-IMP",
           "rank": 4,
           "metricKey": "MetricDamageBonus",
-          "value": 46,
-          "unit": "%"
+          "value": 68.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "MACHINEGUNS-T3-IMP",
           "rank": 5,
           "metricKey": "MetricDamageBonus",
-          "value": 50,
+          "value": 80.0,
           "unit": "%"
         },
         {
@@ -3471,7 +3474,7 @@
             "effectKey": "SkillPistolT2Desc",
             "baseStaminaCost": 75,
             "baseCooldownSeconds": 80,
-            "baseActiveWeaponDpsPercent": 150,
+            "baseActiveWeaponDpsPercent": 100,
             "bleedDurationSeconds": 10,
             "requiresActiveWeaponKey": "LabelTreePistolName"
           },
@@ -3481,7 +3484,7 @@
               "slot": "effect0",
               "metricKey": "MetricExtraActiveWeaponDps",
               "unit": "%",
-              "base": 150
+              "base": 100
             }
           ],
           "effectiveDescriptionKey": "SkillPistolT2EffectiveDesc"
@@ -3566,11 +3569,11 @@
                 "metricKey": "MetricExtraActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  170,
-                  190,
-                  210,
-                  230,
-                  250
+                  130.0,
+                  160.0,
+                  190.0,
+                  220.0,
+                  250.0
                 ]
               }
             ]
@@ -4071,35 +4074,38 @@
           "skillId": "PISTOLS-T2-IMP",
           "rank": 1,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 170,
+          "value": 130.0,
           "unit": "%"
         },
         {
           "skillId": "PISTOLS-T2-IMP",
           "rank": 2,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 190,
-          "unit": "%"
+          "value": 160.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "PISTOLS-T2-IMP",
           "rank": 3,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 210,
-          "unit": "%"
+          "value": 190.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "PISTOLS-T2-IMP",
           "rank": 4,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 230,
-          "unit": "%"
+          "value": 220.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "PISTOLS-T2-IMP",
           "rank": 5,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 250,
+          "value": 250.0,
           "unit": "%"
         },
         {
@@ -4867,7 +4873,7 @@
             "effectKey": "SkillRevolverT1Desc",
             "baseStaminaCost": 65,
             "baseCooldownSeconds": 50,
-            "buffDurationSeconds": 7,
+            "buffDurationSeconds": 10,
             "baseHeadshotDamageBonusPercent": 25,
             "accuracyBonusPercent": 50,
             "requiresActiveWeaponKey": "LabelTreeRevolverName"
@@ -5184,7 +5190,7 @@
             "effectKey": "SkillRevolverT3Desc",
             "baseStaminaCost": 85,
             "baseCooldownSeconds": 120,
-            "baseActiveWeaponDpsPercent": 175,
+            "baseActiveWeaponDpsPercent": 130,
             "requiresActiveWeaponKey": "LabelTreeRevolverName"
           },
           "descriptionKey": "SkillRevolverT3Desc",
@@ -5193,7 +5199,7 @@
               "slot": "effect0",
               "metricKey": "MetricExtraActiveWeaponDps",
               "unit": "%",
-              "base": 175
+              "base": 130
             }
           ],
           "effectiveDescriptionKey": "SkillRevolverT3EffectiveDesc"
@@ -5278,11 +5284,11 @@
                 "metricKey": "MetricExtraActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  190,
-                  205,
-                  220,
-                  235,
-                  250
+                  160.0,
+                  190.0,
+                  220.0,
+                  250.0,
+                  280.0
                 ]
               }
             ]
@@ -5691,15 +5697,14 @@
           "skillId": "REVOLVERS-T3-IMP",
           "rank": 1,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 200.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 160.0,
+          "unit": "%"
         },
         {
           "skillId": "REVOLVERS-T3-IMP",
           "rank": 2,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 225.0,
+          "value": 190.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -5707,7 +5712,7 @@
           "skillId": "REVOLVERS-T3-IMP",
           "rank": 3,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 250.0,
+          "value": 220.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -5715,7 +5720,7 @@
           "skillId": "REVOLVERS-T3-IMP",
           "rank": 4,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 275.0,
+          "value": 250.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -5723,7 +5728,7 @@
           "skillId": "REVOLVERS-T3-IMP",
           "rank": 5,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 300.0,
+          "value": 280.0,
           "unit": "%"
         },
         {
@@ -6374,7 +6379,7 @@
             "effectKey": "SkillRifleT1Desc",
             "baseStaminaCost": 65,
             "baseCooldownSeconds": 50,
-            "buffDurationSeconds": 8,
+            "buffDurationSeconds": 7,
             "accuracyBonusPercent": 50,
             "requiresActiveWeaponKey": "LabelTreeRifleName",
             "baseHeadshotDamageBonusPercent": 30
@@ -6629,11 +6634,11 @@
                 "metricKey": "MetricDamageBonus",
                 "unit": "%",
                 "values": [
-                  68,
-                  76,
-                  84,
-                  92,
-                  100
+                  72.0,
+                  84.0,
+                  96.0,
+                  108.0,
+                  120.0
                 ]
               }
             ]
@@ -6692,7 +6697,7 @@
             "effectKey": "SkillRifleT3Desc",
             "baseStaminaCost": 85,
             "baseCooldownSeconds": 120,
-            "baseActiveWeaponDpsPercent": 150,
+            "baseActiveWeaponDpsPercent": 170,
             "requiresActiveWeaponKey": "LabelTreeRifleName",
             "bleedDurationSeconds": 20
           },
@@ -6702,7 +6707,7 @@
               "slot": "effect0",
               "metricKey": "MetricExtraActiveWeaponDps",
               "unit": "%",
-              "base": 150
+              "base": 170
             }
           ],
           "effectiveDescriptionKey": "SkillRifleT3EffectiveDesc"
@@ -6787,11 +6792,11 @@
                 "metricKey": "MetricExtraActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  170,
-                  190,
-                  210,
-                  230,
-                  250
+                  190.0,
+                  210.0,
+                  230.0,
+                  250.0,
+                  270.0
                 ]
               }
             ]
@@ -6812,7 +6817,8 @@
             "id": "RIFLES-T3-WAY-1",
             "nameKey": "SkillRifleT3Way1Name",
             "effectKey": "SkillRifleT3Way1Desc",
-            "requiredSkillPoints": 11
+            "requiredSkillPoints": 11,
+            "baseActiveWeaponDpsPercent": 170
           },
           "descriptionKey": "SkillRifleT3Way1Desc"
         },
@@ -7051,21 +7057,12 @@
           "skillId": "RIFLES-T1-IMP",
           "rank": 1,
           "metricKey": "MetricHeadshotDamage",
-          "value": 34.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 36.0,
+          "unit": "%"
         },
         {
           "skillId": "RIFLES-T1-IMP",
           "rank": 2,
-          "metricKey": "MetricHeadshotDamage",
-          "value": 38.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
-        },
-        {
-          "skillId": "RIFLES-T1-IMP",
-          "rank": 3,
           "metricKey": "MetricHeadshotDamage",
           "value": 42.0,
           "unit": "%",
@@ -7073,9 +7070,17 @@
         },
         {
           "skillId": "RIFLES-T1-IMP",
+          "rank": 3,
+          "metricKey": "MetricHeadshotDamage",
+          "value": 48.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
+        },
+        {
+          "skillId": "RIFLES-T1-IMP",
           "rank": 4,
           "metricKey": "MetricHeadshotDamage",
-          "value": 46.0,
+          "value": 54.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -7083,7 +7088,7 @@
           "skillId": "RIFLES-T1-IMP",
           "rank": 5,
           "metricKey": "MetricHeadshotDamage",
-          "value": 50.0,
+          "value": 60.0,
           "unit": "%"
         },
         {
@@ -7130,35 +7135,38 @@
           "skillId": "RIFLES-T2-IMP",
           "rank": 1,
           "metricKey": "MetricDamageBonus",
-          "value": 68,
+          "value": 72.0,
           "unit": "%"
         },
         {
           "skillId": "RIFLES-T2-IMP",
           "rank": 2,
           "metricKey": "MetricDamageBonus",
-          "value": 76,
-          "unit": "%"
+          "value": 84.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "RIFLES-T2-IMP",
           "rank": 3,
           "metricKey": "MetricDamageBonus",
-          "value": 84,
-          "unit": "%"
+          "value": 96.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "RIFLES-T2-IMP",
           "rank": 4,
           "metricKey": "MetricDamageBonus",
-          "value": 92,
-          "unit": "%"
+          "value": 108.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "RIFLES-T2-IMP",
           "rank": 5,
           "metricKey": "MetricDamageBonus",
-          "value": 100,
+          "value": 120.0,
           "unit": "%"
         },
         {
@@ -7205,35 +7213,38 @@
           "skillId": "RIFLES-T3-IMP",
           "rank": 1,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 170,
+          "value": 190.0,
           "unit": "%"
         },
         {
           "skillId": "RIFLES-T3-IMP",
           "rank": 2,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 190,
-          "unit": "%"
+          "value": 210.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "RIFLES-T3-IMP",
           "rank": 3,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 210,
-          "unit": "%"
+          "value": 230.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "RIFLES-T3-IMP",
           "rank": 4,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 230,
-          "unit": "%"
+          "value": 250.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "RIFLES-T3-IMP",
           "rank": 5,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 250,
+          "value": 270.0,
           "unit": "%"
         },
         {
@@ -8084,7 +8095,7 @@
             "effectKey": "SkillShotgunT2Desc",
             "baseStaminaCost": 85,
             "baseCooldownSeconds": 80,
-            "baseActiveWeaponDpsPercent": 150,
+            "baseActiveWeaponDpsPercent": 100,
             "disarmedDurationSeconds": 4,
             "requiresActiveWeaponKey": "LabelTreeShotgunName"
           },
@@ -8094,7 +8105,7 @@
               "slot": "effect0",
               "metricKey": "MetricExtraActiveWeaponDps",
               "unit": "%",
-              "base": 150
+              "base": 100
             }
           ],
           "effectiveDescriptionKey": "SkillShotgunT2EffectiveDesc"
@@ -8179,11 +8190,11 @@
                 "metricKey": "MetricExtraActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  180,
-                  200,
-                  220,
-                  240,
-                  260
+                  125.0,
+                  150.0,
+                  175.0,
+                  200.0,
+                  225.0
                 ]
               }
             ]
@@ -8679,35 +8690,38 @@
           "skillId": "SHOTGUNS-T2-IMP",
           "rank": 1,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 180,
+          "value": 125.0,
           "unit": "%"
         },
         {
           "skillId": "SHOTGUNS-T2-IMP",
           "rank": 2,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 200,
-          "unit": "%"
+          "value": 150.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "SHOTGUNS-T2-IMP",
           "rank": 3,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 220,
-          "unit": "%"
+          "value": 175.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "SHOTGUNS-T2-IMP",
           "rank": 4,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 240,
-          "unit": "%"
+          "value": 200.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "SHOTGUNS-T2-IMP",
           "rank": 5,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 260,
+          "value": 225.0,
           "unit": "%"
         },
         {
@@ -10973,7 +10987,7 @@
             "effectKey": "SkillAxeT1Desc",
             "baseStaminaCost": 65,
             "baseCooldownSeconds": 50,
-            "baseActiveWeaponDpsPercent": 150,
+            "baseActiveWeaponDpsPercent": 80,
             "requiresActiveWeaponKey": "LabelTreeAxeName",
             "rangeMeters": 3.5,
             "attackConeDegrees": 90
@@ -10984,7 +10998,7 @@
               "slot": "effect0",
               "metricKey": "MetricActiveWeaponDps",
               "unit": "%",
-              "base": 150
+              "base": 80
             }
           ],
           "effectiveDescriptionKey": "SkillAxeT1EffectiveDesc"
@@ -11069,11 +11083,11 @@
                 "metricKey": "MetricActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  220,
-                  240,
-                  260,
-                  280,
-                  300
+                  100.0,
+                  120.0,
+                  140.0,
+                  160.0,
+                  180.0
                 ]
               }
             ]
@@ -11132,7 +11146,7 @@
             "effectKey": "SkillAxeT2Desc",
             "baseStaminaCost": 75,
             "baseCooldownSeconds": 80,
-            "baseActiveWeaponDpsPercent": 250,
+            "baseActiveWeaponDpsPercent": 140,
             "crippledDurationSeconds": 4,
             "buffDurationSeconds": 5,
             "baseCritDamageBonusPercent": 25,
@@ -11146,7 +11160,7 @@
               "slot": "effect0",
               "metricKey": "MetricActiveWeaponDps",
               "unit": "%",
-              "base": 250
+              "base": 140
             },
             {
               "slot": "effect1",
@@ -11249,11 +11263,11 @@
                 "metricKey": "MetricActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  250,
-                  350,
-                  350,
-                  350,
-                  450
+                  140,
+                  180,
+                  180,
+                  180,
+                  220
                 ]
               },
               {
@@ -11776,15 +11790,14 @@
           "skillId": "AXES-T1-IMP",
           "rank": 1,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 170.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 100.0,
+          "unit": "%"
         },
         {
           "skillId": "AXES-T1-IMP",
           "rank": 2,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 190.0,
+          "value": 120.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -11792,7 +11805,7 @@
           "skillId": "AXES-T1-IMP",
           "rank": 3,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 210.0,
+          "value": 140.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -11800,7 +11813,7 @@
           "skillId": "AXES-T1-IMP",
           "rank": 4,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 230.0,
+          "value": 160.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -11808,42 +11821,45 @@
           "skillId": "AXES-T1-IMP",
           "rank": 5,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 250.0,
+          "value": 180.0,
           "unit": "%"
         },
         {
           "skillId": "AXES-T2-IMP",
           "rank": 1,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 250,
-          "unit": "%"
+          "value": 140,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "AXES-T2-IMP",
           "rank": 2,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 350,
+          "value": 180,
           "unit": "%"
         },
         {
           "skillId": "AXES-T2-IMP",
           "rank": 3,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 350,
-          "unit": "%"
+          "value": 180,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "AXES-T2-IMP",
           "rank": 4,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 350,
-          "unit": "%"
+          "value": 180,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "AXES-T2-IMP",
           "rank": 5,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 450,
+          "value": 220,
           "unit": "%"
         },
         {
@@ -12630,7 +12646,7 @@
             "effectKey": "SkillHammerT1Desc",
             "baseStaminaCost": 65,
             "baseCooldownSeconds": 50,
-            "baseActiveWeaponDpsPercent": 100,
+            "baseActiveWeaponDpsPercent": 60,
             "disarmedDurationSeconds": 3,
             "requiresActiveWeaponKey": "LabelTreeHammerName",
             "rangeMeters": 3.5,
@@ -12642,7 +12658,7 @@
               "slot": "effect0",
               "metricKey": "MetricActiveWeaponDps",
               "unit": "%",
-              "base": 100
+              "base": 60
             }
           ],
           "effectiveDescriptionKey": "SkillHammerT1EffectiveDesc"
@@ -12727,11 +12743,11 @@
                 "metricKey": "MetricActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  68,
-                  76,
-                  84,
-                  92,
-                  100
+                  80.0,
+                  100.0,
+                  120.0,
+                  140.0,
+                  160.0
                 ]
               }
             ]
@@ -12790,8 +12806,8 @@
             "effectKey": "SkillHammerT2Desc",
             "baseStaminaCost": 75,
             "baseCooldownSeconds": 80,
-            "buffDurationSeconds": 6,
-            "baseDamageBonusPercent": 60,
+            "buffDurationSeconds": 8,
+            "baseDamageBonusPercent": 70,
             "requiresActiveWeaponKey": "LabelTreeHammerName"
           },
           "descriptionKey": "SkillHammerT2Desc",
@@ -12800,7 +12816,7 @@
               "slot": "effect0",
               "metricKey": "MetricDamageBonus",
               "unit": "%",
-              "base": 60
+              "base": 70
             }
           ],
           "effectiveDescriptionKey": "SkillHammerT2EffectiveDesc"
@@ -12885,11 +12901,11 @@
                 "metricKey": "MetricDamageBonus",
                 "unit": "%",
                 "values": [
-                  58,
-                  66,
-                  74,
-                  82,
-                  90
+                  84.0,
+                  98.0,
+                  112.0,
+                  126.0,
+                  140.0
                 ]
               }
             ]
@@ -12928,7 +12944,8 @@
             "id": "HAMMERS-T2-WAY-2",
             "nameKey": "SkillHammerT2Way2Name",
             "effectKey": "SkillHammerT2Way2Desc",
-            "requiredSkillPoints": 11
+            "requiredSkillPoints": 11,
+            "buffDurationBonusSeconds": 4
           },
           "descriptionKey": "SkillHammerT2Way2Desc"
         },
@@ -12948,7 +12965,7 @@
             "effectKey": "SkillHammerT3Desc",
             "baseStaminaCost": 85,
             "baseCooldownSeconds": 120,
-            "baseActiveWeaponDpsPercent": 350,
+            "baseActiveWeaponDpsPercent": 175,
             "buffDurationSeconds": 8,
             "requiresActiveWeaponKey": "LabelTreeHammerName",
             "rangeMeters": 3.5,
@@ -12960,7 +12977,7 @@
               "slot": "effect0",
               "metricKey": "MetricActiveWeaponDps",
               "unit": "%",
-              "base": 350
+              "base": 175
             }
           ],
           "effectiveDescriptionKey": "SkillHammerT3EffectiveDesc"
@@ -13045,11 +13062,11 @@
                 "metricKey": "MetricActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  390,
-                  430,
-                  470,
-                  510,
-                  550
+                  210.0,
+                  245.0,
+                  280.0,
+                  315.0,
+                  350.0
                 ]
               }
             ]
@@ -13135,11 +13152,11 @@
                 "metricKey": "MetricActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  500,
-                  550,
-                  600,
-                  650,
-                  700
+                  200.0,
+                  260.0,
+                  320.0,
+                  380.0,
+                  440.0
                 ]
               },
               {
@@ -13285,15 +13302,14 @@
           "skillId": "HAMMERS-T2-IMP",
           "rank": 1,
           "metricKey": "MetricDamageBonus",
-          "value": 72.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 84.0,
+          "unit": "%"
         },
         {
           "skillId": "HAMMERS-T2-IMP",
           "rank": 2,
           "metricKey": "MetricDamageBonus",
-          "value": 84.0,
+          "value": 98.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -13301,7 +13317,7 @@
           "skillId": "HAMMERS-T2-IMP",
           "rank": 3,
           "metricKey": "MetricDamageBonus",
-          "value": 96.0,
+          "value": 112.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -13309,7 +13325,7 @@
           "skillId": "HAMMERS-T2-IMP",
           "rank": 4,
           "metricKey": "MetricDamageBonus",
-          "value": 108.0,
+          "value": 126.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -13317,7 +13333,7 @@
           "skillId": "HAMMERS-T2-IMP",
           "rank": 5,
           "metricKey": "MetricDamageBonus",
-          "value": 120.0,
+          "value": 140.0,
           "unit": "%"
         },
         {
@@ -13364,35 +13380,38 @@
           "skillId": "HAMMERS-T3-IMP",
           "rank": 1,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 390,
+          "value": 210.0,
           "unit": "%"
         },
         {
           "skillId": "HAMMERS-T3-IMP",
           "rank": 2,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 430,
-          "unit": "%"
+          "value": 245.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "HAMMERS-T3-IMP",
           "rank": 3,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 470,
-          "unit": "%"
+          "value": 280.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "HAMMERS-T3-IMP",
           "rank": 4,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 510,
-          "unit": "%"
+          "value": 315.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "HAMMERS-T3-IMP",
           "rank": 5,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 550,
+          "value": 350.0,
           "unit": "%"
         },
         {
@@ -13474,35 +13493,38 @@
           "skillId": "HAMMERS-ULT",
           "rank": 1,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 500,
+          "value": 200.0,
           "unit": "%"
         },
         {
           "skillId": "HAMMERS-ULT",
           "rank": 2,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 550,
-          "unit": "%"
+          "value": 260.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "HAMMERS-ULT",
           "rank": 3,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 600,
-          "unit": "%"
+          "value": 320.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "HAMMERS-ULT",
           "rank": 4,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 650,
-          "unit": "%"
+          "value": 380.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "HAMMERS-ULT",
           "rank": 5,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 700,
+          "value": 440.0,
           "unit": "%"
         },
         {
@@ -13654,15 +13676,14 @@
           "skillId": "HAMMERS-T1-IMP",
           "rank": 1,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 120.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 80.0,
+          "unit": "%"
         },
         {
           "skillId": "HAMMERS-T1-IMP",
           "rank": 2,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 140.0,
+          "value": 100.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -13670,7 +13691,7 @@
           "skillId": "HAMMERS-T1-IMP",
           "rank": 3,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 160.0,
+          "value": 120.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -13678,7 +13699,7 @@
           "skillId": "HAMMERS-T1-IMP",
           "rank": 4,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 180.0,
+          "value": 140.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -13686,7 +13707,7 @@
           "skillId": "HAMMERS-T1-IMP",
           "rank": 5,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 200.0,
+          "value": 160.0,
           "unit": "%"
         },
         {
@@ -14545,7 +14566,7 @@
             "effectKey": "SkillKnifeT3Desc",
             "baseStaminaCost": 85,
             "baseCooldownSeconds": 120,
-            "baseActiveWeaponDpsPercent": 225,
+            "baseActiveWeaponDpsPercent": 100,
             "poisonDurationSeconds": 10,
             "requiresActiveWeaponKey": "LabelTreeKnifeName",
             "rangeMeters": 3.5,
@@ -14557,7 +14578,7 @@
               "slot": "effect0",
               "metricKey": "MetricActiveWeaponDps",
               "unit": "%",
-              "base": 225
+              "base": 100
             }
           ],
           "effectiveDescriptionKey": "SkillKnifeT3EffectiveDesc"
@@ -14642,11 +14663,11 @@
                 "metricKey": "MetricActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  250,
-                  275,
-                  300,
-                  325,
-                  350
+                  135.0,
+                  170.0,
+                  205.0,
+                  240.0,
+                  275.0
                 ]
               }
             ]
@@ -14667,7 +14688,8 @@
             "id": "KNIVES-T3-WAY-1",
             "nameKey": "SkillKnifeT3Way1Name",
             "effectKey": "SkillKnifeT3Way1Desc",
-            "requiredSkillPoints": 11
+            "requiredSkillPoints": 11,
+            "additionalActiveWeaponDpsPercentPerDebuff": 50
           },
           "descriptionKey": "SkillKnifeT3Way1Desc"
         },
@@ -15049,35 +15071,38 @@
           "skillId": "KNIVES-T3-IMP",
           "rank": 1,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 250,
+          "value": 135.0,
           "unit": "%"
         },
         {
           "skillId": "KNIVES-T3-IMP",
           "rank": 2,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 275,
-          "unit": "%"
+          "value": 170.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "KNIVES-T3-IMP",
           "rank": 3,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 300,
-          "unit": "%"
+          "value": 205.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "KNIVES-T3-IMP",
           "rank": 4,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 325,
-          "unit": "%"
+          "value": 240.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "KNIVES-T3-IMP",
           "rank": 5,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 350,
+          "value": 275.0,
           "unit": "%"
         },
         {
@@ -15724,7 +15749,7 @@
             "effectKey": "SkillSwordT1Desc",
             "baseStaminaCost": 65,
             "baseCooldownSeconds": 50,
-            "baseActiveWeaponDpsPercent": 120,
+            "baseActiveWeaponDpsPercent": 70,
             "staminaPerTarget": 5,
             "missingHpHealingPercentPerTarget": 10,
             "requiresActiveWeaponKey": "LabelTreeSwordName",
@@ -15737,7 +15762,7 @@
               "slot": "effect0",
               "metricKey": "MetricActiveWeaponDps",
               "unit": "%",
-              "base": 120
+              "base": 70
             }
           ],
           "effectiveDescriptionKey": "SkillSwordT1EffectiveDesc"
@@ -15822,11 +15847,11 @@
                 "metricKey": "MetricActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  170,
-                  190,
-                  210,
-                  230,
-                  250
+                  90.0,
+                  110.0,
+                  130.0,
+                  150.0,
+                  170.0
                 ]
               }
             ]
@@ -16149,10 +16174,10 @@
                 "unit": "%",
                 "values": [
                   125,
-                  145,
-                  145,
-                  145,
-                  175
+                  175,
+                  175,
+                  175,
+                  250
                 ]
               },
               {
@@ -16253,15 +16278,16 @@
                 "metricKey": "MetricActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  140,
-                  180,
-                  220,
-                  260,
-                  300
+                  80.0,
+                  110.0,
+                  140.0,
+                  170.0,
+                  200.0
                 ]
               }
             ],
-            "attackConeDegrees": 180
+            "attackConeDegrees": 180,
+            "rangeMeters": 5
           },
           "descriptionKey": "SkillSwordUltDesc"
         }
@@ -16496,15 +16522,14 @@
           "skillId": "SWORDS-T1-IMP",
           "rank": 1,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 140.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 90.0,
+          "unit": "%"
         },
         {
           "skillId": "SWORDS-T1-IMP",
           "rank": 2,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 160.0,
+          "value": 110.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -16512,7 +16537,7 @@
           "skillId": "SWORDS-T1-IMP",
           "rank": 3,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 180.0,
+          "value": 130.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -16520,7 +16545,7 @@
           "skillId": "SWORDS-T1-IMP",
           "rank": 4,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 200.0,
+          "value": 150.0,
           "unit": "%",
           "noteKey": "NoteEstimatedPatchRank"
         },
@@ -16528,7 +16553,7 @@
           "skillId": "SWORDS-T1-IMP",
           "rank": 5,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 220.0,
+          "value": 170.0,
           "unit": "%"
         },
         {
@@ -16577,28 +16602,30 @@
           "skillId": "SWORDS-T3-IMP",
           "rank": 2,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 145,
+          "value": 175,
           "unit": "%"
         },
         {
           "skillId": "SWORDS-T3-IMP",
           "rank": 3,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 145,
-          "unit": "%"
+          "value": 175,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "SWORDS-T3-IMP",
           "rank": 4,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 145,
-          "unit": "%"
+          "value": 175,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "SWORDS-T3-IMP",
           "rank": 5,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 175,
+          "value": 250,
           "unit": "%"
         },
         {
@@ -16715,35 +16742,38 @@
           "skillId": "SWORDS-ULT",
           "rank": 1,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 140,
+          "value": 80.0,
           "unit": "%"
         },
         {
           "skillId": "SWORDS-ULT",
           "rank": 2,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 180,
-          "unit": "%"
+          "value": 110.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "SWORDS-ULT",
           "rank": 3,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 220,
-          "unit": "%"
+          "value": 140.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "SWORDS-ULT",
           "rank": 4,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 260,
-          "unit": "%"
+          "value": 170.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "SWORDS-ULT",
           "rank": 5,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 300,
+          "value": 200.0,
           "unit": "%"
         },
         {
@@ -17421,7 +17451,9 @@
             ],
             "effectiveDescriptionKey": "SkillFishingT1EffectiveDesc",
             "rangeMeters": 3.5,
-            "attackConeDegrees": 90
+            "attackConeDegrees": 90,
+            "baseStaminaCost": 65,
+            "baseCooldownSeconds": 50
           },
           "descriptionKey": "SkillFishingT1Desc",
           "effectiveEffects": [
@@ -17686,7 +17718,9 @@
                 "base": 10
               }
             ],
-            "effectiveDescriptionKey": "SkillFishingT2EffectiveDesc"
+            "effectiveDescriptionKey": "SkillFishingT2EffectiveDesc",
+            "baseStaminaCost": 75,
+            "baseCooldownSeconds": 80
           },
           "descriptionKey": "SkillFishingT2Desc",
           "effectiveEffects": [
@@ -17724,11 +17758,11 @@
                 "metricKey": "MetricCooldown",
                 "unit": "s",
                 "values": [
-                  86,
-                  74,
-                  64,
-                  56,
-                  50
+                  70,
+                  60,
+                  52,
+                  45,
+                  40
                 ]
               }
             ]
@@ -17739,11 +17773,11 @@
               "metricKey": "MetricCooldown",
               "unit": "s",
               "values": [
-                86,
-                74,
-                64,
-                56,
-                50
+                70,
+                60,
+                52,
+                45,
+                40
               ]
             }
           ]
@@ -17914,7 +17948,9 @@
             "tier": "T3",
             "max": 1,
             "requiredTreePoints": 25,
-            "descriptionKey": "SkillFishingT3Desc"
+            "descriptionKey": "SkillFishingT3Desc",
+            "baseStaminaCost": 85,
+            "baseCooldownSeconds": 120
           },
           "descriptionKey": "SkillFishingT3Desc",
           "effectiveEffects": [
@@ -18073,42 +18109,45 @@
           "skillId": "FISH-T3-CD",
           "rank": 0,
           "metricKey": "MetricCooldown",
-          "value": 150,
+          "value": 120,
           "unit": "s"
         },
         {
           "skillId": "FISH-T3-CD",
           "rank": 1,
           "metricKey": "MetricCooldown",
-          "value": 129,
+          "value": 106,
           "unit": "s"
         },
         {
           "skillId": "FISH-T3-CD",
           "rank": 2,
           "metricKey": "MetricCooldown",
-          "value": 111,
-          "unit": "s"
+          "value": 91,
+          "unit": "s",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "FISH-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
-          "value": 96,
-          "unit": "s"
+          "value": 78,
+          "unit": "s",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "FISH-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
-          "value": 84,
-          "unit": "s"
+          "value": 68,
+          "unit": "s",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "FISH-T3-CD",
           "rank": 5,
           "metricKey": "MetricCooldown",
-          "value": 75,
+          "value": 60,
           "unit": "s"
         },
         {
@@ -18170,35 +18209,38 @@
           "skillId": "FISH-T3-IMP",
           "rank": 1,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 110,
+          "value": 120.0,
           "unit": "%"
         },
         {
           "skillId": "FISH-T3-IMP",
           "rank": 2,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 120,
-          "unit": "%"
+          "value": 140.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "FISH-T3-IMP",
           "rank": 3,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 130,
-          "unit": "%"
+          "value": 160.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "FISH-T3-IMP",
           "rank": 4,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 140,
-          "unit": "%"
+          "value": 180.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "FISH-T3-IMP",
           "rank": 5,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 150,
+          "value": 200.0,
           "unit": "%"
         },
         {
@@ -18635,35 +18677,38 @@
           "skillId": "FISH-T2-CD",
           "rank": 1,
           "metricKey": "MetricCooldown",
-          "value": 86,
+          "value": 70,
           "unit": "s"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 2,
           "metricKey": "MetricCooldown",
-          "value": 74,
-          "unit": "s"
+          "value": 60,
+          "unit": "s",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
-          "value": 64,
-          "unit": "s"
+          "value": 52,
+          "unit": "s",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
-          "value": 56,
-          "unit": "s"
+          "value": 45,
+          "unit": "s",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 5,
           "metricKey": "MetricCooldown",
-          "value": 50,
+          "value": 40,
           "unit": "s"
         },
         {
@@ -19207,17 +19252,10 @@
             "max": 1,
             "requirementKey": "ConditionPhysicalDebuff",
             "effectKey": "SkillConstructionT1Desc",
-            "damageBonusPercent": 30,
-            "buffDurationSeconds": 4,
+            "damageBonusPercent": 25,
+            "buffDurationSeconds": 5,
             "baseStaminaCost": 65,
-            "baseCooldownSeconds": 50,
-            "observedStaminaCost": 40,
-            "observedCooldownSeconds": 28,
-            "observedEnhancerRanks": {
-              "cooldown": 4,
-              "stamina": 5,
-              "impact": 0
-            }
+            "baseCooldownSeconds": 50
           },
           "descriptionKey": "SkillConstructionT1Desc",
           "effectiveEffects": [
@@ -19225,7 +19263,7 @@
               "slot": "effect0",
               "metricKey": "EffectDamageBonus",
               "unit": "%",
-              "base": 30
+              "base": 25
             }
           ],
           "effectiveDescriptionKey": "SkillConstructionT1EffectiveDesc"
@@ -19344,7 +19382,7 @@
             "max": 1,
             "requiredSkillPoints": 11,
             "effectKey": "SkillConstructionT1WayUNFADINGDesc",
-            "buffDurationBonusSeconds": 2
+            "buffDurationBonusSeconds": 5
           },
           "descriptionKey": "SkillConstructionT1WayUNFADINGDesc"
         },
@@ -20030,35 +20068,38 @@
           "skillId": "CONSTR-T1-IMP",
           "rank": 1,
           "metricKey": "EffectDamageBonus",
-          "value": 34,
+          "value": 35.0,
           "unit": "%"
         },
         {
           "skillId": "CONSTR-T1-IMP",
           "rank": 2,
           "metricKey": "EffectDamageBonus",
-          "value": 38,
-          "unit": "%"
+          "value": 45.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "CONSTR-T1-IMP",
           "rank": 3,
           "metricKey": "EffectDamageBonus",
-          "value": 42,
-          "unit": "%"
+          "value": 55.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "CONSTR-T1-IMP",
           "rank": 4,
           "metricKey": "EffectDamageBonus",
-          "value": 46,
-          "unit": "%"
+          "value": 65.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "CONSTR-T1-IMP",
           "rank": 5,
           "metricKey": "EffectDamageBonus",
-          "value": 50,
+          "value": 75.0,
           "unit": "%"
         },
         {
@@ -21359,28 +21400,20 @@
             "effectKey": "SkillMiningT1Desc",
             "baseStaminaCost": 65,
             "baseCooldownSeconds": 50,
-            "baseDamageWeaponDpsPercent": 150,
-            "observedStaminaCost": 43,
-            "observedCooldownSeconds": 50,
-            "observedDamageWeaponDpsPercent": 300,
-            "observedEnhancerRanks": {
-              "cooldown": 0,
-              "stamina": 4,
-              "impact": 5
-            },
+            "baseDamageWeaponDpsPercent": 90,
             "descriptionKey": "SkillMiningT1Desc",
-            "baseActiveWeaponDpsPercent": 150,
+            "baseActiveWeaponDpsPercent": 90,
             "rangeMeters": 3.5,
             "attackConeDegrees": 90
           },
           "descriptionKey": "SkillMiningT1Desc",
-          "baseActiveWeaponDpsPercent": 150,
+          "baseActiveWeaponDpsPercent": 90,
           "effectiveEffects": [
             {
               "slot": "effect0",
               "metricKey": "MetricActiveWeaponDps",
               "unit": "%",
-              "base": 150
+              "base": 90
             }
           ],
           "effectiveDescriptionKey": "SkillMiningT1EffectiveDesc"
@@ -21469,7 +21502,7 @@
             "requiredSkillPoints": 11,
             "wayOrder": 1,
             "effectKey": "SkillMiningT1WayBERSERKERDesc",
-            "additionalActiveWeaponDpsPercent": 100
+            "additionalActiveWeaponDpsPercent": 50
           },
           "descriptionKey": "SkillMiningT1WayBERSERKERDesc"
         },
@@ -21694,7 +21727,7 @@
             "unlockDisplayed": 25,
             "baseStaminaCost": 85,
             "baseCooldownSeconds": 120,
-            "buffDurationSeconds": 7,
+            "buffDurationSeconds": 5,
             "meleeDamageBonusPercent": 50,
             "bleedingDurationSeconds": 20,
             "effectKey": "SkillMiningT3Desc"
@@ -21705,7 +21738,7 @@
               "slot": "effect0",
               "metricKey": "EffectDuration",
               "unit": "s",
-              "base": 7
+              "base": 5
             }
           ],
           "effectiveDescriptionKey": "SkillMiningT3EffectiveDesc"
@@ -21807,7 +21840,7 @@
             "wayOrder": 1,
             "requiredSkillPoints": 11,
             "effectKey": "SkillMiningT3WayBERSERKERDesc",
-            "additionalDamageBonusPercent": 20
+            "additionalDamageBonusPercent": 40
           },
           "descriptionKey": "SkillMiningT3WayBERSERKERDesc"
         },
@@ -21832,7 +21865,7 @@
             "wayOrder": 2,
             "requiredSkillPoints": 11,
             "effectKey": "SkillMiningT3WayASSASSINDesc",
-            "criticalDamageBonusPercent": 75
+            "criticalDamageBonusPercent": 40
           },
           "descriptionKey": "SkillMiningT3WayASSASSINDesc"
         },
@@ -22114,35 +22147,38 @@
           "skillId": "MINING-T1-IMP",
           "rank": 1,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 180,
+          "value": 110.0,
           "unit": "%"
         },
         {
           "skillId": "MINING-T1-IMP",
           "rank": 2,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 210,
-          "unit": "%"
+          "value": 130.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "MINING-T1-IMP",
           "rank": 3,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 240,
-          "unit": "%"
+          "value": 150.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "MINING-T1-IMP",
           "rank": 4,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 270,
-          "unit": "%"
+          "value": 170.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "MINING-T1-IMP",
           "rank": 5,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 300,
+          "value": 190.0,
           "unit": "%"
         },
         {
@@ -22229,35 +22265,38 @@
           "skillId": "MINING-T3-IMP",
           "rank": 1,
           "metricKey": "EffectDuration",
-          "value": 8,
+          "value": 7.0,
           "unit": "s"
         },
         {
           "skillId": "MINING-T3-IMP",
           "rank": 2,
           "metricKey": "EffectDuration",
-          "value": 9,
-          "unit": "s"
+          "value": 9.0,
+          "unit": "s",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "MINING-T3-IMP",
           "rank": 3,
           "metricKey": "EffectDuration",
-          "value": 10,
-          "unit": "s"
+          "value": 11.0,
+          "unit": "s",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "MINING-T3-IMP",
           "rank": 4,
           "metricKey": "EffectDuration",
-          "value": 11,
-          "unit": "s"
+          "value": 13.0,
+          "unit": "s",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "MINING-T3-IMP",
           "rank": 5,
           "metricKey": "EffectDuration",
-          "value": 12,
+          "value": 15.0,
           "unit": "s"
         },
         {
@@ -23667,7 +23706,7 @@
             "effectKey": "SkillBotanyT3Desc",
             "descriptionKey": "SkillBotanyT3Desc",
             "requirementKey": "ConditionMeleeWeapon",
-            "baseActiveWeaponDpsPercent": 100,
+            "baseActiveWeaponDpsPercent": 125,
             "targetTypeKey": "TargetSingle",
             "debuffKey": "EffectPoisoned",
             "debuffDurationSeconds": 10,
@@ -23709,8 +23748,8 @@
           "effectKey": "SkillBotanyT3Desc",
           "requirementKey": "ConditionMeleeWeapon",
           "baseStaminaCost": 85,
-          "baseCooldownSeconds": 150,
-          "baseActiveWeaponDpsPercent": 100,
+          "baseCooldownSeconds": 120,
+          "baseActiveWeaponDpsPercent": 125,
           "targetTypeKey": "TargetSingle",
           "debuffKey": "EffectPoisoned",
           "debuffDurationSeconds": 10,
@@ -23750,7 +23789,7 @@
               "slot": "effect0",
               "metricKey": "MetricActiveWeaponDps",
               "unit": "%",
-              "base": 100
+              "base": 125
             }
           ],
           "effectiveDescriptionKey": "SkillBotanyT3EffectiveDesc"
@@ -24348,35 +24387,38 @@
           "skillId": "BOTANY-T3-IMP",
           "rank": 1,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 120,
+          "value": 160.0,
           "unit": "%"
         },
         {
           "skillId": "BOTANY-T3-IMP",
           "rank": 2,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 140,
-          "unit": "%"
+          "value": 195.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "BOTANY-T3-IMP",
           "rank": 3,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 160,
-          "unit": "%"
+          "value": 230.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "BOTANY-T3-IMP",
           "rank": 4,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 180,
-          "unit": "%"
+          "value": 265.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "BOTANY-T3-IMP",
           "rank": 5,
           "metricKey": "MetricActiveWeaponDps",
-          "value": 200,
+          "value": 300.0,
           "unit": "%"
         },
         {
@@ -25481,7 +25523,8 @@
             "observedEnhancerRanks": {
               "stamina": 4,
               "impact": 5
-            }
+            },
+            "cannotUseDuringOtherSkillsOrSkillLockOrTurret": true
           },
           "descriptionKey": "SkillThieveryT1Desc",
           "effectiveEffects": [
@@ -27006,13 +27049,7 @@
             "effectKey": "SkillElectronicsT1Desc",
             "baseStaminaCost": 65,
             "baseCooldownSeconds": 50,
-            "baseActiveWeaponDpsPercent": 150,
-            "observedActiveWeaponDpsPercent": 200,
-            "observedEnhancerRanks": {
-              "cooldown": 3,
-              "stamina": 5,
-              "impact": 5
-            },
+            "baseActiveWeaponDpsPercent": 70,
             "debuffKey": "EffectDisgusted",
             "debuffDurationSeconds": 4,
             "requirementKey": "ConditionRangedWeapon"
@@ -27023,7 +27060,7 @@
               "slot": "effect0",
               "metricKey": "MetricBonusActiveWeaponDamage",
               "unit": "%",
-              "base": 150
+              "base": 70
             }
           ],
           "effectiveDescriptionKey": "SkillElectronicsT1EffectiveDesc"
@@ -27108,11 +27145,11 @@
                 "metricKey": "MetricBonusActiveWeaponDamage",
                 "unit": "%",
                 "values": [
-                  160,
-                  170,
-                  180,
-                  190,
-                  200
+                  90.0,
+                  110.0,
+                  130.0,
+                  150.0,
+                  170.0
                 ]
               }
             ]
@@ -27807,35 +27844,38 @@
           "skillId": "ELECTRONICS-T1-IMP",
           "rank": 1,
           "metricKey": "MetricBonusActiveWeaponDamage",
-          "value": 160,
+          "value": 90.0,
           "unit": "%"
         },
         {
           "skillId": "ELECTRONICS-T1-IMP",
           "rank": 2,
           "metricKey": "MetricBonusActiveWeaponDamage",
-          "value": 170,
-          "unit": "%"
+          "value": 110.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "ELECTRONICS-T1-IMP",
           "rank": 3,
           "metricKey": "MetricBonusActiveWeaponDamage",
-          "value": 180,
-          "unit": "%"
+          "value": 130.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "ELECTRONICS-T1-IMP",
           "rank": 4,
           "metricKey": "MetricBonusActiveWeaponDamage",
-          "value": 190,
-          "unit": "%"
+          "value": 150.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "ELECTRONICS-T1-IMP",
           "rank": 5,
           "metricKey": "MetricBonusActiveWeaponDamage",
-          "value": 200,
+          "value": 170.0,
           "unit": "%"
         },
         {
@@ -28665,13 +28705,7 @@
             "effectKey": "SkillWoodworkingT1Desc",
             "baseStaminaCost": 65,
             "baseCooldownSeconds": 50,
-            "baseActiveWeaponDpsPercent": 100,
-            "observedActiveWeaponDpsPercent": 180,
-            "observedEnhancerRanks": {
-              "cooldown": 5,
-              "stamina": 5,
-              "impact": 5
-            },
+            "baseActiveWeaponDpsPercent": 80,
             "requirementKey": "ConditionMeleeWeapon",
             "bleedingDurationSeconds": 10,
             "rangeMeters": 3.5,
@@ -28683,7 +28717,7 @@
               "slot": "effect0",
               "metricKey": "MetricActiveWeaponDamage",
               "unit": "%",
-              "base": 100
+              "base": 80
             }
           ],
           "effectiveDescriptionKey": "SkillWoodworkingT1EffectiveDesc"
@@ -28768,11 +28802,11 @@
                 "metricKey": "MetricActiveWeaponDamage",
                 "unit": "%",
                 "values": [
-                  116,
-                  132,
-                  148,
-                  164,
-                  180
+                  100.0,
+                  120.0,
+                  140.0,
+                  160.0,
+                  180.0
                 ]
               }
             ]
@@ -28989,7 +29023,7 @@
             "effectKey": "SkillWoodworkingT3Desc",
             "baseStaminaCost": 85,
             "baseCooldownSeconds": 120,
-            "buffDurationSeconds": 6,
+            "buffDurationSeconds": 10,
             "damageBonusPercent": 50,
             "unlockDisplayed": 25
           },
@@ -29109,7 +29143,8 @@
             "id": "WOODWORKING-T3-WAY-1",
             "nameKey": "SkillWoodworkingT3Way1Name",
             "effectKey": "SkillWoodworkingT3Way1Desc",
-            "requiredSkillPoints": 11
+            "requiredSkillPoints": 11,
+            "buffDurationBonusSeconds": 5
           },
           "descriptionKey": "SkillWoodworkingT3Way1Desc"
         },
@@ -29406,35 +29441,38 @@
           "skillId": "WOODWORKING-T1-IMP",
           "rank": 1,
           "metricKey": "MetricActiveWeaponDamage",
-          "value": 116,
+          "value": 100.0,
           "unit": "%"
         },
         {
           "skillId": "WOODWORKING-T1-IMP",
           "rank": 2,
           "metricKey": "MetricActiveWeaponDamage",
-          "value": 132,
-          "unit": "%"
+          "value": 120.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "WOODWORKING-T1-IMP",
           "rank": 3,
           "metricKey": "MetricActiveWeaponDamage",
-          "value": 148,
-          "unit": "%"
+          "value": 140.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "WOODWORKING-T1-IMP",
           "rank": 4,
           "metricKey": "MetricActiveWeaponDamage",
-          "value": 164,
-          "unit": "%"
+          "value": 160.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "WOODWORKING-T1-IMP",
           "rank": 5,
           "metricKey": "MetricActiveWeaponDamage",
-          "value": 180,
+          "value": 180.0,
           "unit": "%"
         },
         {
@@ -30025,9 +30063,9 @@
         },
         "WOODWORKING-T3-WAY-1": {
           "atlas": "assets/skills/WaysSpecialisationIconAtlas.png",
-          "cell": "C5",
-          "column": 2,
-          "row": 4,
+          "cell": "G7",
+          "column": 6,
+          "row": 6,
           "provisional": false
         },
         "WOODWORKING-T3-WAY-2": {
@@ -30241,8 +30279,8 @@
             "effectKey": "SkillHuntingT1Desc",
             "baseStaminaCost": 65,
             "baseCooldownSeconds": 50,
-            "buffDurationSeconds": 4,
-            "damageBonusPercent": 30,
+            "buffDurationSeconds": 5,
+            "damageBonusPercent": 25,
             "requirementKey": "ConditionMentalDebuff"
           },
           "descriptionKey": "SkillHuntingT1Desc",
@@ -30251,7 +30289,7 @@
               "slot": "effect0",
               "metricKey": "MetricDamageBonus",
               "unit": "%",
-              "base": 30
+              "base": 25
             }
           ],
           "effectiveDescriptionKey": "SkillHuntingT1EffectiveDesc"
@@ -30336,11 +30374,11 @@
                 "metricKey": "MetricDamageBonus",
                 "unit": "%",
                 "values": [
-                  34,
-                  38,
-                  42,
-                  46,
-                  50
+                  35.0,
+                  45.0,
+                  55.0,
+                  65.0,
+                  75.0
                 ]
               }
             ]
@@ -30379,7 +30417,8 @@
             "id": "HUNTING-T1-WAY-2",
             "nameKey": "SkillHuntingT1Way2Name",
             "effectKey": "SkillHuntingT1Way2Desc",
-            "requiredSkillPoints": 11
+            "requiredSkillPoints": 11,
+            "buffDurationBonusSeconds": 5
           },
           "descriptionKey": "SkillHuntingT1Way2Desc"
         },
@@ -31025,35 +31064,38 @@
           "skillId": "HUNTING-T1-IMP",
           "rank": 1,
           "metricKey": "MetricDamageBonus",
-          "value": 34,
+          "value": 35.0,
           "unit": "%"
         },
         {
           "skillId": "HUNTING-T1-IMP",
           "rank": 2,
           "metricKey": "MetricDamageBonus",
-          "value": 38,
-          "unit": "%"
+          "value": 45.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "HUNTING-T1-IMP",
           "rank": 3,
           "metricKey": "MetricDamageBonus",
-          "value": 42,
-          "unit": "%"
+          "value": 55.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "HUNTING-T1-IMP",
           "rank": 4,
           "metricKey": "MetricDamageBonus",
-          "value": 46,
-          "unit": "%"
+          "value": 65.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "HUNTING-T1-IMP",
           "rank": 5,
           "metricKey": "MetricDamageBonus",
-          "value": 50,
+          "value": 75.0,
           "unit": "%"
         },
         {
@@ -32201,7 +32243,8 @@
             "confusedDurationSeconds": 3,
             "dazedDurationSeconds": 3,
             "blindedDurationSeconds": 2,
-            "unlockDisplayed": 25
+            "unlockDisplayed": 25,
+            "cannotUseDuringOtherSkillsOrSkillLockOrTurret": true
           },
           "descriptionKey": "SkillMechanicsT3Desc",
           "effectiveEffects": [
@@ -33418,7 +33461,8 @@
             ],
             "hpBelowPercent": 25,
             "debuffKey": "EffectDistracted",
-            "debuffDurationSeconds": 4
+            "debuffDurationSeconds": 4,
+            "availabilityIndicatorWhenReady": true
           },
           "descriptionKey": "SkillStreetSmartsP3Desc"
         },
@@ -33677,8 +33721,8 @@
             "effectKey": "SkillStreetSmartsT2Desc",
             "baseStaminaCost": 75,
             "baseCooldownSeconds": 80,
-            "buffDurationSeconds": 15,
-            "damageBonusPercentPerMissingHpPercent": 0.5,
+            "buffDurationSeconds": 10,
+            "damageBonusPercentPerMissingHpPercent": 1,
             "unlockDisplayed": 10
           },
           "descriptionKey": "SkillStreetSmartsT2Desc",
@@ -33687,7 +33731,7 @@
               "slot": "effect0",
               "metricKey": "EffectDuration",
               "unit": "s",
-              "base": 15
+              "base": 10
             }
           ],
           "effectiveDescriptionKey": "SkillStreetSmartsT2EffectiveDesc"
@@ -33772,11 +33816,11 @@
                 "metricKey": "EffectDuration",
                 "unit": "s",
                 "values": [
-                  18,
-                  21,
-                  24,
-                  27,
-                  30
+                  12.0,
+                  14.0,
+                  16.0,
+                  18.0,
+                  20.0
                 ]
               }
             ]
@@ -33815,7 +33859,8 @@
             "id": "STREETSMARTS-T2-WAY-2",
             "nameKey": "SkillStreetSmartsT2Way2Name",
             "effectKey": "SkillStreetSmartsT2Way2Desc",
-            "requiredSkillPoints": 11
+            "requiredSkillPoints": 11,
+            "criticalDamagePercentPerMissingHpPercent": 1
           },
           "descriptionKey": "SkillStreetSmartsT2Way2Desc"
         },
@@ -33835,7 +33880,7 @@
             "effectKey": "SkillStreetSmartsT3Desc",
             "baseStaminaCost": 85,
             "baseCooldownSeconds": 120,
-            "baseActiveWeaponDpsPercent": 400,
+            "baseActiveWeaponDpsPercent": 150,
             "requirementKey": "ConditionMeleeWeapon",
             "debuffKey": "EffectVulnerable",
             "debuffDurationSeconds": 4,
@@ -33849,7 +33894,7 @@
               "slot": "effect0",
               "metricKey": "MetricActiveWeaponDamage",
               "unit": "%",
-              "base": 400
+              "base": 150
             }
           ],
           "effectiveDescriptionKey": "SkillStreetSmartsT3EffectiveDesc"
@@ -33934,11 +33979,11 @@
                 "metricKey": "MetricActiveWeaponDamage",
                 "unit": "%",
                 "values": [
-                  450,
-                  500,
-                  550,
-                  600,
-                  650
+                  185.0,
+                  220.0,
+                  255.0,
+                  290.0,
+                  325.0
                 ]
               }
             ]
@@ -34378,35 +34423,38 @@
           "skillId": "STREETSMARTS-T2-IMP",
           "rank": 1,
           "metricKey": "EffectDuration",
-          "value": 18,
+          "value": 12.0,
           "unit": "s"
         },
         {
           "skillId": "STREETSMARTS-T2-IMP",
           "rank": 2,
           "metricKey": "EffectDuration",
-          "value": 21,
-          "unit": "s"
+          "value": 14.0,
+          "unit": "s",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "STREETSMARTS-T2-IMP",
           "rank": 3,
           "metricKey": "EffectDuration",
-          "value": 24,
-          "unit": "s"
+          "value": 16.0,
+          "unit": "s",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "STREETSMARTS-T2-IMP",
           "rank": 4,
           "metricKey": "EffectDuration",
-          "value": 27,
-          "unit": "s"
+          "value": 18.0,
+          "unit": "s",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "STREETSMARTS-T2-IMP",
           "rank": 5,
           "metricKey": "EffectDuration",
-          "value": 30,
+          "value": 20.0,
           "unit": "s"
         },
         {
@@ -34453,35 +34501,38 @@
           "skillId": "STREETSMARTS-T3-IMP",
           "rank": 1,
           "metricKey": "MetricActiveWeaponDamage",
-          "value": 450,
+          "value": 185.0,
           "unit": "%"
         },
         {
           "skillId": "STREETSMARTS-T3-IMP",
           "rank": 2,
           "metricKey": "MetricActiveWeaponDamage",
-          "value": 500,
-          "unit": "%"
+          "value": 220.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "STREETSMARTS-T3-IMP",
           "rank": 3,
           "metricKey": "MetricActiveWeaponDamage",
-          "value": 550,
-          "unit": "%"
+          "value": 255.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "STREETSMARTS-T3-IMP",
           "rank": 4,
           "metricKey": "MetricActiveWeaponDamage",
-          "value": 600,
-          "unit": "%"
+          "value": 290.0,
+          "unit": "%",
+          "noteKey": "NoteEstimatedPatchRank"
         },
         {
           "skillId": "STREETSMARTS-T3-IMP",
           "rank": 5,
           "metricKey": "MetricActiveWeaponDamage",
-          "value": 650,
+          "value": 325.0,
           "unit": "%"
         },
         {
@@ -35662,7 +35713,8 @@
             "id": "FLEXIBLEARMOR-T1-WAY-2",
             "nameKey": "SkillFlexibleArmorT1Way2Name",
             "effectKey": "SkillFlexibleArmorT1Way2Desc",
-            "requiredSkillPoints": 11
+            "requiredSkillPoints": 11,
+            "additionalDamageBonusPercent": 12
           },
           "descriptionKey": "SkillFlexibleArmorT1Way2Desc"
         },
@@ -35867,7 +35919,7 @@
             "baseStaminaCost": 85,
             "baseCooldownSeconds": 120,
             "evasionBonusPercent": 10,
-            "damageBonusPercent": 30,
+            "damageBonusPercent": 50,
             "observedFollowupDurationSeconds": 13,
             "followupEvasionPenaltyPercent": 20,
             "armorTables": [
@@ -36013,7 +36065,8 @@
             "id": "FLEXIBLEARMOR-T3-WAY-1",
             "nameKey": "SkillFlexibleArmorT3Way1Name",
             "effectKey": "SkillFlexibleArmorT3Way1Desc",
-            "requiredSkillPoints": 11
+            "requiredSkillPoints": 11,
+            "additionalDamageBonusPercent": 25
           },
           "descriptionKey": "SkillFlexibleArmorT3Way1Desc"
         },
@@ -38193,9 +38246,9 @@
         },
         "FLEXIBLEARMOR-T1-WAY-2": {
           "atlas": "assets/skills/WaysSpecialisationIconAtlas.png",
-          "cell": "C8",
-          "column": 2,
-          "row": 7,
+          "cell": "G1",
+          "column": 6,
+          "row": 0,
           "provisional": false
         },
         "FLEXIBLEARMOR-T2-WAY-1": {
@@ -44949,7 +45002,7 @@
       "IMP": "assets/skills/OverlayEnhancerImpact.png"
     }
   },
-  "gamePatch": "0.7.0.8",
+  "gamePatch": "0.7.0.9",
   "patchExtras": {
     "survivalWeaponDamagePerBonusLevel": [
       3,
@@ -44999,6 +45052,11 @@
         12
       ]
     },
-    "source": "https://www.persist.online/en/blog/pre-alpha-patchnotes-v-0-7-0-8/"
+    "source": "https://www.persist.online/en/blog/pre-alpha-patchnotes-v-0-7-0-8/",
+    "patch0709": {
+      "machineGunRandomSprayDeviationIncreasePercent": 10,
+      "titanTurretLongBurstSpreadReductionUpToPercent": 13,
+      "source": "https://www.persist.online/en/blog/pre-alpha-patchnotes-v-0-7-0-9/"
+    }
   }
 }
