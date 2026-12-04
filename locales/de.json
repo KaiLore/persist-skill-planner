@@ -4,7 +4,7 @@
   "label": "Deutsch",
   "texts": {
     "LabelLanguage": "Sprache",
-    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.16.0",
+    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.16.1",
     "TitleCharPlanner": "Charakter & Skill Planner",
     "HintTreeCount": "25 Bäume · Waffen, Berufe, Rüstungen und Sonstiges · offline",
     "LabelCharakterUndBadges": "Charakter und Badges",
@@ -123,7 +123,7 @@
     "SourceUserReadout": "Im Spiel abgelesen",
 
     "TitleSources": "Quellen und Regeln",
-    "PatchDataStatus": "Datenstand: Spielpatch 0.7.0.9. Freischaltungen verwenden ausgegebene Skillpunkte. Nicht vollständig veröffentlichte Rangstaffeln sind als Schätzwerte mit ≈ gekennzeichnet.",
+    "PatchDataStatus": "Datenstand: Spielpatch 0.7.0.9. Freischaltungen verwenden ausgegebene Skillpunkte. Nicht vollständig veröffentlichte Rangstaffeln sind als Schätzwerte dunkelrot gekennzeichnet.",
     "RulePatch0709": "Patch 0.7.0.9: Maschinengewehre haben +10 % zufällige Streuungsabweichung und ein angepasstes festes Muster. Titan Turret hat bei längeren Salven bis zu 13 % weniger zufällige Streuung. Blackout und Sixth Sense können nicht während anderer Fähigkeiten, bei Fähigkeitsblockade oder an einem Geschütz eingesetzt werden.",
     "RulePatchExtras": "Patch 0.7.0.8: Survival-Waffenschaden je Bonuslevel 3/4/5/6/7 %. Kritischer Schaden und Kopfschussschaden als Perks insgesamt 8/13/16 %. Die medizinische Grund-Anwendungszeit beträgt 1 s; medizinische Grundheilung steigt um 20 %. Offensivmods und Nahrungsbuffs wurden ebenfalls angepasst. Modifikationen (T1/T2/T3): Lethal kritischer Schaden 2/4/8 %, Davidic Waffenschaden gegen Elite/Bosse 4/8/16 %, Predator gegen Nicht-Elite-Tiere 5/10/20 %, Ruthless gegen Nicht-Elite-NPCs 4/8/16 %, Homicidal gegen Spieler 3/6/12 %. Nahrung: Waffenschaden 5/10/20 %, kritische Trefferchance 3/6/12 %.",
     "PatchCombatRules": "Spielpatch 0.7.0.0: Schadensboni werden innerhalb desselben Keyword-Buckets addiert und zwischen Buckets multipliziert. Der Planner berechnet keine vollständigen Kampfschäden. Blutung, Feuer und Gift umgehen Schilde. Genauigkeit beeinflusst Streuung und Kamerarückstoß; der frühere Rückstoß-Stat entfällt. Waffenspecials bleiben davon getrennt: Alle Schrotflinten besitzen Streuschuss (kegelförmige Projektile) und Rückstoß (Zurückstoßen von Nicht-Spielern); Schwerter besitzen Riposte und Momentum. Bei Fähigkeiten mit aktiven Waffen-DPS ist der Wert im Charaktermenü mit gezogener passender Waffe maßgeblich, nicht die DPS im Gegenstands-Tooltip. Buffs werden im Charaktermenü geprüft.",
@@ -1051,7 +1051,7 @@
     "SkillFishingP2Desc": "Erhöht die Sammelgeschwindigkeit.",
 
     "SkillFishingP3Name": "Fischer-Wartung",
-    "SkillFishingP3Desc": "Verringert den Haltbarkeitsverlust der Angel.",
+    "SkillFishingP3Desc": "Verringert den Haltbarkeitsverlust der Angel. Zusätzlich: Erhöht die Heilung durch Fähigkeiten und Verbrauchsgüter.",
 
     "SkillFishingP5Name": "Regenfest",
     "SkillFishingP5Desc": "Gewährt Waffenschaden, während mindestens zwei Debuffs auf dir aktiv sind.",
@@ -1286,7 +1286,7 @@
     "SkillBotanyP2Desc": "Beim Ernten mit Gartenscheren",
 
     "SkillBotanyP3Name": "Botaniker-Wartung",
-    "SkillBotanyP3Desc": "Beim Ernten mit Gartenscheren",
+    "SkillBotanyP3Desc": "Reduziert beim Ernten mit Gartenscheren den Haltbarkeitsverlust. Zusätzlich: Chance auf eine zweite Ressourcenmail von Nodes. Nach der Beanspruchung einer Node werden Ressourcen per Mail zugeschickt.",
 
     "SkillBotanyP4Name": "Schmerztoleranz",
     "SkillBotanyP4Desc": "Erhöht nach natürlichem Auslaufen eines Debuffs für 8 s den kritischen Schaden; bis zu zehnmal stapelbar. Auffrischung einzelner Stapel nicht angegeben.",
@@ -1365,7 +1365,7 @@
     "SkillThieveryP2Desc": "Erhöht beim Ernten mit Dietrichen die Sammelgeschwindigkeit.",
 
     "SkillThieveryP3Name": "Diebeswartung",
-    "SkillThieveryP3Desc": "Reduziert beim Ernten mit Dietrichen den Haltbarkeitsverlust.",
+    "SkillThieveryP3Desc": "Reduziert beim Ernten mit Dietrichen den Haltbarkeitsverlust. Zusätzlich: Chance auf doppelte Belohnung bei Fraktionsquests.",
 
     "SkillThieveryP4Name": "Katzenhafte Gewandtheit",
     "SkillThieveryP4Desc": "Erhöht die Sprunghöhe. Gewährt nach dem Sammeln mit einem beliebigen Werkzeug Eile für 10 s.",
@@ -2219,6 +2219,7 @@
     "MetricDistractedDuration": "Abgelenkt-Dauer",
     "MetricDiveDuration": "Tauchdauer",
     "MetricDoubleEffectChance": "Verdopplungschance",
+    "MetricDoubleFactionRewardChance": "Chance auf doppelte Fraktionsquest-Belohnung",
     "MetricDurabilityLoss": "Haltbarkeitsverlust",
     "MetricDurabilityLossReduction": "Reduzierter Haltbarkeitsverlust",
     "MetricDurationExtensionChance": "Chance auf Dauerverlängerung",
@@ -2271,9 +2272,11 @@
     "MetricRiposteDamage": "Riposte-Schaden",
     "MetricRootChance": "Chance auf Gelähmt",
     "MetricSafeFallHeight": "Fallhöhe ohne Schaden",
+    "MetricSecondNodeMailChance": "Chance auf eine zweite Ressourcenmail von Nodes",
     "MetricShieldBreakDamage": "Schadensbonus nach feindlichem Schildbruch",
     "MetricShieldHpRatio": "Schildanteil eigener maximaler HP",
     "MetricShootingAccuracy": "Genauigkeit beim Schießen",
+    "MetricSkillConsumableHealingBonus": "Heilung durch Fähigkeiten und Verbrauchsgüter",
     "MetricSkillCooldownPercent": "Fähigkeits-Abklingzeitverkürzung",
     "MetricSkillCooldownReduction": "Abklingzeitverkürzung aktiver Fähigkeiten",
     "MetricSkillStaminaReduction": "Ausdauerkosten-Reduzierung von Fähigkeiten",
@@ -2430,6 +2433,7 @@
     "RuleWayUnlock": "11 Punkte im Skillzweig vor der Wahl; anschließend 1 Punkt für den Way. Ways im Planner austauschbar, im Spiel endgültig.",
 
     "DescriptionMissing": "",
+    "EstimatedValuesLegend": "dunkelrote Werte sind geschätzt.",
     "HintCommunityPlanner": "Inoffizieller Community-Planner. Spielwerte und Regeln können sich während der Entwicklung ändern.",
     "LabelFirstActive": "Erste aktive Fähigkeit",
     "LabelFishersMaintenance": "Fisher’s Maintenance",

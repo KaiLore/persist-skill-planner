@@ -80,6 +80,17 @@
             -20,
             -25
           ]
+        },
+        {
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "unit": "%",
+          "values": [
+            1,
+            3,
+            5,
+            7,
+            10
+          ]
         }
       ],
       "gate": 10,
@@ -318,9 +329,9 @@
           "unit": "s",
           "values": [
             70,
-            60,
-            52,
-            45,
+            61,
+            53,
+            46,
             40
           ]
         }
@@ -499,7 +510,7 @@
       "skillId": "FISH-T3-CD",
       "rank": 0,
       "metricKey": "MetricCooldown",
-      "value": 120,
+      "value": 60,
       "unit": "s"
     },
     {
@@ -513,25 +524,22 @@
       "skillId": "FISH-T3-CD",
       "rank": 2,
       "metricKey": "MetricCooldown",
-      "value": 91,
-      "unit": "s",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 93,
+      "unit": "s"
     },
     {
       "skillId": "FISH-T3-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
-      "value": 78,
-      "unit": "s",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 81,
+      "unit": "s"
     },
     {
       "skillId": "FISH-T3-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
-      "value": 68,
-      "unit": "s",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 70,
+      "unit": "s"
     },
     {
       "skillId": "FISH-T3-CD",
@@ -1074,25 +1082,22 @@
       "skillId": "FISH-T2-CD",
       "rank": 2,
       "metricKey": "MetricCooldown",
-      "value": 60,
-      "unit": "s",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 61,
+      "unit": "s"
     },
     {
       "skillId": "FISH-T2-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
-      "value": 52,
-      "unit": "s",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 53,
+      "unit": "s"
     },
     {
       "skillId": "FISH-T2-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
-      "value": 45,
-      "unit": "s",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 46,
+      "unit": "s"
     },
     {
       "skillId": "FISH-T2-CD",
@@ -1315,6 +1320,41 @@
       "metricKey": "MetricDamageBonus",
       "unit": "%",
       "value": 30
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 1,
+      "metricKey": "MetricSkillConsumableHealingBonus",
+      "value": 1,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 2,
+      "metricKey": "MetricSkillConsumableHealingBonus",
+      "value": 3,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 3,
+      "metricKey": "MetricSkillConsumableHealingBonus",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 4,
+      "metricKey": "MetricSkillConsumableHealingBonus",
+      "value": 7,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 5,
+      "metricKey": "MetricSkillConsumableHealingBonus",
+      "value": 10,
+      "unit": "%"
     }
   ],
   "debuffs": [

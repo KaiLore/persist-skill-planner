@@ -68,11 +68,11 @@
           "metricKey": "MetricCritChance",
           "unit": "%",
           "values": [
-            1.0,
-            3.25,
-            5.5,
-            7.75,
-            10.0
+            1,
+            3,
+            5,
+            7,
+            10
           ]
         },
         {
@@ -295,9 +295,9 @@
           "unit": "s",
           "values": [
             70,
-            60,
-            52,
-            45,
+            61,
+            53,
+            46,
             40
           ]
         }
@@ -414,9 +414,9 @@
           "unit": "s",
           "values": [
             106,
-            91,
-            78,
-            68,
+            93,
+            81,
+            70,
             60
           ]
         }
@@ -1083,24 +1083,21 @@
       "rank": 2,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 60,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 61
     },
     {
       "skillId": "WOODWORKING-T2-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 52,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 53
     },
     {
       "skillId": "WOODWORKING-T2-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 45,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 46
     },
     {
       "skillId": "WOODWORKING-T2-CD",
@@ -1121,24 +1118,21 @@
       "rank": 2,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 91,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 93
     },
     {
       "skillId": "WOODWORKING-T3-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 78,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 81
     },
     {
       "skillId": "WOODWORKING-T3-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 68,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 70
     },
     {
       "skillId": "WOODWORKING-T3-CD",
@@ -1152,38 +1146,35 @@
       "rank": 1,
       "metricKey": "MetricCritChance",
       "unit": "%",
-      "value": 1.0
+      "value": 1
     },
     {
       "skillId": "WOODWORKING-P3",
       "rank": 2,
       "metricKey": "MetricCritChance",
       "unit": "%",
-      "value": 3.25,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 3
     },
     {
       "skillId": "WOODWORKING-P3",
       "rank": 3,
       "metricKey": "MetricCritChance",
       "unit": "%",
-      "value": 5.5,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 5
     },
     {
       "skillId": "WOODWORKING-P3",
       "rank": 4,
       "metricKey": "MetricCritChance",
       "unit": "%",
-      "value": 7.75,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 7
     },
     {
       "skillId": "WOODWORKING-P3",
       "rank": 5,
       "metricKey": "MetricCritChance",
       "unit": "%",
-      "value": 10.0
+      "value": 10
     },
     {
       "skillId": "WOODWORKING-P4",

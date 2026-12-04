@@ -68,11 +68,11 @@
           "metricKey": "MetricSkillCooldownPercent",
           "unit": "%",
           "values": [
-            1.0,
-            2.5,
-            4.0,
-            5.5,
-            7.0
+            1,
+            2,
+            3,
+            5,
+            7
           ]
         },
         {
@@ -295,9 +295,9 @@
           "unit": "s",
           "values": [
             70,
-            60,
-            52,
-            45,
+            61,
+            53,
+            46,
             40
           ]
         }
@@ -416,9 +416,9 @@
           "unit": "s",
           "values": [
             106,
-            91,
-            78,
-            68,
+            93,
+            81,
+            70,
             60
           ]
         }
@@ -1168,24 +1168,21 @@
       "rank": 2,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 60,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 61
     },
     {
       "skillId": "MECHANICS-T2-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 52,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 53
     },
     {
       "skillId": "MECHANICS-T2-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 45,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 46
     },
     {
       "skillId": "MECHANICS-T2-CD",
@@ -1206,24 +1203,21 @@
       "rank": 2,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 91,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 93
     },
     {
       "skillId": "MECHANICS-T3-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 78,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 81
     },
     {
       "skillId": "MECHANICS-T3-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 68,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 70
     },
     {
       "skillId": "MECHANICS-T3-CD",
@@ -1237,38 +1231,35 @@
       "rank": 1,
       "metricKey": "MetricSkillCooldownPercent",
       "unit": "%",
-      "value": 1.0
+      "value": 1
     },
     {
       "skillId": "MECHANICS-P3",
       "rank": 2,
       "metricKey": "MetricSkillCooldownPercent",
       "unit": "%",
-      "value": 2.5,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 2
     },
     {
       "skillId": "MECHANICS-P3",
       "rank": 3,
       "metricKey": "MetricSkillCooldownPercent",
       "unit": "%",
-      "value": 4.0,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 3
     },
     {
       "skillId": "MECHANICS-P3",
       "rank": 4,
       "metricKey": "MetricSkillCooldownPercent",
       "unit": "%",
-      "value": 5.5,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 5
     },
     {
       "skillId": "MECHANICS-P3",
       "rank": 5,
       "metricKey": "MetricSkillCooldownPercent",
       "unit": "%",
-      "value": 7.0
+      "value": 7
     },
     {
       "skillId": "MECHANICS-P3",

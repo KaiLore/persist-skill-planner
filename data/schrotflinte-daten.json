@@ -59,15 +59,15 @@
             "metricKey": "MetricReloadTimeReduction",
             "unit": "%",
             "values": [
-              4.4,
-              8.8,
-              13.2,
-              17.6,
+              5,
+              10,
+              14,
+              18,
               22,
-              24.6,
-              27.2,
-              29.8,
-              32.4,
+              25,
+              28,
+              31,
+              33,
               35
             ]
           }
@@ -251,11 +251,11 @@
             "metricKey": "MetricCriticalHitChance",
             "unit": "%",
             "values": [
-              34,
-              38,
-              42,
-              46,
-              50
+              24,
+              28,
+              32,
+              36,
+              40
             ]
           }
         ]
@@ -349,9 +349,9 @@
             "unit": "s",
             "values": [
               70,
-              60,
-              52,
-              45,
+              61,
+              53,
+              46,
               40
             ]
           }
@@ -409,11 +409,11 @@
             "metricKey": "MetricExtraActiveWeaponDps",
             "unit": "%",
             "values": [
-              125.0,
-              150.0,
-              175.0,
-              200.0,
-              225.0
+              125,
+              150,
+              175,
+              200,
+              225
             ]
           }
         ]
@@ -506,9 +506,9 @@
             "unit": "s",
             "values": [
               106,
-              91,
-              78,
-              68,
+              93,
+              81,
+              70,
               60
             ]
           }
@@ -566,11 +566,11 @@
             "metricKey": "MetricProjectileDamage",
             "unit": "%",
             "values": [
-              28,
-              31,
-              34,
-              37,
-              40
+              76,
+              82,
+              88,
+              94,
+              100
             ]
           }
         ]
@@ -830,39 +830,35 @@
       "skillId": "SHOTGUNS-T1-IMP",
       "rank": 1,
       "metricKey": "MetricCriticalHitChance",
-      "value": 24.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 24,
+      "unit": "%"
     },
     {
       "skillId": "SHOTGUNS-T1-IMP",
       "rank": 2,
       "metricKey": "MetricCriticalHitChance",
-      "value": 28.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 28,
+      "unit": "%"
     },
     {
       "skillId": "SHOTGUNS-T1-IMP",
       "rank": 3,
       "metricKey": "MetricCriticalHitChance",
-      "value": 32.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 32,
+      "unit": "%"
     },
     {
       "skillId": "SHOTGUNS-T1-IMP",
       "rank": 4,
       "metricKey": "MetricCriticalHitChance",
-      "value": 36.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 36,
+      "unit": "%"
     },
     {
       "skillId": "SHOTGUNS-T1-IMP",
       "rank": 5,
       "metricKey": "MetricCriticalHitChance",
-      "value": 40.0,
+      "value": 40,
       "unit": "%"
     },
     {
@@ -909,38 +905,35 @@
       "skillId": "SHOTGUNS-T2-IMP",
       "rank": 1,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 125.0,
+      "value": 125,
       "unit": "%"
     },
     {
       "skillId": "SHOTGUNS-T2-IMP",
       "rank": 2,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 150.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 150,
+      "unit": "%"
     },
     {
       "skillId": "SHOTGUNS-T2-IMP",
       "rank": 3,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 175.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 175,
+      "unit": "%"
     },
     {
       "skillId": "SHOTGUNS-T2-IMP",
       "rank": 4,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 200.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 200,
+      "unit": "%"
     },
     {
       "skillId": "SHOTGUNS-T2-IMP",
       "rank": 5,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 225.0,
+      "value": 225,
       "unit": "%"
     },
     {
@@ -987,39 +980,35 @@
       "skillId": "SHOTGUNS-T3-IMP",
       "rank": 1,
       "metricKey": "MetricProjectileDamage",
-      "value": 76.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 76,
+      "unit": "%"
     },
     {
       "skillId": "SHOTGUNS-T3-IMP",
       "rank": 2,
       "metricKey": "MetricProjectileDamage",
-      "value": 82.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 82,
+      "unit": "%"
     },
     {
       "skillId": "SHOTGUNS-T3-IMP",
       "rank": 3,
       "metricKey": "MetricProjectileDamage",
-      "value": 88.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 88,
+      "unit": "%"
     },
     {
       "skillId": "SHOTGUNS-T3-IMP",
       "rank": 4,
       "metricKey": "MetricProjectileDamage",
-      "value": 94.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 94,
+      "unit": "%"
     },
     {
       "skillId": "SHOTGUNS-T3-IMP",
       "rank": 5,
       "metricKey": "MetricProjectileDamage",
-      "value": 100.0,
+      "value": 100,
       "unit": "%"
     },
     {
@@ -1179,24 +1168,21 @@
       "rank": 2,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 60,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 61
     },
     {
       "skillId": "SHOTGUNS-T2-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 52,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 53
     },
     {
       "skillId": "SHOTGUNS-T2-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 45,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 46
     },
     {
       "skillId": "SHOTGUNS-T2-CD",
@@ -1217,24 +1203,21 @@
       "rank": 2,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 91,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 93
     },
     {
       "skillId": "SHOTGUNS-T3-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 78,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 81
     },
     {
       "skillId": "SHOTGUNS-T3-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 68,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 70
     },
     {
       "skillId": "SHOTGUNS-T3-CD",
@@ -1318,32 +1301,28 @@
       "rank": 1,
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
-      "value": 4.4,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 5
     },
     {
       "skillId": "SHOTGUNS-P2",
       "rank": 2,
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
-      "value": 8.8,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 10
     },
     {
       "skillId": "SHOTGUNS-P2",
       "rank": 3,
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
-      "value": 13.2,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 14
     },
     {
       "skillId": "SHOTGUNS-P2",
       "rank": 4,
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
-      "value": 17.6,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 18
     },
     {
       "skillId": "SHOTGUNS-P2",
@@ -1357,32 +1336,28 @@
       "rank": 6,
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
-      "value": 24.6,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 25
     },
     {
       "skillId": "SHOTGUNS-P2",
       "rank": 7,
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
-      "value": 27.2,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 28
     },
     {
       "skillId": "SHOTGUNS-P2",
       "rank": 8,
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
-      "value": 29.8,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 31
     },
     {
       "skillId": "SHOTGUNS-P2",
       "rank": 9,
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
-      "value": 32.4,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 33
     },
     {
       "skillId": "SHOTGUNS-P2",

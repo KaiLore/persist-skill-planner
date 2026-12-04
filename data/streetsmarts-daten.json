@@ -68,11 +68,11 @@
           "metricKey": "MetricTriggerCooldown",
           "unit": "s",
           "values": [
-            300.0,
-            240.0,
-            180.0,
-            120.0,
-            60.0
+            300,
+            240,
+            180,
+            120,
+            60
           ]
         },
         {
@@ -316,9 +316,9 @@
           "unit": "s",
           "values": [
             70,
-            60,
-            52,
-            45,
+            61,
+            53,
+            46,
             40
           ]
         }
@@ -440,9 +440,9 @@
           "unit": "s",
           "values": [
             106,
-            91,
-            78,
-            68,
+            93,
+            81,
+            70,
             60
           ]
         }
@@ -1193,24 +1193,21 @@
       "rank": 2,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 60,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 61
     },
     {
       "skillId": "STREETSMARTS-T2-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 52,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 53
     },
     {
       "skillId": "STREETSMARTS-T2-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 45,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 46
     },
     {
       "skillId": "STREETSMARTS-T2-CD",
@@ -1231,24 +1228,21 @@
       "rank": 2,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 91,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 93
     },
     {
       "skillId": "STREETSMARTS-T3-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 78,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 81
     },
     {
       "skillId": "STREETSMARTS-T3-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 68,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 70
     },
     {
       "skillId": "STREETSMARTS-T3-CD",
@@ -1262,38 +1256,35 @@
       "rank": 1,
       "metricKey": "MetricTriggerCooldown",
       "unit": "s",
-      "value": 300.0
+      "value": 300
     },
     {
       "skillId": "STREETSMARTS-P3",
       "rank": 2,
       "metricKey": "MetricTriggerCooldown",
       "unit": "s",
-      "value": 240.0,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 240
     },
     {
       "skillId": "STREETSMARTS-P3",
       "rank": 3,
       "metricKey": "MetricTriggerCooldown",
       "unit": "s",
-      "value": 180.0,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 180
     },
     {
       "skillId": "STREETSMARTS-P3",
       "rank": 4,
       "metricKey": "MetricTriggerCooldown",
       "unit": "s",
-      "value": 120.0,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 120
     },
     {
       "skillId": "STREETSMARTS-P3",
       "rank": 5,
       "metricKey": "MetricTriggerCooldown",
       "unit": "s",
-      "value": 60.0
+      "value": 60
     },
     {
       "skillId": "STREETSMARTS-P4",

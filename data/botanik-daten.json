@@ -39,7 +39,31 @@
       "requirementKey": "ConditionShears",
       "descriptionKey": "SkillBotanyP3Desc",
       "gate": 10,
-      "parent": null
+      "parent": null,
+      "metrics": [
+        {
+          "metricKey": "MetricSecondNodeMailChance",
+          "unit": "%",
+          "values": [
+            5,
+            15,
+            25,
+            35,
+            50
+          ]
+        },
+        {
+          "metricKey": "MetricDurabilityLoss",
+          "unit": "%",
+          "values": [
+            -5,
+            -10,
+            -15,
+            -20,
+            -25
+          ]
+        }
+      ]
     },
     {
       "id": "BOTANY-P4",
@@ -182,9 +206,9 @@
           "unit": "s",
           "values": [
             70,
-            60,
-            52,
-            45,
+            61,
+            53,
+            46,
             40
           ]
         }
@@ -311,9 +335,9 @@
           "unit": "s",
           "values": [
             106,
-            91,
-            78,
-            68,
+            93,
+            81,
+            70,
             60
           ]
         }
@@ -1421,35 +1445,35 @@
       "skillId": "FISH-T2-CD",
       "rank": 1,
       "metricKey": "MetricCooldown",
-      "value": 86,
+      "value": 70,
       "unit": "s"
     },
     {
       "skillId": "FISH-T2-CD",
       "rank": 2,
       "metricKey": "MetricCooldown",
-      "value": 74,
+      "value": 61,
       "unit": "s"
     },
     {
       "skillId": "FISH-T2-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
-      "value": 64,
+      "value": 53,
       "unit": "s"
     },
     {
       "skillId": "FISH-T2-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
-      "value": 56,
+      "value": 46,
       "unit": "s"
     },
     {
       "skillId": "FISH-T2-CD",
       "rank": 5,
       "metricKey": "MetricCooldown",
-      "value": 50,
+      "value": 40,
       "unit": "s"
     },
     {
@@ -1609,24 +1633,21 @@
       "rank": 2,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 60,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 61
     },
     {
       "skillId": "BOTANY-T2-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 52,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 53
     },
     {
       "skillId": "BOTANY-T2-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 45,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 46
     },
     {
       "skillId": "BOTANY-T2-CD",
@@ -1647,24 +1668,21 @@
       "rank": 2,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 91,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 93
     },
     {
       "skillId": "BOTANY-T3-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 78,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 81
     },
     {
       "skillId": "BOTANY-T3-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 68,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 70
     },
     {
       "skillId": "BOTANY-T3-CD",
@@ -1672,6 +1690,76 @@
       "metricKey": "MetricCooldown",
       "unit": "s",
       "value": 60
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 1,
+      "metricKey": "MetricSkillConsumableHealingBonus",
+      "value": 1,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 2,
+      "metricKey": "MetricSkillConsumableHealingBonus",
+      "value": 3,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 3,
+      "metricKey": "MetricSkillConsumableHealingBonus",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 4,
+      "metricKey": "MetricSkillConsumableHealingBonus",
+      "value": 7,
+      "unit": "%"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 5,
+      "metricKey": "MetricSkillConsumableHealingBonus",
+      "value": 10,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P3",
+      "rank": 1,
+      "metricKey": "MetricSecondNodeMailChance",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P3",
+      "rank": 2,
+      "metricKey": "MetricSecondNodeMailChance",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P3",
+      "rank": 3,
+      "metricKey": "MetricSecondNodeMailChance",
+      "value": 25,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P3",
+      "rank": 4,
+      "metricKey": "MetricSecondNodeMailChance",
+      "value": 35,
+      "unit": "%"
+    },
+    {
+      "skillId": "BOTANY-P3",
+      "rank": 5,
+      "metricKey": "MetricSecondNodeMailChance",
+      "value": 50,
+      "unit": "%"
     }
   ]
 }

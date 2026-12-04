@@ -88,3 +88,15 @@ Aktualisierte Buffs: Suppressive Fire, Breath Control, Pinpoint Precision, Mobil
 Die Quellen nennen außerdem Maschinengewehr-Streuung (+10 %) und geringere Titan-Turret-Streuung (bis 13 %). Blackout und Sixth Sense dokumentieren die korrigierten Nutzungssperren. Neue exakte Formulierungen der Schadens-Keywords wurden nicht veröffentlicht; bestehende Definitionen werden daher nicht aus dem Patchtext abgeleitet. Welt-, Karten-, Gruppen- und sonstige UI-Änderungen beeinflussen keine Planner-Werte.
 
 Quellen: [Patchnotes 0.7.0.9](https://www.persist.online/en/blog/pre-alpha-patchnotes-v-0-7-0-9/), [Patchnotes 0.7.0.8](https://www.persist.online/en/blog/pre-alpha-patchnotes-v-0-7-0-8/).
+
+## Darstellung geschätzter Werte
+
+Geschätzte Werte werden als ganze Zahlen dunkelrot angezeigt. Das Näherungszeichen entfällt. Die Legende am Seitenende erklärt die Farbe auf Deutsch und Englisch. Bestätigte Nachkommastellen bleiben erhalten.
+
+## Bestätigte Rangfolgen vom 04.12.2026
+
+KaiLore hat alle Aufprallränge der sieben Fernkampfbäume, die zehn Nachladepassivränge und die Standard-T2-/T3-Cooldowns (80/120 s Basis) aus dem Spiel bestätigt. Werte und Exportdaten sind abgeglichen; diese Reihen sind nicht mehr als geschätzt markiert. MG „Im Visier“ verstärkt kritische Trefferchance. Sonder-Cooldowns behalten ihre eigenen Reihen.
+
+## Bestätigte Wartungs-Skills vom 04.12.2026
+
+Alle zehn zusätzlichen Wartungs-Effekte samt vollständigen Rangfolgen durch KaiLore bestätigt. Fischer, Botaniker und Diebe enthalten jetzt ebenfalls ihre zusätzlichen Effekte. Die Haltbarkeitsreduktion bleibt in jedem Rang erhalten. Bergarbeiter-/Mechanikerwerte sind Verringerungen um 1/2/3/5/7 %. Elektriker-Schwelle weiterhin unter 25 % maximaler HP.

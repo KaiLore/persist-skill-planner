@@ -68,11 +68,11 @@
           "metricKey": "MetricEvasion",
           "unit": "%",
           "values": [
-            5.0,
-            16.25,
-            27.5,
-            38.75,
-            50.0
+            5,
+            15,
+            25,
+            35,
+            50
           ]
         },
         {
@@ -307,9 +307,9 @@
           "unit": "s",
           "values": [
             70,
-            60,
-            52,
-            45,
+            61,
+            53,
+            46,
             40
           ]
         }
@@ -1214,24 +1214,21 @@
       "rank": 2,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 60,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 61
     },
     {
       "skillId": "HUNTING-T2-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 52,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 53
     },
     {
       "skillId": "HUNTING-T2-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 45,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 46
     },
     {
       "skillId": "HUNTING-T2-CD",
@@ -1245,38 +1242,35 @@
       "rank": 1,
       "metricKey": "MetricEvasion",
       "unit": "%",
-      "value": 5.0
+      "value": 5
     },
     {
       "skillId": "HUNTING-P3",
       "rank": 2,
       "metricKey": "MetricEvasion",
       "unit": "%",
-      "value": 16.25,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 15
     },
     {
       "skillId": "HUNTING-P3",
       "rank": 3,
       "metricKey": "MetricEvasion",
       "unit": "%",
-      "value": 27.5,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 25
     },
     {
       "skillId": "HUNTING-P3",
       "rank": 4,
       "metricKey": "MetricEvasion",
       "unit": "%",
-      "value": 38.75,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 35
     },
     {
       "skillId": "HUNTING-P3",
       "rank": 5,
       "metricKey": "MetricEvasion",
       "unit": "%",
-      "value": 50.0
+      "value": 50
     },
     {
       "skillId": "HUNTING-P4",

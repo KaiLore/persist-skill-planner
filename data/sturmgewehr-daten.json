@@ -59,15 +59,15 @@
             "metricKey": "MetricReloadTimeReduction",
             "unit": "%",
             "values": [
-              4.4,
-              8.8,
-              13.2,
-              17.6,
+              5,
+              10,
+              14,
+              18,
               22,
-              24.6,
-              27.2,
-              29.8,
-              32.4,
+              25,
+              28,
+              31,
+              33,
               35
             ]
           }
@@ -247,10 +247,10 @@
             "metricKey": "MetricDamageBonus",
             "unit": "%",
             "values": [
-              44,
+              36,
+              42,
               48,
-              52,
-              56,
+              54,
               60
             ]
           }
@@ -346,9 +346,9 @@
             "unit": "s",
             "values": [
               70,
-              60,
-              52,
-              45,
+              61,
+              53,
+              46,
               40
             ]
           }
@@ -406,11 +406,11 @@
             "metricKey": "MetricExtraActiveWeaponDps",
             "unit": "%",
             "values": [
-              175.0,
-              200.0,
-              225.0,
-              250.0,
-              275.0
+              175,
+              200,
+              225,
+              250,
+              275
             ]
           }
         ]
@@ -504,9 +504,9 @@
             "unit": "s",
             "values": [
               106,
-              91,
-              78,
-              68,
+              93,
+              81,
+              70,
               60
             ]
           }
@@ -829,35 +829,35 @@
       "skillId": "ASSAULTRIFLES-T1-IMP",
       "rank": 1,
       "metricKey": "MetricDamageBonus",
-      "value": 36.0,
+      "value": 36,
       "unit": "%"
     },
     {
       "skillId": "ASSAULTRIFLES-T1-IMP",
       "rank": 2,
       "metricKey": "MetricDamageBonus",
-      "value": 42.0,
+      "value": 42,
       "unit": "%"
     },
     {
       "skillId": "ASSAULTRIFLES-T1-IMP",
       "rank": 3,
       "metricKey": "MetricDamageBonus",
-      "value": 48.0,
+      "value": 48,
       "unit": "%"
     },
     {
       "skillId": "ASSAULTRIFLES-T1-IMP",
       "rank": 4,
       "metricKey": "MetricDamageBonus",
-      "value": 54.0,
+      "value": 54,
       "unit": "%"
     },
     {
       "skillId": "ASSAULTRIFLES-T1-IMP",
       "rank": 5,
       "metricKey": "MetricDamageBonus",
-      "value": 60.0,
+      "value": 60,
       "unit": "%"
     },
     {
@@ -904,38 +904,35 @@
       "skillId": "ASSAULTRIFLES-T2-IMP",
       "rank": 1,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 175.0,
+      "value": 175,
       "unit": "%"
     },
     {
       "skillId": "ASSAULTRIFLES-T2-IMP",
       "rank": 2,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 200.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 200,
+      "unit": "%"
     },
     {
       "skillId": "ASSAULTRIFLES-T2-IMP",
       "rank": 3,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 225.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 225,
+      "unit": "%"
     },
     {
       "skillId": "ASSAULTRIFLES-T2-IMP",
       "rank": 4,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 250.0,
-      "unit": "%",
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 250,
+      "unit": "%"
     },
     {
       "skillId": "ASSAULTRIFLES-T2-IMP",
       "rank": 5,
       "metricKey": "MetricExtraActiveWeaponDps",
-      "value": 275.0,
+      "value": 275,
       "unit": "%"
     },
     {
@@ -1170,24 +1167,21 @@
       "rank": 2,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 60,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 61
     },
     {
       "skillId": "ASSAULTRIFLES-T2-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 52,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 53
     },
     {
       "skillId": "ASSAULTRIFLES-T2-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 45,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 46
     },
     {
       "skillId": "ASSAULTRIFLES-T2-CD",
@@ -1208,24 +1202,21 @@
       "rank": 2,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 91,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 93
     },
     {
       "skillId": "ASSAULTRIFLES-T3-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 78,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 81
     },
     {
       "skillId": "ASSAULTRIFLES-T3-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 68,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 70
     },
     {
       "skillId": "ASSAULTRIFLES-T3-CD",
@@ -1309,32 +1300,28 @@
       "rank": 1,
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
-      "value": 4.4,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 5
     },
     {
       "skillId": "ASSAULTRIFLES-P2",
       "rank": 2,
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
-      "value": 8.8,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 10
     },
     {
       "skillId": "ASSAULTRIFLES-P2",
       "rank": 3,
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
-      "value": 13.2,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 14
     },
     {
       "skillId": "ASSAULTRIFLES-P2",
       "rank": 4,
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
-      "value": 17.6,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 18
     },
     {
       "skillId": "ASSAULTRIFLES-P2",
@@ -1348,32 +1335,28 @@
       "rank": 6,
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
-      "value": 24.6,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 25
     },
     {
       "skillId": "ASSAULTRIFLES-P2",
       "rank": 7,
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
-      "value": 27.2,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 28
     },
     {
       "skillId": "ASSAULTRIFLES-P2",
       "rank": 8,
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
-      "value": 29.8,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 31
     },
     {
       "skillId": "ASSAULTRIFLES-P2",
       "rank": 9,
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
-      "value": 32.4,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 33
     },
     {
       "skillId": "ASSAULTRIFLES-P2",

@@ -75,6 +75,17 @@
             20,
             25
           ]
+        },
+        {
+          "metricKey": "MetricDoubleFactionRewardChance",
+          "unit": "%",
+          "values": [
+            3,
+            7,
+            11,
+            15,
+            20
+          ]
         }
       ],
       "descriptionKey": "SkillThieveryP3Desc",
@@ -412,9 +423,9 @@
           "unit": "s",
           "values": [
             106,
-            91,
-            78,
-            68,
+            93,
+            81,
+            70,
             60
           ]
         }
@@ -1150,24 +1161,21 @@
       "rank": 2,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 91,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 93
     },
     {
       "skillId": "THIEVERY-T3-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 78,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 81
     },
     {
       "skillId": "THIEVERY-T3-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 68,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 70
     },
     {
       "skillId": "THIEVERY-T3-CD",
@@ -1210,6 +1218,41 @@
       "metricKey": "MetricJumpHeight",
       "unit": "%",
       "value": 15
+    },
+    {
+      "skillId": "THIEVERY-P3",
+      "rank": 1,
+      "metricKey": "MetricDoubleFactionRewardChance",
+      "value": 3,
+      "unit": "%"
+    },
+    {
+      "skillId": "THIEVERY-P3",
+      "rank": 2,
+      "metricKey": "MetricDoubleFactionRewardChance",
+      "value": 7,
+      "unit": "%"
+    },
+    {
+      "skillId": "THIEVERY-P3",
+      "rank": 3,
+      "metricKey": "MetricDoubleFactionRewardChance",
+      "value": 11,
+      "unit": "%"
+    },
+    {
+      "skillId": "THIEVERY-P3",
+      "rank": 4,
+      "metricKey": "MetricDoubleFactionRewardChance",
+      "value": 15,
+      "unit": "%"
+    },
+    {
+      "skillId": "THIEVERY-P3",
+      "rank": 5,
+      "metricKey": "MetricDoubleFactionRewardChance",
+      "value": 20,
+      "unit": "%"
     }
   ],
   "iconVariants": {

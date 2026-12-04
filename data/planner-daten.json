@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "version": "0.16.0",
+  "version": "0.16.1",
   "trees": [
     {
       "id": "ASSAULTRIFLES",
@@ -63,15 +63,15 @@
                 "metricKey": "MetricReloadTimeReduction",
                 "unit": "%",
                 "values": [
-                  4.4,
-                  8.8,
-                  13.2,
-                  17.6,
+                  5,
+                  10,
+                  14,
+                  18,
                   22,
-                  24.6,
-                  27.2,
-                  29.8,
-                  32.4,
+                  25,
+                  28,
+                  31,
+                  33,
                   35
                 ]
               }
@@ -251,10 +251,10 @@
                 "metricKey": "MetricDamageBonus",
                 "unit": "%",
                 "values": [
-                  44,
+                  36,
+                  42,
                   48,
-                  52,
-                  56,
+                  54,
                   60
                 ]
               }
@@ -350,9 +350,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -410,11 +410,11 @@
                 "metricKey": "MetricExtraActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  175.0,
-                  200.0,
-                  225.0,
-                  250.0,
-                  275.0
+                  175,
+                  200,
+                  225,
+                  250,
+                  275
                 ]
               }
             ]
@@ -508,9 +508,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -833,35 +833,35 @@
           "skillId": "ASSAULTRIFLES-T1-IMP",
           "rank": 1,
           "metricKey": "MetricDamageBonus",
-          "value": 36.0,
+          "value": 36,
           "unit": "%"
         },
         {
           "skillId": "ASSAULTRIFLES-T1-IMP",
           "rank": 2,
           "metricKey": "MetricDamageBonus",
-          "value": 42.0,
+          "value": 42,
           "unit": "%"
         },
         {
           "skillId": "ASSAULTRIFLES-T1-IMP",
           "rank": 3,
           "metricKey": "MetricDamageBonus",
-          "value": 48.0,
+          "value": 48,
           "unit": "%"
         },
         {
           "skillId": "ASSAULTRIFLES-T1-IMP",
           "rank": 4,
           "metricKey": "MetricDamageBonus",
-          "value": 54.0,
+          "value": 54,
           "unit": "%"
         },
         {
           "skillId": "ASSAULTRIFLES-T1-IMP",
           "rank": 5,
           "metricKey": "MetricDamageBonus",
-          "value": 60.0,
+          "value": 60,
           "unit": "%"
         },
         {
@@ -908,38 +908,35 @@
           "skillId": "ASSAULTRIFLES-T2-IMP",
           "rank": 1,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 175.0,
+          "value": 175,
           "unit": "%"
         },
         {
           "skillId": "ASSAULTRIFLES-T2-IMP",
           "rank": 2,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 200.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 200,
+          "unit": "%"
         },
         {
           "skillId": "ASSAULTRIFLES-T2-IMP",
           "rank": 3,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 225.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 225,
+          "unit": "%"
         },
         {
           "skillId": "ASSAULTRIFLES-T2-IMP",
           "rank": 4,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 250.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 250,
+          "unit": "%"
         },
         {
           "skillId": "ASSAULTRIFLES-T2-IMP",
           "rank": 5,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 275.0,
+          "value": 275,
           "unit": "%"
         },
         {
@@ -1174,24 +1171,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "ASSAULTRIFLES-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "ASSAULTRIFLES-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "ASSAULTRIFLES-T2-CD",
@@ -1212,24 +1206,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "ASSAULTRIFLES-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "ASSAULTRIFLES-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "ASSAULTRIFLES-T3-CD",
@@ -1313,32 +1304,28 @@
           "rank": 1,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 4.4,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 5
         },
         {
           "skillId": "ASSAULTRIFLES-P2",
           "rank": 2,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 8.8,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 10
         },
         {
           "skillId": "ASSAULTRIFLES-P2",
           "rank": 3,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 13.2,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 14
         },
         {
           "skillId": "ASSAULTRIFLES-P2",
           "rank": 4,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 17.6,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 18
         },
         {
           "skillId": "ASSAULTRIFLES-P2",
@@ -1352,32 +1339,28 @@
           "rank": 6,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 24.6,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 25
         },
         {
           "skillId": "ASSAULTRIFLES-P2",
           "rank": 7,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 27.2,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 28
         },
         {
           "skillId": "ASSAULTRIFLES-P2",
           "rank": 8,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 29.8,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 31
         },
         {
           "skillId": "ASSAULTRIFLES-P2",
           "rank": 9,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 32.4,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 33
         },
         {
           "skillId": "ASSAULTRIFLES-P2",
@@ -1606,15 +1589,15 @@
                 "metricKey": "MetricReloadTimeReduction",
                 "unit": "%",
                 "values": [
-                  4.4,
-                  8.8,
-                  13.2,
-                  17.6,
+                  5,
+                  10,
+                  14,
+                  18,
                   22,
-                  24.6,
-                  27.2,
-                  29.8,
-                  32.4,
+                  25,
+                  28,
+                  31,
+                  33,
                   35
                 ]
               }
@@ -1807,11 +1790,11 @@
                 "metricKey": "MetricDamageBonus",
                 "unit": "%",
                 "values": [
-                  29,
-                  33,
-                  37,
-                  41,
-                  45
+                  26,
+                  32,
+                  38,
+                  44,
+                  50
                 ]
               }
             ]
@@ -1921,9 +1904,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -1978,14 +1961,14 @@
             "effectKey": "SkillMachineGunT2ImpactDesc",
             "metrics": [
               {
-                "metricKey": "MetricDamageBonus",
+                "metricKey": "MetricCriticalHitChance",
                 "unit": "%",
                 "values": [
-                  25,
-                  30,
-                  35,
-                  40,
-                  45
+                  18,
+                  26,
+                  34,
+                  42,
+                  50
                 ]
               }
             ]
@@ -2080,9 +2063,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -2140,11 +2123,11 @@
                 "metricKey": "MetricDamageBonus",
                 "unit": "%",
                 "values": [
-                  32.0,
-                  44.0,
-                  56.0,
-                  68.0,
-                  80.0
+                  32,
+                  44,
+                  56,
+                  68,
+                  80
                 ]
               }
             ]
@@ -2439,39 +2422,35 @@
           "skillId": "MACHINEGUNS-T1-IMP",
           "rank": 1,
           "metricKey": "MetricDamageBonus",
-          "value": 26.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 26,
+          "unit": "%"
         },
         {
           "skillId": "MACHINEGUNS-T1-IMP",
           "rank": 2,
           "metricKey": "MetricDamageBonus",
-          "value": 32.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 32,
+          "unit": "%"
         },
         {
           "skillId": "MACHINEGUNS-T1-IMP",
           "rank": 3,
           "metricKey": "MetricDamageBonus",
-          "value": 38.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 38,
+          "unit": "%"
         },
         {
           "skillId": "MACHINEGUNS-T1-IMP",
           "rank": 4,
           "metricKey": "MetricDamageBonus",
-          "value": 44.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 44,
+          "unit": "%"
         },
         {
           "skillId": "MACHINEGUNS-T1-IMP",
           "rank": 5,
           "metricKey": "MetricDamageBonus",
-          "value": 50.0,
+          "value": 50,
           "unit": "%"
         },
         {
@@ -2518,39 +2497,35 @@
           "skillId": "MACHINEGUNS-T2-IMP",
           "rank": 1,
           "metricKey": "MetricCriticalHitChance",
-          "value": 18.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 18,
+          "unit": "%"
         },
         {
           "skillId": "MACHINEGUNS-T2-IMP",
           "rank": 2,
           "metricKey": "MetricCriticalHitChance",
-          "value": 26.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 26,
+          "unit": "%"
         },
         {
           "skillId": "MACHINEGUNS-T2-IMP",
           "rank": 3,
           "metricKey": "MetricCriticalHitChance",
-          "value": 34.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 34,
+          "unit": "%"
         },
         {
           "skillId": "MACHINEGUNS-T2-IMP",
           "rank": 4,
           "metricKey": "MetricCriticalHitChance",
-          "value": 42.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 42,
+          "unit": "%"
         },
         {
           "skillId": "MACHINEGUNS-T2-IMP",
           "rank": 5,
           "metricKey": "MetricCriticalHitChance",
-          "value": 50.0,
+          "value": 50,
           "unit": "%"
         },
         {
@@ -2597,38 +2572,35 @@
           "skillId": "MACHINEGUNS-T3-IMP",
           "rank": 1,
           "metricKey": "MetricDamageBonus",
-          "value": 32.0,
+          "value": 32,
           "unit": "%"
         },
         {
           "skillId": "MACHINEGUNS-T3-IMP",
           "rank": 2,
           "metricKey": "MetricDamageBonus",
-          "value": 44.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 44,
+          "unit": "%"
         },
         {
           "skillId": "MACHINEGUNS-T3-IMP",
           "rank": 3,
           "metricKey": "MetricDamageBonus",
-          "value": 56.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 56,
+          "unit": "%"
         },
         {
           "skillId": "MACHINEGUNS-T3-IMP",
           "rank": 4,
           "metricKey": "MetricDamageBonus",
-          "value": 68.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 68,
+          "unit": "%"
         },
         {
           "skillId": "MACHINEGUNS-T3-IMP",
           "rank": 5,
           "metricKey": "MetricDamageBonus",
-          "value": 80.0,
+          "value": 80,
           "unit": "%"
         },
         {
@@ -2791,24 +2763,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "MACHINEGUNS-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "MACHINEGUNS-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "MACHINEGUNS-T2-CD",
@@ -2829,24 +2798,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "MACHINEGUNS-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "MACHINEGUNS-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "MACHINEGUNS-T3-CD",
@@ -2930,32 +2896,28 @@
           "rank": 1,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 4.4,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 5
         },
         {
           "skillId": "MACHINEGUNS-P2",
           "rank": 2,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 8.8,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 10
         },
         {
           "skillId": "MACHINEGUNS-P2",
           "rank": 3,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 13.2,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 14
         },
         {
           "skillId": "MACHINEGUNS-P2",
           "rank": 4,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 17.6,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 18
         },
         {
           "skillId": "MACHINEGUNS-P2",
@@ -2969,32 +2931,28 @@
           "rank": 6,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 24.6,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 25
         },
         {
           "skillId": "MACHINEGUNS-P2",
           "rank": 7,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 27.2,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 28
         },
         {
           "skillId": "MACHINEGUNS-P2",
           "rank": 8,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 29.8,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 31
         },
         {
           "skillId": "MACHINEGUNS-P2",
           "rank": 9,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 32.4,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 33
         },
         {
           "skillId": "MACHINEGUNS-P2",
@@ -3223,15 +3181,15 @@
                 "metricKey": "MetricReloadTimeReduction",
                 "unit": "%",
                 "values": [
-                  4.4,
-                  8.8,
-                  13.2,
-                  17.6,
+                  5,
+                  10,
+                  14,
+                  18,
                   22,
-                  24.6,
-                  27.2,
-                  29.8,
-                  32.4,
+                  25,
+                  28,
+                  31,
+                  33,
                   35
                 ]
               }
@@ -3509,9 +3467,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -3569,11 +3527,11 @@
                 "metricKey": "MetricExtraActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  130.0,
-                  160.0,
-                  190.0,
-                  220.0,
-                  250.0
+                  160,
+                  190,
+                  220,
+                  250,
+                  280
                 ]
               }
             ]
@@ -3675,9 +3633,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -3735,10 +3693,10 @@
                 "metricKey": "MetricHeadshotDamage",
                 "unit": "%",
                 "values": [
-                  68,
-                  76,
-                  84,
-                  92,
+                  60,
+                  70,
+                  80,
+                  90,
                   100
                 ]
               }
@@ -4074,38 +4032,35 @@
           "skillId": "PISTOLS-T2-IMP",
           "rank": 1,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 130.0,
+          "value": 160,
           "unit": "%"
         },
         {
           "skillId": "PISTOLS-T2-IMP",
           "rank": 2,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 160.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 190,
+          "unit": "%"
         },
         {
           "skillId": "PISTOLS-T2-IMP",
           "rank": 3,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 190.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 220,
+          "unit": "%"
         },
         {
           "skillId": "PISTOLS-T2-IMP",
           "rank": 4,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 220.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 250,
+          "unit": "%"
         },
         {
           "skillId": "PISTOLS-T2-IMP",
           "rank": 5,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 250.0,
+          "value": 280,
           "unit": "%"
         },
         {
@@ -4152,39 +4107,35 @@
           "skillId": "PISTOLS-T3-IMP",
           "rank": 1,
           "metricKey": "MetricHeadshotDamage",
-          "value": 60.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 60,
+          "unit": "%"
         },
         {
           "skillId": "PISTOLS-T3-IMP",
           "rank": 2,
           "metricKey": "MetricHeadshotDamage",
-          "value": 70.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70,
+          "unit": "%"
         },
         {
           "skillId": "PISTOLS-T3-IMP",
           "rank": 3,
           "metricKey": "MetricHeadshotDamage",
-          "value": 80.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 80,
+          "unit": "%"
         },
         {
           "skillId": "PISTOLS-T3-IMP",
           "rank": 4,
           "metricKey": "MetricHeadshotDamage",
-          "value": 90.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 90,
+          "unit": "%"
         },
         {
           "skillId": "PISTOLS-T3-IMP",
           "rank": 5,
           "metricKey": "MetricHeadshotDamage",
-          "value": 100.0,
+          "value": 100,
           "unit": "%"
         },
         {
@@ -4344,24 +4295,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "PISTOLS-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "PISTOLS-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "PISTOLS-T2-CD",
@@ -4382,24 +4330,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "PISTOLS-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "PISTOLS-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "PISTOLS-T3-CD",
@@ -4483,32 +4428,28 @@
           "rank": 1,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 4.4,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 5
         },
         {
           "skillId": "PISTOLS-P2",
           "rank": 2,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 8.8,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 10
         },
         {
           "skillId": "PISTOLS-P2",
           "rank": 3,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 13.2,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 14
         },
         {
           "skillId": "PISTOLS-P2",
           "rank": 4,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 17.6,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 18
         },
         {
           "skillId": "PISTOLS-P2",
@@ -4522,32 +4463,28 @@
           "rank": 6,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 24.6,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 25
         },
         {
           "skillId": "PISTOLS-P2",
           "rank": 7,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 27.2,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 28
         },
         {
           "skillId": "PISTOLS-P2",
           "rank": 8,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 29.8,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 31
         },
         {
           "skillId": "PISTOLS-P2",
           "rank": 9,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 32.4,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 33
         },
         {
           "skillId": "PISTOLS-P2",
@@ -4780,15 +4717,15 @@
                 "metricKey": "MetricReloadTimeReduction",
                 "unit": "%",
                 "values": [
-                  4.4,
-                  8.8,
-                  13.2,
-                  17.6,
+                  5,
+                  10,
+                  14,
+                  18,
                   22,
-                  24.6,
-                  27.2,
-                  29.8,
-                  32.4,
+                  25,
+                  28,
+                  31,
+                  33,
                   35
                 ]
               }
@@ -4969,10 +4906,10 @@
                 "metricKey": "MetricHeadshotDamage",
                 "unit": "%",
                 "values": [
-                  34,
-                  38,
-                  42,
-                  46,
+                  30,
+                  35,
+                  40,
+                  45,
                   50
                 ]
               }
@@ -5067,9 +5004,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -5224,9 +5161,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -5284,11 +5221,11 @@
                 "metricKey": "MetricExtraActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  160.0,
-                  190.0,
-                  220.0,
-                  250.0,
-                  280.0
+                  160,
+                  190,
+                  220,
+                  250,
+                  280
                 ]
               }
             ]
@@ -5543,39 +5480,35 @@
           "skillId": "REVOLVERS-T1-IMP",
           "rank": 1,
           "metricKey": "MetricHeadshotDamage",
-          "value": 30.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 30,
+          "unit": "%"
         },
         {
           "skillId": "REVOLVERS-T1-IMP",
           "rank": 2,
           "metricKey": "MetricHeadshotDamage",
-          "value": 35.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 35,
+          "unit": "%"
         },
         {
           "skillId": "REVOLVERS-T1-IMP",
           "rank": 3,
           "metricKey": "MetricHeadshotDamage",
-          "value": 40.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 40,
+          "unit": "%"
         },
         {
           "skillId": "REVOLVERS-T1-IMP",
           "rank": 4,
           "metricKey": "MetricHeadshotDamage",
-          "value": 45.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 45,
+          "unit": "%"
         },
         {
           "skillId": "REVOLVERS-T1-IMP",
           "rank": 5,
           "metricKey": "MetricHeadshotDamage",
-          "value": 50.0,
+          "value": 50,
           "unit": "%"
         },
         {
@@ -5697,38 +5630,35 @@
           "skillId": "REVOLVERS-T3-IMP",
           "rank": 1,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 160.0,
+          "value": 160,
           "unit": "%"
         },
         {
           "skillId": "REVOLVERS-T3-IMP",
           "rank": 2,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 190.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 190,
+          "unit": "%"
         },
         {
           "skillId": "REVOLVERS-T3-IMP",
           "rank": 3,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 220.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 220,
+          "unit": "%"
         },
         {
           "skillId": "REVOLVERS-T3-IMP",
           "rank": 4,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 250.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 250,
+          "unit": "%"
         },
         {
           "skillId": "REVOLVERS-T3-IMP",
           "rank": 5,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 280.0,
+          "value": 280,
           "unit": "%"
         },
         {
@@ -5853,24 +5783,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "REVOLVERS-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "REVOLVERS-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "REVOLVERS-T2-CD",
@@ -5891,24 +5818,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "REVOLVERS-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "REVOLVERS-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "REVOLVERS-T3-CD",
@@ -5992,32 +5916,28 @@
           "rank": 1,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 4.4,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 5
         },
         {
           "skillId": "REVOLVERS-P2",
           "rank": 2,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 8.8,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 10
         },
         {
           "skillId": "REVOLVERS-P2",
           "rank": 3,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 13.2,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 14
         },
         {
           "skillId": "REVOLVERS-P2",
           "rank": 4,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 17.6,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 18
         },
         {
           "skillId": "REVOLVERS-P2",
@@ -6031,32 +5951,28 @@
           "rank": 6,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 24.6,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 25
         },
         {
           "skillId": "REVOLVERS-P2",
           "rank": 7,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 27.2,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 28
         },
         {
           "skillId": "REVOLVERS-P2",
           "rank": 8,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 29.8,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 31
         },
         {
           "skillId": "REVOLVERS-P2",
           "rank": 9,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 32.4,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 33
         },
         {
           "skillId": "REVOLVERS-P2",
@@ -6285,15 +6201,15 @@
                 "metricKey": "MetricReloadTimeReduction",
                 "unit": "%",
                 "values": [
-                  4.4,
-                  8.8,
-                  13.2,
-                  17.6,
+                  5,
+                  10,
+                  14,
+                  18,
                   22,
-                  24.6,
-                  27.2,
-                  29.8,
-                  32.4,
+                  25,
+                  28,
+                  31,
+                  33,
                   35
                 ]
               }
@@ -6475,11 +6391,11 @@
                 "metricKey": "MetricDamageBonus",
                 "unit": "%",
                 "values": [
-                  28,
-                  31,
-                  34,
-                  37,
-                  40
+                  36,
+                  42,
+                  48,
+                  54,
+                  60
                 ]
               }
             ]
@@ -6574,9 +6490,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -6634,11 +6550,11 @@
                 "metricKey": "MetricDamageBonus",
                 "unit": "%",
                 "values": [
-                  72.0,
-                  84.0,
-                  96.0,
-                  108.0,
-                  120.0
+                  72,
+                  84,
+                  96,
+                  108,
+                  120
                 ]
               }
             ]
@@ -6732,9 +6648,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -6792,11 +6708,11 @@
                 "metricKey": "MetricExtraActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  190.0,
-                  210.0,
-                  230.0,
-                  250.0,
-                  270.0
+                  190,
+                  210,
+                  230,
+                  250,
+                  270
                 ]
               }
             ]
@@ -7057,38 +6973,35 @@
           "skillId": "RIFLES-T1-IMP",
           "rank": 1,
           "metricKey": "MetricHeadshotDamage",
-          "value": 36.0,
+          "value": 36,
           "unit": "%"
         },
         {
           "skillId": "RIFLES-T1-IMP",
           "rank": 2,
           "metricKey": "MetricHeadshotDamage",
-          "value": 42.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 42,
+          "unit": "%"
         },
         {
           "skillId": "RIFLES-T1-IMP",
           "rank": 3,
           "metricKey": "MetricHeadshotDamage",
-          "value": 48.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 48,
+          "unit": "%"
         },
         {
           "skillId": "RIFLES-T1-IMP",
           "rank": 4,
           "metricKey": "MetricHeadshotDamage",
-          "value": 54.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 54,
+          "unit": "%"
         },
         {
           "skillId": "RIFLES-T1-IMP",
           "rank": 5,
           "metricKey": "MetricHeadshotDamage",
-          "value": 60.0,
+          "value": 60,
           "unit": "%"
         },
         {
@@ -7135,38 +7048,35 @@
           "skillId": "RIFLES-T2-IMP",
           "rank": 1,
           "metricKey": "MetricDamageBonus",
-          "value": 72.0,
+          "value": 72,
           "unit": "%"
         },
         {
           "skillId": "RIFLES-T2-IMP",
           "rank": 2,
           "metricKey": "MetricDamageBonus",
-          "value": 84.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 84,
+          "unit": "%"
         },
         {
           "skillId": "RIFLES-T2-IMP",
           "rank": 3,
           "metricKey": "MetricDamageBonus",
-          "value": 96.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 96,
+          "unit": "%"
         },
         {
           "skillId": "RIFLES-T2-IMP",
           "rank": 4,
           "metricKey": "MetricDamageBonus",
-          "value": 108.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 108,
+          "unit": "%"
         },
         {
           "skillId": "RIFLES-T2-IMP",
           "rank": 5,
           "metricKey": "MetricDamageBonus",
-          "value": 120.0,
+          "value": 120,
           "unit": "%"
         },
         {
@@ -7213,38 +7123,35 @@
           "skillId": "RIFLES-T3-IMP",
           "rank": 1,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 190.0,
+          "value": 190,
           "unit": "%"
         },
         {
           "skillId": "RIFLES-T3-IMP",
           "rank": 2,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 210.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 210,
+          "unit": "%"
         },
         {
           "skillId": "RIFLES-T3-IMP",
           "rank": 3,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 230.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 230,
+          "unit": "%"
         },
         {
           "skillId": "RIFLES-T3-IMP",
           "rank": 4,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 250.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 250,
+          "unit": "%"
         },
         {
           "skillId": "RIFLES-T3-IMP",
           "rank": 5,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 270.0,
+          "value": 270,
           "unit": "%"
         },
         {
@@ -7404,24 +7311,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "RIFLES-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "RIFLES-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "RIFLES-T2-CD",
@@ -7442,24 +7346,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "RIFLES-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "RIFLES-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "RIFLES-T3-CD",
@@ -7543,32 +7444,28 @@
           "rank": 1,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 4.4,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 5
         },
         {
           "skillId": "RIFLES-P2",
           "rank": 2,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 8.8,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 10
         },
         {
           "skillId": "RIFLES-P2",
           "rank": 3,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 13.2,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 14
         },
         {
           "skillId": "RIFLES-P2",
           "rank": 4,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 17.6,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 18
         },
         {
           "skillId": "RIFLES-P2",
@@ -7582,32 +7479,28 @@
           "rank": 6,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 24.6,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 25
         },
         {
           "skillId": "RIFLES-P2",
           "rank": 7,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 27.2,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 28
         },
         {
           "skillId": "RIFLES-P2",
           "rank": 8,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 29.8,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 31
         },
         {
           "skillId": "RIFLES-P2",
           "rank": 9,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 32.4,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 33
         },
         {
           "skillId": "RIFLES-P2",
@@ -7840,15 +7733,15 @@
                 "metricKey": "MetricReloadTimeReduction",
                 "unit": "%",
                 "values": [
-                  4.4,
-                  8.8,
-                  13.2,
-                  17.6,
+                  5,
+                  10,
+                  14,
+                  18,
                   22,
-                  24.6,
-                  27.2,
-                  29.8,
-                  32.4,
+                  25,
+                  28,
+                  31,
+                  33,
                   35
                 ]
               }
@@ -8032,11 +7925,11 @@
                 "metricKey": "MetricCriticalHitChance",
                 "unit": "%",
                 "values": [
-                  34,
-                  38,
-                  42,
-                  46,
-                  50
+                  24,
+                  28,
+                  32,
+                  36,
+                  40
                 ]
               }
             ]
@@ -8130,9 +8023,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -8190,11 +8083,11 @@
                 "metricKey": "MetricExtraActiveWeaponDps",
                 "unit": "%",
                 "values": [
-                  125.0,
-                  150.0,
-                  175.0,
-                  200.0,
-                  225.0
+                  125,
+                  150,
+                  175,
+                  200,
+                  225
                 ]
               }
             ]
@@ -8287,9 +8180,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -8347,11 +8240,11 @@
                 "metricKey": "MetricProjectileDamage",
                 "unit": "%",
                 "values": [
-                  28,
-                  31,
-                  34,
-                  37,
-                  40
+                  76,
+                  82,
+                  88,
+                  94,
+                  100
                 ]
               }
             ]
@@ -8611,39 +8504,35 @@
           "skillId": "SHOTGUNS-T1-IMP",
           "rank": 1,
           "metricKey": "MetricCriticalHitChance",
-          "value": 24.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 24,
+          "unit": "%"
         },
         {
           "skillId": "SHOTGUNS-T1-IMP",
           "rank": 2,
           "metricKey": "MetricCriticalHitChance",
-          "value": 28.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 28,
+          "unit": "%"
         },
         {
           "skillId": "SHOTGUNS-T1-IMP",
           "rank": 3,
           "metricKey": "MetricCriticalHitChance",
-          "value": 32.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 32,
+          "unit": "%"
         },
         {
           "skillId": "SHOTGUNS-T1-IMP",
           "rank": 4,
           "metricKey": "MetricCriticalHitChance",
-          "value": 36.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 36,
+          "unit": "%"
         },
         {
           "skillId": "SHOTGUNS-T1-IMP",
           "rank": 5,
           "metricKey": "MetricCriticalHitChance",
-          "value": 40.0,
+          "value": 40,
           "unit": "%"
         },
         {
@@ -8690,38 +8579,35 @@
           "skillId": "SHOTGUNS-T2-IMP",
           "rank": 1,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 125.0,
+          "value": 125,
           "unit": "%"
         },
         {
           "skillId": "SHOTGUNS-T2-IMP",
           "rank": 2,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 150.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 150,
+          "unit": "%"
         },
         {
           "skillId": "SHOTGUNS-T2-IMP",
           "rank": 3,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 175.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 175,
+          "unit": "%"
         },
         {
           "skillId": "SHOTGUNS-T2-IMP",
           "rank": 4,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 200.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 200,
+          "unit": "%"
         },
         {
           "skillId": "SHOTGUNS-T2-IMP",
           "rank": 5,
           "metricKey": "MetricExtraActiveWeaponDps",
-          "value": 225.0,
+          "value": 225,
           "unit": "%"
         },
         {
@@ -8768,39 +8654,35 @@
           "skillId": "SHOTGUNS-T3-IMP",
           "rank": 1,
           "metricKey": "MetricProjectileDamage",
-          "value": 76.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 76,
+          "unit": "%"
         },
         {
           "skillId": "SHOTGUNS-T3-IMP",
           "rank": 2,
           "metricKey": "MetricProjectileDamage",
-          "value": 82.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 82,
+          "unit": "%"
         },
         {
           "skillId": "SHOTGUNS-T3-IMP",
           "rank": 3,
           "metricKey": "MetricProjectileDamage",
-          "value": 88.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 88,
+          "unit": "%"
         },
         {
           "skillId": "SHOTGUNS-T3-IMP",
           "rank": 4,
           "metricKey": "MetricProjectileDamage",
-          "value": 94.0,
-          "unit": "%",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 94,
+          "unit": "%"
         },
         {
           "skillId": "SHOTGUNS-T3-IMP",
           "rank": 5,
           "metricKey": "MetricProjectileDamage",
-          "value": 100.0,
+          "value": 100,
           "unit": "%"
         },
         {
@@ -8960,24 +8842,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "SHOTGUNS-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "SHOTGUNS-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "SHOTGUNS-T2-CD",
@@ -8998,24 +8877,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "SHOTGUNS-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "SHOTGUNS-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "SHOTGUNS-T3-CD",
@@ -9099,32 +8975,28 @@
           "rank": 1,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 4.4,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 5
         },
         {
           "skillId": "SHOTGUNS-P2",
           "rank": 2,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 8.8,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 10
         },
         {
           "skillId": "SHOTGUNS-P2",
           "rank": 3,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 13.2,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 14
         },
         {
           "skillId": "SHOTGUNS-P2",
           "rank": 4,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 17.6,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 18
         },
         {
           "skillId": "SHOTGUNS-P2",
@@ -9138,32 +9010,28 @@
           "rank": 6,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 24.6,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 25
         },
         {
           "skillId": "SHOTGUNS-P2",
           "rank": 7,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 27.2,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 28
         },
         {
           "skillId": "SHOTGUNS-P2",
           "rank": 8,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 29.8,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 31
         },
         {
           "skillId": "SHOTGUNS-P2",
           "rank": 9,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 32.4,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 33
         },
         {
           "skillId": "SHOTGUNS-P2",
@@ -9396,15 +9264,15 @@
                 "metricKey": "MetricReloadTimeReduction",
                 "unit": "%",
                 "values": [
-                  4.4,
-                  8.8,
-                  13.2,
-                  17.6,
+                  5,
+                  10,
+                  14,
+                  18,
                   22,
-                  24.6,
-                  27.2,
-                  29.8,
-                  32.4,
+                  25,
+                  28,
+                  31,
+                  33,
                   35
                 ]
               }
@@ -9687,9 +9555,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -9845,9 +9713,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -10462,24 +10330,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "SUBMACHINEGUNS-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "SUBMACHINEGUNS-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "SUBMACHINEGUNS-T2-CD",
@@ -10500,24 +10365,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "SUBMACHINEGUNS-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "SUBMACHINEGUNS-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "SUBMACHINEGUNS-T3-CD",
@@ -10601,32 +10463,28 @@
           "rank": 1,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 4.4,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 5
         },
         {
           "skillId": "SUBMACHINEGUNS-P2",
           "rank": 2,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 8.8,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 10
         },
         {
           "skillId": "SUBMACHINEGUNS-P2",
           "rank": 3,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 13.2,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 14
         },
         {
           "skillId": "SUBMACHINEGUNS-P2",
           "rank": 4,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 17.6,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 18
         },
         {
           "skillId": "SUBMACHINEGUNS-P2",
@@ -10640,32 +10498,28 @@
           "rank": 6,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 24.6,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 25
         },
         {
           "skillId": "SUBMACHINEGUNS-P2",
           "rank": 7,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 27.2,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 28
         },
         {
           "skillId": "SUBMACHINEGUNS-P2",
           "rank": 8,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 29.8,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 31
         },
         {
           "skillId": "SUBMACHINEGUNS-P2",
           "rank": 9,
           "metricKey": "MetricReloadTimeReduction",
           "unit": "%",
-          "value": 32.4,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 33
         },
         {
           "skillId": "SUBMACHINEGUNS-P2",
@@ -11203,9 +11057,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -11394,9 +11248,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -12124,24 +11978,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "AXES-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "AXES-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "AXES-T2-CD",
@@ -12162,24 +12013,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "AXES-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "AXES-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "AXES-T3-CD",
@@ -12841,9 +12689,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -13002,9 +12850,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -13722,24 +13570,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "HAMMERS-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "HAMMERS-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "HAMMERS-T2-CD",
@@ -13760,24 +13605,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "HAMMERS-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "HAMMERS-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "HAMMERS-T3-CD",
@@ -14443,9 +14285,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -14603,9 +14445,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -15227,24 +15069,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "KNIVES-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "KNIVES-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "KNIVES-T2-CD",
@@ -15265,24 +15104,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "KNIVES-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "KNIVES-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "KNIVES-T3-CD",
@@ -15945,9 +15781,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -16113,9 +15949,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -16788,24 +16624,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "SWORDS-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "SWORDS-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "SWORDS-T2-CD",
@@ -16826,24 +16659,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "SWORDS-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "SWORDS-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "SWORDS-T3-CD",
@@ -17302,6 +17132,17 @@
                   -20,
                   -25
                 ]
+              },
+              {
+                "metricKey": "MetricSkillConsumableHealingBonus",
+                "unit": "%",
+                "values": [
+                  1,
+                  3,
+                  5,
+                  7,
+                  10
+                ]
               }
             ]
           },
@@ -17759,9 +17600,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -17774,9 +17615,9 @@
               "unit": "s",
               "values": [
                 70,
-                60,
-                52,
-                45,
+                61,
+                53,
+                46,
                 40
               ]
             }
@@ -18109,7 +17950,7 @@
           "skillId": "FISH-T3-CD",
           "rank": 0,
           "metricKey": "MetricCooldown",
-          "value": 120,
+          "value": 60,
           "unit": "s"
         },
         {
@@ -18123,25 +17964,22 @@
           "skillId": "FISH-T3-CD",
           "rank": 2,
           "metricKey": "MetricCooldown",
-          "value": 91,
-          "unit": "s",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93,
+          "unit": "s"
         },
         {
           "skillId": "FISH-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
-          "value": 78,
-          "unit": "s",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81,
+          "unit": "s"
         },
         {
           "skillId": "FISH-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
-          "value": 68,
-          "unit": "s",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70,
+          "unit": "s"
         },
         {
           "skillId": "FISH-T3-CD",
@@ -18684,25 +18522,22 @@
           "skillId": "FISH-T2-CD",
           "rank": 2,
           "metricKey": "MetricCooldown",
-          "value": 60,
-          "unit": "s",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61,
+          "unit": "s"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
-          "value": 52,
-          "unit": "s",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53,
+          "unit": "s"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
-          "value": 45,
-          "unit": "s",
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46,
+          "unit": "s"
         },
         {
           "skillId": "FISH-T2-CD",
@@ -18925,6 +18760,41 @@
           "metricKey": "MetricDamageBonus",
           "unit": "%",
           "value": 30
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 1,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 1,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 2,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 3,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 3,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 5,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 4,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 7,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 5,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 10,
+          "unit": "%"
         }
       ],
       "icons": {
@@ -19163,11 +19033,11 @@
                 "metricKey": "MetricDamageReductionRating",
                 "unit": "%",
                 "values": [
-                  3.0,
-                  7.25,
-                  11.5,
-                  15.75,
-                  20.0
+                  3,
+                  7,
+                  11,
+                  15,
+                  20
                 ]
               },
               {
@@ -19448,9 +19318,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -19631,9 +19501,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -20756,35 +20626,35 @@
           "skillId": "FISH-T2-CD",
           "rank": 1,
           "metricKey": "MetricCooldown",
-          "value": 86,
+          "value": 70,
           "unit": "s"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 2,
           "metricKey": "MetricCooldown",
-          "value": 74,
+          "value": 61,
           "unit": "s"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
-          "value": 64,
+          "value": 53,
           "unit": "s"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
-          "value": 56,
+          "value": 46,
           "unit": "s"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 5,
           "metricKey": "MetricCooldown",
-          "value": 50,
+          "value": 40,
           "unit": "s"
         },
         {
@@ -20944,24 +20814,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "CONSTR-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "CONSTR-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "CONSTR-T2-CD",
@@ -20982,24 +20849,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "CONSTR-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "CONSTR-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "CONSTR-T3-CD",
@@ -21013,38 +20877,35 @@
           "rank": 1,
           "metricKey": "MetricDamageReductionRating",
           "unit": "%",
-          "value": 3.0
+          "value": 3
         },
         {
           "skillId": "CONSTR-P3",
           "rank": 2,
           "metricKey": "MetricDamageReductionRating",
           "unit": "%",
-          "value": 7.25,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 7
         },
         {
           "skillId": "CONSTR-P3",
           "rank": 3,
           "metricKey": "MetricDamageReductionRating",
           "unit": "%",
-          "value": 11.5,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 11
         },
         {
           "skillId": "CONSTR-P3",
           "rank": 4,
           "metricKey": "MetricDamageReductionRating",
           "unit": "%",
-          "value": 15.75,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 15
         },
         {
           "skillId": "CONSTR-P3",
           "rank": 5,
           "metricKey": "MetricDamageReductionRating",
           "unit": "%",
-          "value": 20.0
+          "value": 20
         },
         {
           "skillId": "CONSTR-P3",
@@ -21079,6 +20940,41 @@
           "rank": 5,
           "metricKey": "MetricDurabilityLossReduction",
           "value": -25,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 1,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 1,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 2,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 3,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 3,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 5,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 4,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 7,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 5,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 10,
           "unit": "%"
         }
       ],
@@ -21311,11 +21207,11 @@
                 "metricKey": "MetricSkillStaminaReduction",
                 "unit": "%",
                 "values": [
-                  1.0,
-                  2.5,
-                  4.0,
-                  5.5,
-                  7.0
+                  1,
+                  2,
+                  3,
+                  5,
+                  7
                 ]
               },
               {
@@ -21592,9 +21488,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -21767,9 +21663,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -22733,35 +22629,35 @@
           "skillId": "FISH-T2-CD",
           "rank": 1,
           "metricKey": "MetricCooldown",
-          "value": 86,
+          "value": 70,
           "unit": "s"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 2,
           "metricKey": "MetricCooldown",
-          "value": 74,
+          "value": 61,
           "unit": "s"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
-          "value": 64,
+          "value": 53,
           "unit": "s"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
-          "value": 56,
+          "value": 46,
           "unit": "s"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 5,
           "metricKey": "MetricCooldown",
-          "value": 50,
+          "value": 40,
           "unit": "s"
         },
         {
@@ -22921,24 +22817,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "MINING-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "MINING-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "MINING-T2-CD",
@@ -22959,24 +22852,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "MINING-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "MINING-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "MINING-T3-CD",
@@ -22990,38 +22880,35 @@
           "rank": 1,
           "metricKey": "MetricSkillStaminaReduction",
           "unit": "%",
-          "value": 1.0
+          "value": 1
         },
         {
           "skillId": "MINING-P3",
           "rank": 2,
           "metricKey": "MetricSkillStaminaReduction",
           "unit": "%",
-          "value": 2.5,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 2
         },
         {
           "skillId": "MINING-P3",
           "rank": 3,
           "metricKey": "MetricSkillStaminaReduction",
           "unit": "%",
-          "value": 4.0,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 3
         },
         {
           "skillId": "MINING-P3",
           "rank": 4,
           "metricKey": "MetricSkillStaminaReduction",
           "unit": "%",
-          "value": 5.5,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 5
         },
         {
           "skillId": "MINING-P3",
           "rank": 5,
           "metricKey": "MetricSkillStaminaReduction",
           "unit": "%",
-          "value": 7.0
+          "value": 7
         },
         {
           "skillId": "MINING-T2-IMP",
@@ -23094,6 +22981,41 @@
           "rank": 5,
           "metricKey": "MetricDurabilityLoss",
           "value": -25,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 1,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 1,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 2,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 3,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 3,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 5,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 4,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 7,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 5,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 10,
           "unit": "%"
         }
       ],
@@ -23320,7 +23242,31 @@
             "tier": "T0",
             "max": 5,
             "unlockDisplayed": 10,
-            "requirementKey": "ConditionShears"
+            "requirementKey": "ConditionShears",
+            "metrics": [
+              {
+                "metricKey": "MetricSecondNodeMailChance",
+                "unit": "%",
+                "values": [
+                  5,
+                  15,
+                  25,
+                  35,
+                  50
+                ]
+              },
+              {
+                "metricKey": "MetricDurabilityLoss",
+                "unit": "%",
+                "values": [
+                  -5,
+                  -10,
+                  -15,
+                  -20,
+                  -25
+                ]
+              }
+            ]
           },
           "descriptionKey": "SkillBotanyP3Desc"
         },
@@ -23581,9 +23527,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -23818,9 +23764,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -24925,35 +24871,35 @@
           "skillId": "FISH-T2-CD",
           "rank": 1,
           "metricKey": "MetricCooldown",
-          "value": 86,
+          "value": 70,
           "unit": "s"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 2,
           "metricKey": "MetricCooldown",
-          "value": 74,
+          "value": 61,
           "unit": "s"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
-          "value": 64,
+          "value": 53,
           "unit": "s"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
-          "value": 56,
+          "value": 46,
           "unit": "s"
         },
         {
           "skillId": "FISH-T2-CD",
           "rank": 5,
           "metricKey": "MetricCooldown",
-          "value": 50,
+          "value": 40,
           "unit": "s"
         },
         {
@@ -25113,24 +25059,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "BOTANY-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "BOTANY-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "BOTANY-T2-CD",
@@ -25151,24 +25094,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "BOTANY-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "BOTANY-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "BOTANY-T3-CD",
@@ -25176,6 +25116,76 @@
           "metricKey": "MetricCooldown",
           "unit": "s",
           "value": 60
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 1,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 1,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 2,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 3,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 3,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 5,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 4,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 7,
+          "unit": "%"
+        },
+        {
+          "skillId": "FISH-P3",
+          "rank": 5,
+          "metricKey": "MetricSkillConsumableHealingBonus",
+          "value": 10,
+          "unit": "%"
+        },
+        {
+          "skillId": "BOTANY-P3",
+          "rank": 1,
+          "metricKey": "MetricSecondNodeMailChance",
+          "value": 5,
+          "unit": "%"
+        },
+        {
+          "skillId": "BOTANY-P3",
+          "rank": 2,
+          "metricKey": "MetricSecondNodeMailChance",
+          "value": 15,
+          "unit": "%"
+        },
+        {
+          "skillId": "BOTANY-P3",
+          "rank": 3,
+          "metricKey": "MetricSecondNodeMailChance",
+          "value": 25,
+          "unit": "%"
+        },
+        {
+          "skillId": "BOTANY-P3",
+          "rank": 4,
+          "metricKey": "MetricSecondNodeMailChance",
+          "value": 35,
+          "unit": "%"
+        },
+        {
+          "skillId": "BOTANY-P3",
+          "rank": 5,
+          "metricKey": "MetricSecondNodeMailChance",
+          "value": 50,
+          "unit": "%"
         }
       ],
       "icons": {
@@ -25431,6 +25441,17 @@
                   15,
                   20,
                   25
+                ]
+              },
+              {
+                "metricKey": "MetricDoubleFactionRewardChance",
+                "unit": "%",
+                "values": [
+                  3,
+                  7,
+                  11,
+                  15,
+                  20
                 ]
               }
             ]
@@ -25876,9 +25897,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -26634,24 +26655,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "THIEVERY-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "THIEVERY-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "THIEVERY-T3-CD",
@@ -26694,6 +26712,41 @@
           "metricKey": "MetricJumpHeight",
           "unit": "%",
           "value": 15
+        },
+        {
+          "skillId": "THIEVERY-P3",
+          "rank": 1,
+          "metricKey": "MetricDoubleFactionRewardChance",
+          "value": 3,
+          "unit": "%"
+        },
+        {
+          "skillId": "THIEVERY-P3",
+          "rank": 2,
+          "metricKey": "MetricDoubleFactionRewardChance",
+          "value": 7,
+          "unit": "%"
+        },
+        {
+          "skillId": "THIEVERY-P3",
+          "rank": 3,
+          "metricKey": "MetricDoubleFactionRewardChance",
+          "value": 11,
+          "unit": "%"
+        },
+        {
+          "skillId": "THIEVERY-P3",
+          "rank": 4,
+          "metricKey": "MetricDoubleFactionRewardChance",
+          "value": 15,
+          "unit": "%"
+        },
+        {
+          "skillId": "THIEVERY-P3",
+          "rank": 5,
+          "metricKey": "MetricDoubleFactionRewardChance",
+          "value": 20,
+          "unit": "%"
         }
       ],
       "icons": {
@@ -26943,11 +26996,11 @@
                 "metricKey": "MetricShieldHpRatio",
                 "unit": "%",
                 "values": [
-                  3.0,
-                  7.25,
-                  11.5,
-                  15.75,
-                  20.0
+                  3,
+                  7,
+                  11,
+                  15,
+                  20
                 ]
               },
               {
@@ -27404,9 +27457,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -28220,24 +28273,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "ELECTRONICS-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "ELECTRONICS-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "ELECTRONICS-T3-CD",
@@ -28251,38 +28301,35 @@
           "rank": 1,
           "metricKey": "MetricShieldHpRatio",
           "unit": "%",
-          "value": 3.0
+          "value": 3
         },
         {
           "skillId": "ELECTRONICS-P3",
           "rank": 2,
           "metricKey": "MetricShieldHpRatio",
           "unit": "%",
-          "value": 7.25,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 7
         },
         {
           "skillId": "ELECTRONICS-P3",
           "rank": 3,
           "metricKey": "MetricShieldHpRatio",
           "unit": "%",
-          "value": 11.5,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 11
         },
         {
           "skillId": "ELECTRONICS-P3",
           "rank": 4,
           "metricKey": "MetricShieldHpRatio",
           "unit": "%",
-          "value": 15.75,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 15
         },
         {
           "skillId": "ELECTRONICS-P3",
           "rank": 5,
           "metricKey": "MetricShieldHpRatio",
           "unit": "%",
-          "value": 20.0
+          "value": 20
         },
         {
           "skillId": "ELECTRONICS-T2-IMP",
@@ -28605,11 +28652,11 @@
                 "metricKey": "MetricCritChance",
                 "unit": "%",
                 "values": [
-                  1.0,
-                  3.25,
-                  5.5,
-                  7.75,
-                  10.0
+                  1,
+                  3,
+                  5,
+                  7,
+                  10
                 ]
               },
               {
@@ -28900,9 +28947,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -29058,9 +29105,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -29747,24 +29794,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "WOODWORKING-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "WOODWORKING-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "WOODWORKING-T2-CD",
@@ -29785,24 +29829,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "WOODWORKING-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "WOODWORKING-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "WOODWORKING-T3-CD",
@@ -29816,38 +29857,35 @@
           "rank": 1,
           "metricKey": "MetricCritChance",
           "unit": "%",
-          "value": 1.0
+          "value": 1
         },
         {
           "skillId": "WOODWORKING-P3",
           "rank": 2,
           "metricKey": "MetricCritChance",
           "unit": "%",
-          "value": 3.25,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 3
         },
         {
           "skillId": "WOODWORKING-P3",
           "rank": 3,
           "metricKey": "MetricCritChance",
           "unit": "%",
-          "value": 5.5,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 5
         },
         {
           "skillId": "WOODWORKING-P3",
           "rank": 4,
           "metricKey": "MetricCritChance",
           "unit": "%",
-          "value": 7.75,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 7
         },
         {
           "skillId": "WOODWORKING-P3",
           "rank": 5,
           "metricKey": "MetricCritChance",
           "unit": "%",
-          "value": 10.0
+          "value": 10
         },
         {
           "skillId": "WOODWORKING-P4",
@@ -30167,11 +30205,11 @@
                 "metricKey": "MetricEvasion",
                 "unit": "%",
                 "values": [
-                  5.0,
-                  16.25,
-                  27.5,
-                  38.75,
-                  50.0
+                  5,
+                  15,
+                  25,
+                  35,
+                  50
                 ]
               },
               {
@@ -30474,9 +30512,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -31440,24 +31478,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "HUNTING-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "HUNTING-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "HUNTING-T2-CD",
@@ -31471,38 +31506,35 @@
           "rank": 1,
           "metricKey": "MetricEvasion",
           "unit": "%",
-          "value": 5.0
+          "value": 5
         },
         {
           "skillId": "HUNTING-P3",
           "rank": 2,
           "metricKey": "MetricEvasion",
           "unit": "%",
-          "value": 16.25,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 15
         },
         {
           "skillId": "HUNTING-P3",
           "rank": 3,
           "metricKey": "MetricEvasion",
           "unit": "%",
-          "value": 27.5,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 25
         },
         {
           "skillId": "HUNTING-P3",
           "rank": 4,
           "metricKey": "MetricEvasion",
           "unit": "%",
-          "value": 38.75,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 35
         },
         {
           "skillId": "HUNTING-P3",
           "rank": 5,
           "metricKey": "MetricEvasion",
           "unit": "%",
-          "value": 50.0
+          "value": 50
         },
         {
           "skillId": "HUNTING-P4",
@@ -31822,11 +31854,11 @@
                 "metricKey": "MetricSkillCooldownPercent",
                 "unit": "%",
                 "values": [
-                  1.0,
-                  2.5,
-                  4.0,
-                  5.5,
-                  7.0
+                  1,
+                  2,
+                  3,
+                  5,
+                  7
                 ]
               },
               {
@@ -32117,9 +32149,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -32283,9 +32315,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -33055,24 +33087,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "MECHANICS-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "MECHANICS-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "MECHANICS-T2-CD",
@@ -33093,24 +33122,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "MECHANICS-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "MECHANICS-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "MECHANICS-T3-CD",
@@ -33124,38 +33150,35 @@
           "rank": 1,
           "metricKey": "MetricSkillCooldownPercent",
           "unit": "%",
-          "value": 1.0
+          "value": 1
         },
         {
           "skillId": "MECHANICS-P3",
           "rank": 2,
           "metricKey": "MetricSkillCooldownPercent",
           "unit": "%",
-          "value": 2.5,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 2
         },
         {
           "skillId": "MECHANICS-P3",
           "rank": 3,
           "metricKey": "MetricSkillCooldownPercent",
           "unit": "%",
-          "value": 4.0,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 3
         },
         {
           "skillId": "MECHANICS-P3",
           "rank": 4,
           "metricKey": "MetricSkillCooldownPercent",
           "unit": "%",
-          "value": 5.5,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 5
         },
         {
           "skillId": "MECHANICS-P3",
           "rank": 5,
           "metricKey": "MetricSkillCooldownPercent",
           "unit": "%",
-          "value": 7.0
+          "value": 7
         },
         {
           "skillId": "MECHANICS-P3",
@@ -33440,11 +33463,11 @@
                 "metricKey": "MetricTriggerCooldown",
                 "unit": "s",
                 "values": [
-                  300.0,
-                  240.0,
-                  180.0,
-                  120.0,
-                  60.0
+                  300,
+                  240,
+                  180,
+                  120,
+                  60
                 ]
               },
               {
@@ -33756,9 +33779,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -33919,9 +33942,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -34692,24 +34715,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "STREETSMARTS-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "STREETSMARTS-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "STREETSMARTS-T2-CD",
@@ -34730,24 +34750,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "STREETSMARTS-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "STREETSMARTS-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "STREETSMARTS-T3-CD",
@@ -34761,38 +34778,35 @@
           "rank": 1,
           "metricKey": "MetricTriggerCooldown",
           "unit": "s",
-          "value": 300.0
+          "value": 300
         },
         {
           "skillId": "STREETSMARTS-P3",
           "rank": 2,
           "metricKey": "MetricTriggerCooldown",
           "unit": "s",
-          "value": 240.0,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 240
         },
         {
           "skillId": "STREETSMARTS-P3",
           "rank": 3,
           "metricKey": "MetricTriggerCooldown",
           "unit": "s",
-          "value": 180.0,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 180
         },
         {
           "skillId": "STREETSMARTS-P3",
           "rank": 4,
           "metricKey": "MetricTriggerCooldown",
           "unit": "s",
-          "value": 120.0,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 120
         },
         {
           "skillId": "STREETSMARTS-P3",
           "rank": 5,
           "metricKey": "MetricTriggerCooldown",
           "unit": "s",
-          "value": 60.0
+          "value": 60
         },
         {
           "skillId": "STREETSMARTS-P4",
@@ -35796,9 +35810,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -35980,9 +35994,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -38010,24 +38024,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "FLEXIBLEARMOR-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "FLEXIBLEARMOR-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "FLEXIBLEARMOR-T2-CD",
@@ -38048,24 +38059,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "FLEXIBLEARMOR-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "FLEXIBLEARMOR-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "FLEXIBLEARMOR-T3-CD",
@@ -39025,9 +39033,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -39209,9 +39217,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -41246,24 +41254,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "STURDYARMOR-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "STURDYARMOR-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "STURDYARMOR-T2-CD",
@@ -41284,24 +41289,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "STURDYARMOR-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "STURDYARMOR-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "STURDYARMOR-T3-CD",
@@ -43491,9 +43493,9 @@
                 "unit": "s",
                 "values": [
                   70,
-                  60,
-                  52,
-                  45,
+                  61,
+                  53,
+                  46,
                   40
                 ]
               }
@@ -43650,9 +43652,9 @@
                 "unit": "s",
                 "values": [
                   106,
-                  91,
-                  78,
-                  68,
+                  93,
+                  81,
+                  70,
                   60
                 ]
               }
@@ -44172,24 +44174,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 60,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 61
         },
         {
           "skillId": "FIRSTAID-T2-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 52,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 53
         },
         {
           "skillId": "FIRSTAID-T2-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 45,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 46
         },
         {
           "skillId": "FIRSTAID-T2-CD",
@@ -44210,24 +44209,21 @@
           "rank": 2,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 91,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 93
         },
         {
           "skillId": "FIRSTAID-T3-CD",
           "rank": 3,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 78,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 81
         },
         {
           "skillId": "FIRSTAID-T3-CD",
           "rank": 4,
           "metricKey": "MetricCooldown",
           "unit": "s",
-          "value": 68,
-          "noteKey": "NoteEstimatedPatchRank"
+          "value": 70
         },
         {
           "skillId": "FIRSTAID-T3-CD",

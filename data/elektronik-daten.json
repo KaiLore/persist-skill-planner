@@ -68,11 +68,11 @@
           "metricKey": "MetricShieldHpRatio",
           "unit": "%",
           "values": [
-            3.0,
-            7.25,
-            11.5,
-            15.75,
-            20.0
+            3,
+            7,
+            11,
+            15,
+            20
           ]
         },
         {
@@ -422,9 +422,9 @@
           "unit": "s",
           "values": [
             106,
-            91,
-            78,
-            68,
+            93,
+            81,
+            70,
             60
           ]
         }
@@ -1218,24 +1218,21 @@
       "rank": 2,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 91,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 93
     },
     {
       "skillId": "ELECTRONICS-T3-CD",
       "rank": 3,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 78,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 81
     },
     {
       "skillId": "ELECTRONICS-T3-CD",
       "rank": 4,
       "metricKey": "MetricCooldown",
       "unit": "s",
-      "value": 68,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 70
     },
     {
       "skillId": "ELECTRONICS-T3-CD",
@@ -1249,38 +1246,35 @@
       "rank": 1,
       "metricKey": "MetricShieldHpRatio",
       "unit": "%",
-      "value": 3.0
+      "value": 3
     },
     {
       "skillId": "ELECTRONICS-P3",
       "rank": 2,
       "metricKey": "MetricShieldHpRatio",
       "unit": "%",
-      "value": 7.25,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 7
     },
     {
       "skillId": "ELECTRONICS-P3",
       "rank": 3,
       "metricKey": "MetricShieldHpRatio",
       "unit": "%",
-      "value": 11.5,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 11
     },
     {
       "skillId": "ELECTRONICS-P3",
       "rank": 4,
       "metricKey": "MetricShieldHpRatio",
       "unit": "%",
-      "value": 15.75,
-      "noteKey": "NoteEstimatedPatchRank"
+      "value": 15
     },
     {
       "skillId": "ELECTRONICS-P3",
       "rank": 5,
       "metricKey": "MetricShieldHpRatio",
       "unit": "%",
-      "value": 20.0
+      "value": 20
     },
     {
       "skillId": "ELECTRONICS-T2-IMP",

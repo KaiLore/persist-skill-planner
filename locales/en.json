@@ -4,7 +4,7 @@
   "label": "English",
   "texts": {
     "LabelLanguage": "Language",
-    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.16.0",
+    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.16.1",
     "TitleCharPlanner": "Character & Skill Planner",
     "HintTreeCount": "25 trees · weapons, professions, armor, and miscellaneous · offline",
     "LabelCharakterUndBadges": "Character and Badges",
@@ -123,7 +123,7 @@
     "SourceUserReadout": "Observed in game",
 
     "TitleSources": "Sources and rules",
-    "PatchDataStatus": "Data version: game patch 0.7.0.9. Unlocks use spent skill points. Rank progressions not fully specified in patch notes are marked as estimates with ≈.",
+    "PatchDataStatus": "Data version: game patch 0.7.0.9. Unlocks use spent skill points. Rank progressions not fully specified in patch notes are marked as estimates in dark red.",
     "RulePatch0709": "Patch 0.7.0.9: Machine guns have +10% random spray pattern deviation and an adjusted fixed pattern. Titan Turret has up to 13% less random spread on longer bursts. Blackout and Sixth Sense cannot be used during other skills, during skill locks or while using a turret.",
     "RulePatchExtras": "Patch 0.7.0.8: Survival weapon damage per bonus level is 3/4/5/6/7%. Critical damage and headshot damage perks total 8/13/16%. Medical base application time is 1 s; medical base healing increases by 20%. Offensive equipment mods and food buffs have also changed. Mods (T1/T2/T3): Lethal critical damage 2/4/8%, Davidic weapon damage vs elites/bosses 4/8/16%, Predator vs non-elite animals 5/10/20%, Ruthless vs non-elite NPCs 4/8/16%, Homicidal vs players 3/6/12%. Food: weapon damage 5/10/20%, critical chance 3/6/12%.",
     "PatchCombatRules": "Game patch 0.7.0.0: damage bonuses add within the same keyword bucket and multiply between buckets. This planner does not calculate complete combat damage. Bleeding, fire and poison bypass shields. Accuracy affects spread and camera recoil; the old recoil stat has been removed. Weapon specials are separate: all shotguns have Scattershot (projectiles spread in a cone) and knockback against NPCs; swords have Riposte and Momentum. Skills based on active weapon DPS use the Character Menu value with the required weapon drawn, rather than the item tooltip DPS. Check buffs in the Character Menu.",
@@ -1051,7 +1051,7 @@
     "SkillFishingP2Desc": "Increases gathering speed.",
 
     "SkillFishingP3Name": "Fisher’s Maintenance",
-    "SkillFishingP3Desc": "Reduces fishing rod durability loss.",
+    "SkillFishingP3Desc": "Reduces fishing rod durability loss. Additionally: Increases healing from skills and consumables.",
 
     "SkillFishingP5Name": "Rainproof",
     "SkillFishingP5Desc": "Grants weapon damage while you suffer from at least two debuffs.",
@@ -1286,7 +1286,7 @@
     "SkillBotanyP2Desc": "When harvesting with pruning shears",
 
     "SkillBotanyP3Name": "Botanist’s Maintenance",
-    "SkillBotanyP3Desc": "When harvesting with pruning shears",
+    "SkillBotanyP3Desc": "Reduces durability loss when harvesting with pruning shears. Additionally: Grants a chance of a second resource mail from Nodes. Resources are sent by mail after claiming a Node.",
 
     "SkillBotanyP4Name": "Pain Tolerance",
     "SkillBotanyP4Desc": "After a debuff expires naturally, increases critical damage for 8 s; stacks up to ten times. Refresh behavior for individual stacks is not specified.",
@@ -1365,7 +1365,7 @@
     "SkillThieveryP2Desc": "Increases gathering speed when harvesting with lockpicks.",
 
     "SkillThieveryP3Name": "Thief's Maintenance",
-    "SkillThieveryP3Desc": "Reduces durability loss when harvesting with lockpicks.",
+    "SkillThieveryP3Desc": "Reduces durability loss when harvesting with lockpicks. Additionally: Grants a chance of double faction quest rewards.",
 
     "SkillThieveryP4Name": "Cat-like Agility",
     "SkillThieveryP4Desc": "Increases jump height. Grants Haste for 10 s after harvesting with any tool.",
@@ -2219,6 +2219,7 @@
     "MetricDistractedDuration": "Distracted duration",
     "MetricDiveDuration": "Dive duration",
     "MetricDoubleEffectChance": "Duplication chance",
+    "MetricDoubleFactionRewardChance": "Chance of double faction quest rewards",
     "MetricDurabilityLoss": "Durability loss",
     "MetricDurabilityLossReduction": "Reduced durability loss",
     "MetricDurationExtensionChance": "Chance for duration extension",
@@ -2271,9 +2272,11 @@
     "MetricRiposteDamage": "Riposte damage",
     "MetricRootChance": "Chance to inflict Paralysis",
     "MetricSafeFallHeight": "Fall height without damage",
+    "MetricSecondNodeMailChance": "Chance of a second resource mail from Nodes",
     "MetricShieldBreakDamage": "Damage bonus after enemy shield break",
     "MetricShieldHpRatio": "Shield based on own maximum HP",
     "MetricShootingAccuracy": "Shooting accuracy",
+    "MetricSkillConsumableHealingBonus": "Healing from skills and consumables",
     "MetricSkillCooldownPercent": "Skill cooldown reduction",
     "MetricSkillCooldownReduction": "Cooldown reduction for active abilities",
     "MetricSkillStaminaReduction": "Skill stamina cost reduction",
@@ -2430,6 +2433,7 @@
     "RuleWayUnlock": "11 points in the skill tree before the choice; then 1 point for the Way. Ways can be swapped in the planner but are permanent in-game.",
 
     "DescriptionMissing": "",
+    "EstimatedValuesLegend": "Dark red values are estimated.",
     "HintCommunityPlanner": "Unofficial community planner. Game values and rules may change during development.",
     "LabelFirstActive": "First active ability",
     "LabelFishersMaintenance": "Fisher’s Maintenance",
