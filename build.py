@@ -28,6 +28,7 @@ def check_refs(value):
 for f in (p/'data').glob('*.json'):check_refs(json.loads(f.read_text()))
 json_script=lambda value:json.dumps(value,ensure_ascii=False).replace('<','\\u003c')
 s=(p/'template.html').read_text(encoding='utf-8')
+s=s.replace('__GAME_PATCH__',html.escape(d['gamePatch'],quote=True))
 s=s.replace('__STATUS_HELP__',(p/'status-help.js').read_text(encoding='utf-8'))
 s=s.replace('__SHARE_BUILD__',(p/'share-build.js').read_text(encoding='utf-8'))
 s=s.replace('__DATA__',json_script(d)).replace('__ENGINE__',(p/'engine.js').read_text(encoding='utf-8')).replace('__I18N__',(p/'i18n.js').read_text(encoding='utf-8')).replace('__APP__',(p/'app.js').read_text(encoding='utf-8').replace('__LANGUAGES__',json_script(languages)))

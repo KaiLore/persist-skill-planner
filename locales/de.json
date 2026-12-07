@@ -4,7 +4,8 @@
   "label": "Deutsch",
   "texts": {
     "LabelLanguage": "Sprache",
-    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.17.0",
+    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.17.1",
+    "LabelGamePatch": "Spielpatch",
     "TitleCharPlanner": "Charakter & Skill Planner",
     "HintTreeCount": "25 Bäume · Waffen, Berufe, Rüstungen und Sonstiges · offline",
     "LabelCharakterUndBadges": "Charakter und Badges",
