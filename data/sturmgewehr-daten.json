@@ -313,7 +313,7 @@
         "baseCooldownSeconds": 80,
         "baseActiveWeaponDpsPercent": 150,
         "requiresActiveWeaponKey": "LabelTreeAssaultRifleName",
-        "headshotsAlwaysCritical": true
+        "headshotsAlwaysCritical": false
       },
       "descriptionKey": "SkillAssaultRifleT2Desc",
       "effectiveEffects": [
@@ -674,7 +674,8 @@
             ]
           }
         ],
-        "accuracyBonusPercent": 50
+        "accuracyBonusPercent": 50,
+        "blocksSkillUsageWhileActive": true
       },
       "descriptionKey": "SkillAssaultRifleUltDesc"
     }

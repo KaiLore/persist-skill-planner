@@ -666,8 +666,9 @@
         "consumesAmmunition": false,
         "accuracyBonusPercent": 100,
         "reloadAtStart": false,
-        "reloadAfterSkillOnlyIfEmpty": true,
-        "shotIntervalSeconds": 0.1
+        "reloadAfterSkillOnlyIfEmpty": false,
+        "shotIntervalSeconds": 0.1,
+        "reloadAfterSkillAlways": true
       },
       "descriptionKey": "SkillRevolverUltDesc"
     }

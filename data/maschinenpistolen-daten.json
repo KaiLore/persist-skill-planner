@@ -473,8 +473,8 @@
         "effectKey": "SkillSubmachineGunT3Desc",
         "baseStaminaCost": 85,
         "baseCooldownSeconds": 120,
-        "buffDurationSeconds": 5,
-        "baseDamageBonusPercent": 65,
+        "buffDurationSeconds": 6,
+        "baseDamageBonusPercent": 60,
         "requiresActiveWeaponKey": "LabelTreeSubmachineGunName"
       },
       "descriptionKey": "SkillSubmachineGunT3Desc",
@@ -483,7 +483,7 @@
           "slot": "effect0",
           "metricKey": "MetricDamageBonus",
           "unit": "%",
-          "base": 65
+          "base": 60
         }
       ],
       "effectiveDescriptionKey": "SkillSubmachineGunT3EffectiveDesc"
@@ -568,11 +568,11 @@
             "metricKey": "MetricDamageBonus",
             "unit": "%",
             "values": [
-              75,
-              85,
-              95,
-              105,
-              115
+              72.0,
+              84.0,
+              96.0,
+              108.0,
+              120.0
             ]
           }
         ]
@@ -611,7 +611,8 @@
         "id": "SUBMACHINEGUNS-T3-WAY-2",
         "nameKey": "SkillSubmachineGunT3Way2Name",
         "effectKey": "SkillSubmachineGunT3Way2Desc",
-        "requiredSkillPoints": 11
+        "requiredSkillPoints": 11,
+        "additionalDamageBonusPercent": 60
       },
       "descriptionKey": "SkillSubmachineGunT3Way2Desc"
     },
@@ -660,11 +661,11 @@
             "metricKey": "MetricDamageBonus",
             "unit": "%",
             "values": [
-              65,
-              80,
-              95,
-              110,
-              125
+              60.0,
+              85.0,
+              110.0,
+              135.0,
+              160.0
             ]
           }
         ]
@@ -969,41 +970,6 @@
       "unitKey": "UnitStamina"
     },
     {
-      "skillId": "SUBMACHINEGUNS-T3-IMP",
-      "rank": 1,
-      "metricKey": "MetricDamageBonus",
-      "value": 75,
-      "unit": "%"
-    },
-    {
-      "skillId": "SUBMACHINEGUNS-T3-IMP",
-      "rank": 2,
-      "metricKey": "MetricDamageBonus",
-      "value": 85,
-      "unit": "%"
-    },
-    {
-      "skillId": "SUBMACHINEGUNS-T3-IMP",
-      "rank": 3,
-      "metricKey": "MetricDamageBonus",
-      "value": 95,
-      "unit": "%"
-    },
-    {
-      "skillId": "SUBMACHINEGUNS-T3-IMP",
-      "rank": 4,
-      "metricKey": "MetricDamageBonus",
-      "value": 105,
-      "unit": "%"
-    },
-    {
-      "skillId": "SUBMACHINEGUNS-T3-IMP",
-      "rank": 5,
-      "metricKey": "MetricDamageBonus",
-      "value": 115,
-      "unit": "%"
-    },
-    {
       "skillId": "SUBMACHINEGUNS-ULT",
       "rank": 1,
       "metricKey": "MetricStaminaCost",
@@ -1077,41 +1043,6 @@
       "metricKey": "MetricCooldown",
       "value": 120,
       "unit": "s"
-    },
-    {
-      "skillId": "SUBMACHINEGUNS-ULT",
-      "rank": 1,
-      "metricKey": "MetricDamageBonus",
-      "value": 65,
-      "unit": "%"
-    },
-    {
-      "skillId": "SUBMACHINEGUNS-ULT",
-      "rank": 2,
-      "metricKey": "MetricDamageBonus",
-      "value": 80,
-      "unit": "%"
-    },
-    {
-      "skillId": "SUBMACHINEGUNS-ULT",
-      "rank": 3,
-      "metricKey": "MetricDamageBonus",
-      "value": 95,
-      "unit": "%"
-    },
-    {
-      "skillId": "SUBMACHINEGUNS-ULT",
-      "rank": 4,
-      "metricKey": "MetricDamageBonus",
-      "value": 110,
-      "unit": "%"
-    },
-    {
-      "skillId": "SUBMACHINEGUNS-ULT",
-      "rank": 5,
-      "metricKey": "MetricDamageBonus",
-      "value": 125,
-      "unit": "%"
     },
     {
       "skillId": "SUBMACHINEGUNS-T2-CD",
@@ -1322,6 +1253,82 @@
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
       "value": 35
+    },
+    {
+      "skillId": "SUBMACHINEGUNS-T3-IMP",
+      "rank": 1,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 72.0
+    },
+    {
+      "skillId": "SUBMACHINEGUNS-T3-IMP",
+      "rank": 2,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 84.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "SUBMACHINEGUNS-T3-IMP",
+      "rank": 3,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 96.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "SUBMACHINEGUNS-T3-IMP",
+      "rank": 4,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 108.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "SUBMACHINEGUNS-T3-IMP",
+      "rank": 5,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 120.0
+    },
+    {
+      "skillId": "SUBMACHINEGUNS-ULT",
+      "rank": 1,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 60.0
+    },
+    {
+      "skillId": "SUBMACHINEGUNS-ULT",
+      "rank": 2,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 85.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "SUBMACHINEGUNS-ULT",
+      "rank": 3,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 110.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "SUBMACHINEGUNS-ULT",
+      "rank": 4,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 135.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "SUBMACHINEGUNS-ULT",
+      "rank": 5,
+      "metricKey": "MetricDamageBonus",
+      "unit": "%",
+      "value": 160.0
     }
   ],
   "iconVariants": {

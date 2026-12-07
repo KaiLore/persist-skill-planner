@@ -100,3 +100,15 @@ KaiLore hat alle Aufprallränge der sieben Fernkampfbäume, die zehn Nachladepas
 ## Bestätigte Wartungs-Skills vom 04.12.2026
 
 Alle zehn zusätzlichen Wartungs-Effekte samt vollständigen Rangfolgen durch KaiLore bestätigt. Fischer, Botaniker und Diebe enthalten jetzt ebenfalls ihre zusätzlichen Effekte. Die Haltbarkeitsreduktion bleibt in jedem Rang erhalten. Bergarbeiter-/Mechanikerwerte sind Verringerungen um 1/2/3/5/7 %. Elektriker-Schwelle weiterhin unter 25 % maximaler HP.
+
+## Spielpatch 0.7.0.10 (Planner 0.17.0)
+
+Skill-Angriffe sind direkte Fähigkeitsangriffe oder Angriffe mit Beim-nächsten-Treffer-Effekt. Sie verursachen keinen kritischen Schaden; Clean Catch bleibt die Ausnahme. Todesschuss verliert seinen garantierten Kopf-Crit. Regel und Strg-Glossar ergänzt.
+
+Point Blank Slug verwendet aktive Waffen-DPS statt Waffenschaden. MP-T3/Ultimate sowie Evasive Stance erhalten neue Werte; Ausweichen mit Evasive Stance gewährt einen Schild auf Basis fehlender HP. Berserker Spirit führt fünf getrennte Flächenangriffe mit Grund-Waffenangriffsrate aus, hat 120° Angriffswinkel, 4–8 m Reichweite und 5 s Blutung je Treffer. Furious Fanning lädt nach Ende immer nach; Storm of Steel sperrt währenddessen andere Fähigkeiten.
+
+Fischer-Wartung trennt Heilung durch Fähigkeiten (1–5 %) und Verbrauchsgegenstände (2–10 %); Haltbarkeit bleibt erhalten. Steadfast erhält Eile bei jedem blockierten physischen Debuff. Sein ehemaliger Fugitive-Weg heißt Unshaken und entfernt dabei den neuesten mentalen Debuff. Blackout verliert Verwirrt im Basisskill, erhält 6 s Waffenschaden pro Ziel-Debuff und behält seine übrigen Enhancer-Effekte; Trickster verursacht nun Verwirrt für 5 s. Cat-Like Agility gewährt rangabhängig 2–10 s Eile. Clean-Catch-Nutzungssperren nachgetragen. Bestehende bestätigte Rangstaffeln bleiben für unveränderte Werte erhalten; neue unbekannte Zwischenränge sind mit ≈ markiert.
+
+Weltkarten-, Gruppen-, Performance- und übrige Fehlerbehebungen verändern keine Planner-Werte. Die angekündigten weiteren Discord-Änderungen werden erst mit konkreten Angaben übernommen.
+
+Quelle: [Offizielle Patchnotes 0.7.0.10](https://www.persist.online/en/blog/pre-alpha-patchnotes-v-0-7-0-10/).

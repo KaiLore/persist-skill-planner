@@ -112,9 +112,19 @@
             12,
             15
           ]
+        },
+        {
+          "metricKey": "MetricHarvestHasteDuration",
+          "unit": "s",
+          "values": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ]
         }
       ],
-      "hasteAfterHarvestSeconds": 10,
       "descriptionKey": "SkillThieveryP4Desc",
       "kind": "Passiv",
       "kindKey": "KindPassive",
@@ -1253,6 +1263,44 @@
       "metricKey": "MetricDoubleFactionRewardChance",
       "value": 20,
       "unit": "%"
+    },
+    {
+      "skillId": "THIEVERY-P4",
+      "rank": 1,
+      "metricKey": "MetricHarvestHasteDuration",
+      "unit": "s",
+      "value": 2
+    },
+    {
+      "skillId": "THIEVERY-P4",
+      "rank": 2,
+      "metricKey": "MetricHarvestHasteDuration",
+      "unit": "s",
+      "value": 4,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "THIEVERY-P4",
+      "rank": 3,
+      "metricKey": "MetricHarvestHasteDuration",
+      "unit": "s",
+      "value": 6,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "THIEVERY-P4",
+      "rank": 4,
+      "metricKey": "MetricHarvestHasteDuration",
+      "unit": "s",
+      "value": 8,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "THIEVERY-P4",
+      "rank": 5,
+      "metricKey": "MetricHarvestHasteDuration",
+      "unit": "s",
+      "value": 10
     }
   ],
   "iconVariants": {

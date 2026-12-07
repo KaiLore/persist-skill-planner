@@ -1,5 +1,6 @@
 // Definitions are translation keys; aliases also recognize original in-game terms.
 const STATUS_HELP=[
+ ['skillAttack','GlossarySkillAttackName','GlossarySkillAttackDesc',['Skill-Angriff','Skill-Angriffe','Skill Attack','Skill Attacks']],
  ['confused','TreeConfusedName','TreeConfusedDesc',['Verwirrt','Confused']],
  ['crippled','TreeCrippledName','TreeCrippledDesc',['Verkrüppelt','Crippled']],
  ['disgusted','TreeDisgustedName','TreeDisgustedDesc',['Angewidert','Angeekelt','Disgusted','Nauseated']],

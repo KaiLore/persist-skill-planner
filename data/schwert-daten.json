@@ -314,8 +314,10 @@
         "baseStaminaCost": 75,
         "baseCooldownSeconds": 80,
         "buffDurationSeconds": 8,
-        "baseDodgeBonusPercent": 15,
-        "requiresActiveWeaponKey": "LabelTreeSwordName"
+        "baseDodgeBonusPercent": 10,
+        "requiresActiveWeaponKey": "LabelTreeSwordName",
+        "onEvadeShieldMissingHpPercent": 30,
+        "onEvadeShieldDurationSeconds": 4
       },
       "descriptionKey": "SkillSwordT2Desc",
       "effectiveEffects": [
@@ -323,7 +325,7 @@
           "slot": "effect0",
           "metricKey": "MetricEvasion",
           "unit": "%",
-          "base": 15
+          "base": 10
         }
       ],
       "effectiveDescriptionKey": "SkillSwordT2EffectiveDesc"
@@ -408,11 +410,11 @@
             "metricKey": "MetricEvasion",
             "unit": "%",
             "values": [
-              18,
-              21,
-              24,
-              27,
-              30
+              12.0,
+              14.0,
+              16.0,
+              18.0,
+              20.0
             ]
           }
         ]
@@ -960,41 +962,6 @@
       "unit": "%"
     },
     {
-      "skillId": "SWORDS-T2-IMP",
-      "rank": 1,
-      "metricKey": "MetricEvasion",
-      "value": 18,
-      "unit": "%"
-    },
-    {
-      "skillId": "SWORDS-T2-IMP",
-      "rank": 2,
-      "metricKey": "MetricEvasion",
-      "value": 21,
-      "unit": "%"
-    },
-    {
-      "skillId": "SWORDS-T2-IMP",
-      "rank": 3,
-      "metricKey": "MetricEvasion",
-      "value": 24,
-      "unit": "%"
-    },
-    {
-      "skillId": "SWORDS-T2-IMP",
-      "rank": 4,
-      "metricKey": "MetricEvasion",
-      "value": 27,
-      "unit": "%"
-    },
-    {
-      "skillId": "SWORDS-T2-IMP",
-      "rank": 5,
-      "metricKey": "MetricEvasion",
-      "value": 30,
-      "unit": "%"
-    },
-    {
       "skillId": "SWORDS-T3-IMP",
       "rank": 1,
       "metricKey": "MetricActiveWeaponDps",
@@ -1392,6 +1359,44 @@
       "metricKey": "MetricAttackSpeed",
       "unit": "%",
       "value": 25
+    },
+    {
+      "skillId": "SWORDS-T2-IMP",
+      "rank": 1,
+      "metricKey": "MetricEvasion",
+      "unit": "%",
+      "value": 12.0
+    },
+    {
+      "skillId": "SWORDS-T2-IMP",
+      "rank": 2,
+      "metricKey": "MetricEvasion",
+      "unit": "%",
+      "value": 14.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "SWORDS-T2-IMP",
+      "rank": 3,
+      "metricKey": "MetricEvasion",
+      "unit": "%",
+      "value": 16.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "SWORDS-T2-IMP",
+      "rank": 4,
+      "metricKey": "MetricEvasion",
+      "unit": "%",
+      "value": 18.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "SWORDS-T2-IMP",
+      "rank": 5,
+      "metricKey": "MetricEvasion",
+      "unit": "%",
+      "value": 20.0
     }
   ],
   "iconVariants": {

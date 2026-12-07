@@ -4,7 +4,7 @@
   "label": "English",
   "texts": {
     "LabelLanguage": "Language",
-    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.16.1",
+    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.17.0",
     "TitleCharPlanner": "Character & Skill Planner",
     "HintTreeCount": "25 trees · weapons, professions, armor, and miscellaneous · offline",
     "LabelCharakterUndBadges": "Character and Badges",
@@ -123,11 +123,12 @@
     "SourceUserReadout": "Observed in game",
 
     "TitleSources": "Sources and rules",
-    "PatchDataStatus": "Data version: game patch 0.7.0.9. Unlocks use spent skill points. Rank progressions not fully specified in patch notes are marked as estimates in dark red.",
+    "PatchDataStatus": "Data version: game patch 0.7.0.10. Unlocks use spent skill points. Rank progressions not fully specified in patch notes are marked as estimates in dark red.",
+    "RulePatch0710": "Since patch 0.7.0.10, a Skill Attack is a direct attack by a skill or an attack with an On Next Hit effect. Skill Attacks deal no critical damage; Clean Catch is the exception.",
     "RulePatch0709": "Patch 0.7.0.9: Machine guns have +10% random spray pattern deviation and an adjusted fixed pattern. Titan Turret has up to 13% less random spread on longer bursts. Blackout and Sixth Sense cannot be used during other skills, during skill locks or while using a turret.",
     "RulePatchExtras": "Patch 0.7.0.8: Survival weapon damage per bonus level is 3/4/5/6/7%. Critical damage and headshot damage perks total 8/13/16%. Medical base application time is 1 s; medical base healing increases by 20%. Offensive equipment mods and food buffs have also changed. Mods (T1/T2/T3): Lethal critical damage 2/4/8%, Davidic weapon damage vs elites/bosses 4/8/16%, Predator vs non-elite animals 5/10/20%, Ruthless vs non-elite NPCs 4/8/16%, Homicidal vs players 3/6/12%. Food: weapon damage 5/10/20%, critical chance 3/6/12%.",
     "PatchCombatRules": "Game patch 0.7.0.0: damage bonuses add within the same keyword bucket and multiply between buckets. This planner does not calculate complete combat damage. Bleeding, fire and poison bypass shields. Accuracy affects spread and camera recoil; the old recoil stat has been removed. Weapon specials are separate: all shotguns have Scattershot (projectiles spread in a cone) and knockback against NPCs; swords have Riposte and Momentum. Skills based on active weapon DPS use the Character Menu value with the required weapon drawn, rather than the item tooltip DPS. Check buffs in the Character Menu.",
-    "RuleMeleeGeometry": "Since 0.7.0.6, melee weapons have a 90° attack cone. Normal melee skill attacks use a range of 3.5 m and a narrow 90° arc. Hurricane Blade and Berserker Spirit use a wide 180° arc; Bringing the Pain hits around you (360°). Curare Curse hits around you (360°) with melee weapons. Resurrection and Suppressive Fire have a 3.5 m range. Since 0.7.0.8, No One Left Behind affects party members within 8 m. Following the bugfix, Titan Turret benefits from +25% damage against Vulnerable targets.",
+    "RuleMeleeGeometry": "Since 0.7.0.6, melee weapons have a 90° attack cone. Normal melee skill attacks use a range of 3.5 m and a narrow 90° arc. Hurricane Blade uses a wide 180° arc; Berserker Spirit performs five separate attacks within a 120° arc at a range of 4–8 m; Bringing the Pain hits around you (360°). Curare Curse hits around you (360°) with melee weapons. Resurrection and Suppressive Fire have a 3.5 m range. Since 0.7.0.8, No One Left Behind affects party members within 8 m. Following the bugfix, Titan Turret benefits from +25% damage against Vulnerable targets.",
     "RuleBestWeaponDpsDetail": "Since 0.7.0.1, Titan Turret, Fungal Fallout, Battlefield Bulwark, Electric Field, Overcharge and Anarchist’s Revolution use the highest base DPS of the character’s weapons. Weapon-specific bonuses such as backstab, critical damage and weapon identity damage do not apply. This is a different reference from boosted active weapon DPS.",
     "SourcePlannerCredits": "Unofficial community planner for Persist Online. Based on Skill Planner 1.0 by Avalon [Westwood] (NA), 2026-05-05; current skill values from in-game tooltips and observations from October 2026. The game is in development and values may change.",
     "TitleCharacterBadges": "Character level and badges",
@@ -240,8 +241,8 @@
     "SkillAssaultRifleT1Way2Desc": "Additionally grants +30% weapon damage.",
 
     "SkillAssaultRifleT2Name": "Killshot",
-    "SkillAssaultRifleT2Desc": "The next hit deals an additional 150% active weapon DPS. On a headshot, critical damage is applied.",
-    "SkillAssaultRifleT2EffectiveDesc": "The next hit deals an additional {effect0}% active weapon DPS. On a headshot, critical damage is applied.",
+    "SkillAssaultRifleT2Desc": "The next hit deals an additional 150% active weapon DPS. As a Skill Attack, it deals no critical damage.",
+    "SkillAssaultRifleT2EffectiveDesc": "The next hit deals an additional {effect0}% active weapon DPS. As a Skill Attack, it deals no critical damage.",
 
     "SkillAssaultRifleT2CooldownName": "Cooldown Enhancer",
     "SkillAssaultRifleT2CooldownDesc": "Improves cooldown.",
@@ -278,7 +279,7 @@
     "SkillAssaultRifleT3Way2Desc": "Reduces cooldown by 30 s if no movement occurs during the status effect.",
 
     "SkillAssaultRifleUltName": "Storm of Steel",
-    "SkillAssaultRifleUltDesc": "Grants instant reloads on empty magazines for 8 s, increases damage and fire rate, and increases accuracy by 50%. The recoil stat was removed in 0.7.0.0; possible accuracy value changes have not yet been verified.",
+    "SkillAssaultRifleUltDesc": "Grants instant reloads on empty magazines for 8 s, increases damage and fire rate, and increases accuracy by 50%. The recoil stat was removed in 0.7.0.0; possible accuracy value changes have not yet been verified. Skills cannot be used while this status effect is active.",
 
     "LabelTreeAssaultRifleName": "Assault Rifle",
 
@@ -506,7 +507,7 @@
     "SkillRevolverT3Way2Desc": "Hits inflict Dazed for 3 s.",
 
     "SkillRevolverUltName": "Furious Fanning",
-    "SkillRevolverUltDesc": "Fires 6 shots without consuming ammunition. Grants rank-based +50–130% weapon damage and +100% accuracy. After the skill, instantly reloads only if the magazine is empty. Hits apply Paralysis for 4 s.",
+    "SkillRevolverUltDesc": "Fires 6 shots without consuming ammunition. Grants rank-based +50–130% weapon damage and +100% accuracy. Always instantly reloads after the skill ends. Hits apply Paralysis for 4 s.",
 
     "LabelTreeRevolverName": "Revolver",
 
@@ -639,8 +640,8 @@
     "SkillShotgunT2Way2Desc": "Hits apply Bleeding for 20 s.",
 
     "SkillShotgunT3Name": "Point Blank Slug",
-    "SkillShotgunT3Desc": "On the next hit: +70% damage for all subsequent pellets that hit the same target. Stacks with each pellet hit. Hits apply Confused for 4 s.",
-    "SkillShotgunT3EffectiveDesc": "On the next hit: +{effect0}% damage for all subsequent pellets that hit the same target. Stacks with each pellet hit. Hits apply Confused for 4 s.",
+    "SkillShotgunT3Desc": "On the next hit, each further projectile against the same target deals an additional 60% active weapon DPS per earlier projectile hit. Hits apply Confused for 4 s.",
+    "SkillShotgunT3EffectiveDesc": "On the next hit, each further projectile against the same target deals an additional {effect0}% active weapon DPS per earlier projectile hit. Hits apply Confused for 4 s.",
 
     "SkillShotgunT3CooldownName": "Cooldown Enhancer",
     "SkillShotgunT3CooldownDesc": "Improves cooldown.",
@@ -715,8 +716,8 @@
     "SkillSubmachineGunT2Way2Desc": "Additionally +30% damage to additional targets.",
 
     "SkillSubmachineGunT3Name": "Extensive Ballistic Trauma",
-    "SkillSubmachineGunT3Desc": "Grants +65% damage for 5 s. Hits apply Disarmed for 4 s.",
-    "SkillSubmachineGunT3EffectiveDesc": "Grants +{effect0}% damage for 5 s. Hits apply Disarmed for 4 s.",
+    "SkillSubmachineGunT3Desc": "Grants +60% weapon damage for 6 s. Hits apply Disarmed for 4 s.",
+    "SkillSubmachineGunT3EffectiveDesc": "Grants +{effect0}% weapon damage for 6 s. Hits apply Disarmed for 4 s.",
 
     "SkillSubmachineGunT3CooldownName": "Cooldown Enhancer",
     "SkillSubmachineGunT3CooldownDesc": "Improves cooldown.",
@@ -731,7 +732,7 @@
     "SkillSubmachineGunT3Way1Desc": "Hits apply Disgusted for 4 s.",
 
     "SkillSubmachineGunT3Way2Name": "Way of the Berserker",
-    "SkillSubmachineGunT3Way2Desc": "Additionally +50% damage.",
+    "SkillSubmachineGunT3Way2Desc": "Additionally grants +60% weapon damage.",
 
     "SkillSubmachineGunUltName": "Apex Gunman",
     "SkillSubmachineGunUltDesc": "Grants rank-based increased damage, +50% accuracy and instant reloads on empty magazines for 10 s. The recoil stat was removed in 0.7.0.0; possible accuracy value changes have not yet been verified.",
@@ -810,7 +811,7 @@
     "SkillAxeT3Way2Desc": "On hit, removes the target's shield.",
 
     "SkillAxeUltName": "Berserker Spirit",
-    "SkillAxeUltDesc": "One attack distributes 5 hits among all targets within a wide 180° arc. Hits apply Bleeding for 20 s and Suppressed for 6 s.",
+    "SkillAxeUltDesc": "Performs 5 separate Skill Attacks against all targets within a 120° arc at the weapon’s base attack rate. Each attack deals rank-dependent 60–120% active weapon DPS at a range of 4–8 m. Each hit applies Bleeding for 5 s and Suppressed for 6 s.",
 
     "LabelTreeAxeName": "Axe",
 
@@ -1000,8 +1001,8 @@
     "SkillSwordT1Way2Desc": "Additionally heals 10% of missing HP per target hit and damaged.",
 
     "SkillSwordT2Name": "Evasive Stance",
-    "SkillSwordT2Desc": "Grants +15% dodge for 8 s.",
-    "SkillSwordT2EffectiveDesc": "Grants +{effect0}% dodge for 8 s.",
+    "SkillSwordT2Desc": "Grants +10% evasion for 8 s. On evade, gain a shield equal to 30% of missing HP for 4 s.",
+    "SkillSwordT2EffectiveDesc": "Grants +{effect0}% evasion for 8 s. On evade, gain a shield equal to 30% of missing HP for 4 s.",
 
     "SkillSwordT2CooldownName": "Cooldown Enhancer",
     "SkillSwordT2CooldownDesc": "Improves cooldown.",
@@ -1051,7 +1052,7 @@
     "SkillFishingP2Desc": "Increases gathering speed.",
 
     "SkillFishingP3Name": "Fisher’s Maintenance",
-    "SkillFishingP3Desc": "Reduces fishing rod durability loss. Additionally: Increases healing from skills and consumables.",
+    "SkillFishingP3Desc": "Reduces fishing rod durability loss. Additionally increases healing from skills by 1–5% and from consumables by 2–10%.",
 
     "SkillFishingP5Name": "Rainproof",
     "SkillFishingP5Desc": "Grants weapon damage while you suffer from at least two debuffs.",
@@ -1079,8 +1080,8 @@
     "SkillFishingT1WayABHORRENTDesc": "Disgusted lasts 2 s longer.",
 
     "SkillFishingT2Name": "Steadfast",
-    "SkillFishingT2Desc": "Blocks new physical debuffs for 10 s. Does not remove existing debuffs. Base: 75 stamina, 80 s cooldown.",
-    "SkillFishingT2EffectiveDesc": "Blocks new physical debuffs for {effect0} s. Does not remove existing debuffs. Base: 75 stamina, 80 s cooldown.",
+    "SkillFishingT2Desc": "Blocks new physical debuffs for 10 s. Does not remove existing debuffs. Base: 75 stamina, 80 s cooldown. Each blocked physical debuff grants Haste for 5 s.",
+    "SkillFishingT2EffectiveDesc": "Blocks new physical debuffs for {effect0} s. Does not remove existing debuffs. Base: 75 stamina, 80 s cooldown. Each blocked physical debuff grants Haste for 5 s.",
 
     "SkillFishingT2CooldownName": "Cooldown",
     "SkillFishingT2CooldownDesc": "Reduces cooldown.",
@@ -1091,15 +1092,15 @@
     "SkillFishingT2ImpactName": "Effect",
     "SkillFishingT2ImpactDesc": "Increases Steadfast duration. Base duration: 10 s. Rank values show the full duration at each rank.",
 
-    "SkillFishingT2WayFUGITIVEName": "Way of the Fugitive",
-    "SkillFishingT2WayFUGITIVEDesc": "A blocked debuff grants Haste for 5 s.",
+    "SkillFishingT2WayFUGITIVEName": "Way of the Unshaken",
+    "SkillFishingT2WayFUGITIVEDesc": "Removes the latest mental debuff whenever a physical debuff is blocked.",
 
     "SkillFishingT2WayBASTIONName": "Way of the Bastion",
     "SkillFishingT2WayBASTIONDesc": "A blocked debuff grants +25% damage reduction for 5 s.",
 
     "SkillFishingT3Name": "Clean Catch",
-    "SkillFishingT3Desc": "Requires an active ranged weapon. Next hit: additionally deals 100% active weapon DPS and applies Neutralized. Base: 85 stamina, 120 s cooldown.",
-    "SkillFishingT3EffectiveDesc": "Requires an active ranged weapon. Next hit: additionally deals {effect0}% active weapon DPS and applies Neutralized. Base: 85 stamina, 120 s cooldown.",
+    "SkillFishingT3Desc": "Requires an active ranged weapon. Next hit: additionally deals 100% active weapon DPS and applies Neutralized. Base: 85 stamina, 120 s cooldown. As an exception among Skill Attacks, it can deal critical damage. Requires a working weapon with ammunition. Cannot be used during other skills, during skill locks or while using a turret.",
+    "SkillFishingT3EffectiveDesc": "Requires an active ranged weapon. Next hit: additionally deals {effect0}% active weapon DPS and applies Neutralized. Base: 85 stamina, 120 s cooldown. As an exception among Skill Attacks, it can deal critical damage. Requires a working weapon with ammunition. Cannot be used during other skills, during skill locks or while using a turret.",
 
     "SkillFishingT3CooldownName": "Cooldown",
     "SkillFishingT3CooldownDesc": "Improves the associated active skill. Requires its base point.",
@@ -1368,7 +1369,7 @@
     "SkillThieveryP3Desc": "Reduces durability loss when harvesting with lockpicks. Additionally: Grants a chance of double faction quest rewards.",
 
     "SkillThieveryP4Name": "Cat-like Agility",
-    "SkillThieveryP4Desc": "Increases jump height. Grants Haste for 10 s after harvesting with any tool.",
+    "SkillThieveryP4Desc": "Increases jump height. Grants rank-dependent Haste for 2–10 s after harvesting with any tool.",
 
     "SkillThieveryP5Name": "Steady Hands",
     "SkillThieveryP5Desc": "Requires an active ranged weapon. Increases shooting accuracy.",
@@ -1728,8 +1729,8 @@
     "SkillMechanicsT2Way2Desc": "When the Decoy Robot disappears, it applies Vulnerable for 4 s to all targets within range.",
 
     "SkillMechanicsT3Name": "Blackout",
-    "SkillMechanicsT3Desc": "On the next hit: applies Confused for 3 s, Dazed for 3 s, and Blinded for 2 s. No additional weapon requirement is mentioned in the displayed tooltip. Cannot be used during other skills, during skill locks or while using a turret.",
-    "SkillMechanicsT3EffectiveDesc": "On the next hit: applies Confused for 3 s, Dazed for {effect1} s, and Blinded for {effect0} s. No additional weapon requirement is mentioned in the displayed tooltip. Cannot be used during other skills, during skill locks or while using a turret.",
+    "SkillMechanicsT3Desc": "Grants +20% weapon damage per debuff on the target for 6 s. On the next hit: applies Dazed for 3 s and Blinded for 2 s. Cannot be used during other skills, during skill locks or while using a turret.",
+    "SkillMechanicsT3EffectiveDesc": "Grants +{effect2}% weapon damage per debuff on the target for 6 s. On the next hit: applies Dazed for {effect1} s and Blinded for {effect0} s. Cannot be used during other skills, during skill locks or while using a turret.",
 
     "SkillMechanicsT3CooldownName": "Cooldown Enhancer",
     "SkillMechanicsT3CooldownDesc": "Reduces cooldown.",
@@ -1741,7 +1742,7 @@
     "SkillMechanicsT3ImpactDesc": "Alternately improves Blinded and Dazed duration. Rank values show both simultaneous durations at each rank.",
 
     "SkillMechanicsT3Way1Name": "Way of the Trickster",
-    "SkillMechanicsT3Way1Desc": "Extends Confused by 3 s (base 3 s, total 6 s).",
+    "SkillMechanicsT3Way1Desc": "The hit applies Confused for 5 s.",
 
     "SkillMechanicsT3Way2Name": "Way of the Reclaimer",
     "SkillMechanicsT3Way2Desc": "Refunds the stamina cost after a successful hit.",
@@ -2195,6 +2196,7 @@
     "MetricClimbSpeed": "Climbing speed",
     "MetricConfused": "Confused",
     "MetricConfusedDuration": "Confused duration",
+    "MetricConsumableHealingBonus": "Increased healing from consumables",
     "MetricCooldown": "Cooldown",
     "MetricCooldownReduction": "Reduced cooldown",
     "MetricCreatureCritDamage": "Critical damage vs animals and mutants",
@@ -2241,6 +2243,7 @@
     "MetricFirstShotDamage": "First shot damage bonus",
     "MetricGatherSpeed": "Gathering speed",
     "MetricGatherSpeedIncrease": "Increased gathering speed",
+    "MetricHarvestHasteDuration": "Haste after harvesting",
     "MetricHasteBuffDuration": "Haste duration",
     "MetricHasteDuration": "Haste duration",
     "MetricHeadshotChance": "Chance for Headshot",
@@ -2258,6 +2261,7 @@
     "MetricPhysicalDebuffBlockChance": "Chance to block physical debuffs",
     "MetricPoisoned": "Poisoned",
     "MetricProcChance": "Chance to trigger",
+    "MetricProjectileActiveWeaponDps": "Active weapon DPS per earlier projectile hit",
     "MetricProjectileDamage": "Damage bonus per projectile",
     "MetricPuddleDuration": "Puddle duration",
     "MetricPulseHealing": "Healing based on maximum HP per pulse",
@@ -2279,6 +2283,7 @@
     "MetricSkillConsumableHealingBonus": "Healing from skills and consumables",
     "MetricSkillCooldownPercent": "Skill cooldown reduction",
     "MetricSkillCooldownReduction": "Cooldown reduction for active abilities",
+    "MetricSkillHealingBonus": "Increased healing from skills",
     "MetricSkillStaminaReduction": "Skill stamina cost reduction",
     "MetricSprintJumpCostReduction": "Reduced stamina cost while sprinting or jumping",
     "MetricSprintStaminaCost": "Stamina regeneration while sprinting",
@@ -2297,6 +2302,7 @@
     "MetricUseSpeed": "Application speed",
     "MetricVulnerableChance": "Chance to inflict Vulnerable",
     "MetricVulnerableDuration": "Vulnerable duration",
+    "MetricWeaponDamagePerDebuff": "Weapon damage per debuff on the target",
 
     "FactAttackConeDegrees": "Attack arc (°)",
     "FactBarricadeVulnerableTo": "Barricade vulnerable to",
@@ -2374,6 +2380,8 @@
     "GlossaryNpcName": "Non-player",
     "GlossaryPacifiedDesc": "Removes you from a non-player target's aggro list.",
     "GlossaryPacifiedName": "Pacified",
+    "GlossarySkillAttackDesc": "A direct attack by a skill or an attack with an On Next Hit effect. Deals no critical damage, except for Clean Catch.",
+    "GlossarySkillAttackName": "Skill Attack",
     "GlossarySlowedName": "Slowed",
     "GlossarySlowingDebuffsDesc": "Crippled, Slowed and Suppressed count as movement-reducing debuffs.",
     "GlossarySlowingDebuffsName": "Movement-reducing debuffs",
@@ -2692,7 +2700,7 @@
       "id": "shared.metrics",
       "title": "Effect metrics",
       "firstKey": "MetricAccuracy",
-      "lastKey": "MetricVulnerableDuration"
+      "lastKey": "MetricWeaponDamagePerDebuff"
     },
     {
       "id": "shared.facts",

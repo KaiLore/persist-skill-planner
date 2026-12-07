@@ -82,13 +82,24 @@
           ]
         },
         {
-          "metricKey": "MetricSkillConsumableHealingBonus",
+          "metricKey": "MetricSkillHealingBonus",
           "unit": "%",
           "values": [
             1,
+            2,
             3,
-            5,
-            7,
+            4,
+            5
+          ]
+        },
+        {
+          "metricKey": "MetricConsumableHealingBonus",
+          "unit": "%",
+          "values": [
+            2,
+            4,
+            6,
+            8,
             10
           ]
         }
@@ -310,6 +321,7 @@
       "effectiveDescriptionKey": "SkillFishingT2EffectiveDesc",
       "baseStaminaCost": 75,
       "baseCooldownSeconds": 80,
+      "hastePerPhysicalDebuffBlockedSeconds": 5,
       "gate": 10,
       "parent": null
     },
@@ -400,6 +412,7 @@
       "descriptionKey": "SkillFishingT2WayFUGITIVEDesc",
       "parent": "FISH-T2",
       "requiredSkillPoints": 11,
+      "removesLatestMentalDebuffOnPhysicalBlock": true,
       "gate": 0
     },
     {
@@ -426,6 +439,9 @@
       "descriptionKey": "SkillFishingT3Desc",
       "baseStaminaCost": 85,
       "baseCooldownSeconds": 120,
+      "cannotUseDuringOtherSkillsOrSkillLockOrTurret": true,
+      "requiresWorkingWeaponAndAmmunition": true,
+      "skillAttackCanCrit": true,
       "gate": 25,
       "parent": null
     },
@@ -1324,37 +1340,78 @@
     {
       "skillId": "FISH-P3",
       "rank": 1,
-      "metricKey": "MetricSkillConsumableHealingBonus",
-      "value": 1,
-      "unit": "%"
+      "metricKey": "MetricSkillHealingBonus",
+      "unit": "%",
+      "value": 1
     },
     {
       "skillId": "FISH-P3",
       "rank": 2,
-      "metricKey": "MetricSkillConsumableHealingBonus",
-      "value": 3,
-      "unit": "%"
+      "metricKey": "MetricSkillHealingBonus",
+      "unit": "%",
+      "value": 2,
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "FISH-P3",
       "rank": 3,
-      "metricKey": "MetricSkillConsumableHealingBonus",
-      "value": 5,
-      "unit": "%"
+      "metricKey": "MetricSkillHealingBonus",
+      "unit": "%",
+      "value": 3,
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "FISH-P3",
       "rank": 4,
-      "metricKey": "MetricSkillConsumableHealingBonus",
-      "value": 7,
-      "unit": "%"
+      "metricKey": "MetricSkillHealingBonus",
+      "unit": "%",
+      "value": 4,
+      "noteKey": "NoteEstimatedPatchRank"
     },
     {
       "skillId": "FISH-P3",
       "rank": 5,
-      "metricKey": "MetricSkillConsumableHealingBonus",
-      "value": 10,
-      "unit": "%"
+      "metricKey": "MetricSkillHealingBonus",
+      "unit": "%",
+      "value": 5
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 1,
+      "metricKey": "MetricConsumableHealingBonus",
+      "unit": "%",
+      "value": 2
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 2,
+      "metricKey": "MetricConsumableHealingBonus",
+      "unit": "%",
+      "value": 4,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 3,
+      "metricKey": "MetricConsumableHealingBonus",
+      "unit": "%",
+      "value": 6,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 4,
+      "metricKey": "MetricConsumableHealingBonus",
+      "unit": "%",
+      "value": 8,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "FISH-P3",
+      "rank": 5,
+      "metricKey": "MetricConsumableHealingBonus",
+      "unit": "%",
+      "value": 10
     }
   ],
   "debuffs": [

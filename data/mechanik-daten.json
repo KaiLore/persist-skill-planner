@@ -393,11 +393,12 @@
       "effectKey": "SkillMechanicsT3Desc",
       "baseStaminaCost": 85,
       "baseCooldownSeconds": 120,
-      "confusedDurationSeconds": 3,
       "dazedDurationSeconds": 3,
       "blindedDurationSeconds": 2,
       "unlockDisplayed": 25,
       "cannotUseDuringOtherSkillsOrSkillLockOrTurret": true,
+      "buffDurationSeconds": 6,
+      "weaponDamagePerTargetDebuffPercent": 20,
       "descriptionKey": "SkillMechanicsT3Desc",
       "kind": "Aktiv",
       "kindKey": "KindActive",
@@ -483,6 +484,17 @@
             5,
             5
           ]
+        },
+        {
+          "metricKey": "MetricWeaponDamagePerDebuff",
+          "unit": "%",
+          "values": [
+            24.0,
+            28.0,
+            32.0,
+            36.0,
+            40.0
+          ]
         }
       ],
       "descriptionKey": "SkillMechanicsT3ImpactDesc",
@@ -498,6 +510,7 @@
       "nameKey": "SkillMechanicsT3Way1Name",
       "effectKey": "SkillMechanicsT3Way1Desc",
       "requiredSkillPoints": 11,
+      "confusedDurationSeconds": 5,
       "descriptionKey": "SkillMechanicsT3Way1Desc",
       "kind": "Way",
       "kindKey": "KindWay",
@@ -1295,6 +1308,44 @@
       "metricKey": "MetricDurabilityLossReduction",
       "value": 25,
       "unit": "%"
+    },
+    {
+      "skillId": "MECHANICS-T3-IMP",
+      "rank": 1,
+      "metricKey": "MetricWeaponDamagePerDebuff",
+      "unit": "%",
+      "value": 24.0
+    },
+    {
+      "skillId": "MECHANICS-T3-IMP",
+      "rank": 2,
+      "metricKey": "MetricWeaponDamagePerDebuff",
+      "unit": "%",
+      "value": 28.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MECHANICS-T3-IMP",
+      "rank": 3,
+      "metricKey": "MetricWeaponDamagePerDebuff",
+      "unit": "%",
+      "value": 32.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MECHANICS-T3-IMP",
+      "rank": 4,
+      "metricKey": "MetricWeaponDamagePerDebuff",
+      "unit": "%",
+      "value": 36.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "MECHANICS-T3-IMP",
+      "rank": 5,
+      "metricKey": "MetricWeaponDamagePerDebuff",
+      "unit": "%",
+      "value": 40.0
     }
   ],
   "iconVariants": {

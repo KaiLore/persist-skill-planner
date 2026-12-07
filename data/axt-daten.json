@@ -681,7 +681,7 @@
         "nameKey": "SkillAxeUltName",
         "effectKey": "SkillAxeUltDesc",
         "hits": 5,
-        "bleedDurationSeconds": 20,
+        "bleedDurationSeconds": 5,
         "suppressedDurationSeconds": 6,
         "requiresActiveWeaponKey": "LabelTreeAxeName",
         "metrics": [
@@ -712,15 +712,28 @@
             "metricKey": "MetricActiveWeaponDps",
             "unit": "%",
             "values": [
-              120,
-              140,
-              160,
-              180,
-              200
+              60.0,
+              75.0,
+              90.0,
+              105.0,
+              120.0
+            ]
+          },
+          {
+            "metricKey": "MetricRange",
+            "unit": "m",
+            "values": [
+              4.0,
+              5.0,
+              6.0,
+              7.0,
+              8.0
             ]
           }
         ],
-        "attackConeDegrees": 180
+        "attackConeDegrees": 120,
+        "separateSkillAttacks": 5,
+        "usesBaseWeaponAttackRate": true
       },
       "descriptionKey": "SkillAxeUltDesc"
     }
@@ -1243,41 +1256,6 @@
       "unit": "s"
     },
     {
-      "skillId": "AXES-ULT",
-      "rank": 1,
-      "metricKey": "MetricActiveWeaponDps",
-      "value": 120,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-ULT",
-      "rank": 2,
-      "metricKey": "MetricActiveWeaponDps",
-      "value": 140,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-ULT",
-      "rank": 3,
-      "metricKey": "MetricActiveWeaponDps",
-      "value": 160,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-ULT",
-      "rank": 4,
-      "metricKey": "MetricActiveWeaponDps",
-      "value": 180,
-      "unit": "%"
-    },
-    {
-      "skillId": "AXES-ULT",
-      "rank": 5,
-      "metricKey": "MetricActiveWeaponDps",
-      "value": 200,
-      "unit": "%"
-    },
-    {
       "skillId": "AXES-T2-CD",
       "rank": 1,
       "metricKey": "MetricCooldown",
@@ -1490,6 +1468,82 @@
       "metricKey": "MetricAttackSpeed",
       "unit": "%",
       "value": 25
+    },
+    {
+      "skillId": "AXES-ULT",
+      "rank": 1,
+      "metricKey": "MetricActiveWeaponDps",
+      "unit": "%",
+      "value": 60.0
+    },
+    {
+      "skillId": "AXES-ULT",
+      "rank": 2,
+      "metricKey": "MetricActiveWeaponDps",
+      "unit": "%",
+      "value": 75.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "AXES-ULT",
+      "rank": 3,
+      "metricKey": "MetricActiveWeaponDps",
+      "unit": "%",
+      "value": 90.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "AXES-ULT",
+      "rank": 4,
+      "metricKey": "MetricActiveWeaponDps",
+      "unit": "%",
+      "value": 105.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "AXES-ULT",
+      "rank": 5,
+      "metricKey": "MetricActiveWeaponDps",
+      "unit": "%",
+      "value": 120.0
+    },
+    {
+      "skillId": "AXES-ULT",
+      "rank": 1,
+      "metricKey": "MetricRange",
+      "unit": "m",
+      "value": 4.0
+    },
+    {
+      "skillId": "AXES-ULT",
+      "rank": 2,
+      "metricKey": "MetricRange",
+      "unit": "m",
+      "value": 5.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "AXES-ULT",
+      "rank": 3,
+      "metricKey": "MetricRange",
+      "unit": "m",
+      "value": 6.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "AXES-ULT",
+      "rank": 4,
+      "metricKey": "MetricRange",
+      "unit": "m",
+      "value": 7.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "AXES-ULT",
+      "rank": 5,
+      "metricKey": "MetricRange",
+      "unit": "m",
+      "value": 8.0
     }
   ],
   "iconVariants": {

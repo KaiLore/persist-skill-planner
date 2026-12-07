@@ -4,7 +4,7 @@
   "label": "Deutsch",
   "texts": {
     "LabelLanguage": "Sprache",
-    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.16.1",
+    "LabelAppVersion": "PERSIST ONLINE · COMMUNITY TOOL · 0.17.0",
     "TitleCharPlanner": "Charakter & Skill Planner",
     "HintTreeCount": "25 Bäume · Waffen, Berufe, Rüstungen und Sonstiges · offline",
     "LabelCharakterUndBadges": "Charakter und Badges",
@@ -123,11 +123,12 @@
     "SourceUserReadout": "Im Spiel abgelesen",
 
     "TitleSources": "Quellen und Regeln",
-    "PatchDataStatus": "Datenstand: Spielpatch 0.7.0.9. Freischaltungen verwenden ausgegebene Skillpunkte. Nicht vollständig veröffentlichte Rangstaffeln sind als Schätzwerte dunkelrot gekennzeichnet.",
+    "PatchDataStatus": "Datenstand: Spielpatch 0.7.0.10. Freischaltungen verwenden ausgegebene Skillpunkte. Nicht vollständig veröffentlichte Rangstaffeln sind als Schätzwerte dunkelrot gekennzeichnet.",
+    "RulePatch0710": "Seit Patch 0.7.0.10 gilt: Ein Skill-Angriff ist ein direkter Angriff durch eine Fähigkeit oder ein Angriff mit einem Beim-nächsten-Treffer-Effekt. Skill-Angriffe verursachen keinen kritischen Schaden; Clean Catch ist die Ausnahme.",
     "RulePatch0709": "Patch 0.7.0.9: Maschinengewehre haben +10 % zufällige Streuungsabweichung und ein angepasstes festes Muster. Titan Turret hat bei längeren Salven bis zu 13 % weniger zufällige Streuung. Blackout und Sixth Sense können nicht während anderer Fähigkeiten, bei Fähigkeitsblockade oder an einem Geschütz eingesetzt werden.",
     "RulePatchExtras": "Patch 0.7.0.8: Survival-Waffenschaden je Bonuslevel 3/4/5/6/7 %. Kritischer Schaden und Kopfschussschaden als Perks insgesamt 8/13/16 %. Die medizinische Grund-Anwendungszeit beträgt 1 s; medizinische Grundheilung steigt um 20 %. Offensivmods und Nahrungsbuffs wurden ebenfalls angepasst. Modifikationen (T1/T2/T3): Lethal kritischer Schaden 2/4/8 %, Davidic Waffenschaden gegen Elite/Bosse 4/8/16 %, Predator gegen Nicht-Elite-Tiere 5/10/20 %, Ruthless gegen Nicht-Elite-NPCs 4/8/16 %, Homicidal gegen Spieler 3/6/12 %. Nahrung: Waffenschaden 5/10/20 %, kritische Trefferchance 3/6/12 %.",
     "PatchCombatRules": "Spielpatch 0.7.0.0: Schadensboni werden innerhalb desselben Keyword-Buckets addiert und zwischen Buckets multipliziert. Der Planner berechnet keine vollständigen Kampfschäden. Blutung, Feuer und Gift umgehen Schilde. Genauigkeit beeinflusst Streuung und Kamerarückstoß; der frühere Rückstoß-Stat entfällt. Waffenspecials bleiben davon getrennt: Alle Schrotflinten besitzen Streuschuss (kegelförmige Projektile) und Rückstoß (Zurückstoßen von Nicht-Spielern); Schwerter besitzen Riposte und Momentum. Bei Fähigkeiten mit aktiven Waffen-DPS ist der Wert im Charaktermenü mit gezogener passender Waffe maßgeblich, nicht die DPS im Gegenstands-Tooltip. Buffs werden im Charaktermenü geprüft.",
-    "RuleMeleeGeometry": "Seit 0.7.0.6 haben Nahkampfwaffen einen 90°-Angriffswinkel. Normale Nahkampf-Skillangriffe verwenden 3,5 m Reichweite und einen schmalen 90°-Bogen. Hurricane Blade und Berserker Spirit treffen im weiten 180°-Bogen, Bringing the Pain rund um dich (360°). Curare Curse trifft mit Nahkampfwaffen rund um dich (360°). Resurrection und Suppressive Fire haben 3,5 m Reichweite. No One Left Behind wirkt seit 0.7.0.8 auf Gruppenmitglieder im Umkreis von 8 m. Titan Turret profitiert seit dem Bugfix von +25 % Schaden gegen Verwundbare Ziele.",
+    "RuleMeleeGeometry": "Seit 0.7.0.6 haben Nahkampfwaffen einen 90°-Angriffswinkel. Normale Nahkampf-Skillangriffe verwenden 3,5 m Reichweite und einen schmalen 90°-Bogen. Hurricane Blade trifft im weiten 180°-Bogen; Berserker Spirit führt fünf getrennte Angriffe in einem 120°-Bogen bei 4–8 m Reichweite aus, Bringing the Pain rund um dich (360°). Curare Curse trifft mit Nahkampfwaffen rund um dich (360°). Resurrection und Suppressive Fire haben 3,5 m Reichweite. No One Left Behind wirkt seit 0.7.0.8 auf Gruppenmitglieder im Umkreis von 8 m. Titan Turret profitiert seit dem Bugfix von +25 % Schaden gegen Verwundbare Ziele.",
     "RuleBestWeaponDpsDetail": "Seit 0.7.0.1 verwenden Titan Turret, Fungal Fallout, Battlefield Bulwark, Electric Field, Overcharge und Anarchist’s Revolution die höchste Basis-Waffen-DPS der Charakterwaffen. Waffenspezifische Boni wie Rückenstich, kritischer Schaden und Schaden aus Waffenspecials werden nicht übernommen. Dies ist eine andere Referenz als die verstärkte aktive Waffen-DPS.",
     "SourcePlannerCredits": "Inoffizieller Community-Planner für Persist Online. Grundlage: Skill Planner 1.0 von Avalon [Westwood] (NA), 05.05.2026; aktuelle Skillwerte aus Spiel-Tooltips und Spielbeobachtungen vom Oktober 2026. Das Spiel befindet sich in Entwicklung; Werte können sich ändern.",
     "TitleCharacterBadges": "Charakterstufe und Badges",
@@ -240,8 +241,8 @@
     "SkillAssaultRifleT1Way2Desc": "Zusätzlich +30 % Waffenschaden.",
 
     "SkillAssaultRifleT2Name": "Todesschuss",
-    "SkillAssaultRifleT2Desc": "Der nächste Treffer verursacht zusätzlich 150 % aktive Waffen-DPS. Bei Kopfschuss wird kritischer Schaden angewendet.",
-    "SkillAssaultRifleT2EffectiveDesc": "Der nächste Treffer verursacht zusätzlich {effect0} % aktive Waffen-DPS. Bei Kopfschuss wird kritischer Schaden angewendet.",
+    "SkillAssaultRifleT2Desc": "Der nächste Treffer verursacht zusätzlich 150 % aktive Waffen-DPS. Als Skill-Angriff verursacht er keinen kritischen Schaden.",
+    "SkillAssaultRifleT2EffectiveDesc": "Der nächste Treffer verursacht zusätzlich {effect0} % aktive Waffen-DPS. Als Skill-Angriff verursacht er keinen kritischen Schaden.",
 
     "SkillAssaultRifleT2CooldownName": "Abklingzeitverstärker",
     "SkillAssaultRifleT2CooldownDesc": "Verbessert Abklingzeit.",
@@ -278,7 +279,7 @@
     "SkillAssaultRifleT3Way2Desc": "Reduziert die Abklingzeit um 30 s, wenn während des Statuseffekts keine Bewegung erfolgt.",
 
     "SkillAssaultRifleUltName": "Stahlgewitter",
-    "SkillAssaultRifleUltDesc": "Gewährt für 8 s sofortiges Nachladen bei leerem Magazin, erhöht Schaden und Feuerrate und erhöht die Genauigkeit um 50 %. Seit 0.7.0.0 entfällt der Rückstoß-Stat; mögliche Änderungen der Genauigkeitswerte sind noch nicht geprüft.",
+    "SkillAssaultRifleUltDesc": "Gewährt für 8 s sofortiges Nachladen bei leerem Magazin, erhöht Schaden und Feuerrate und erhöht die Genauigkeit um 50 %. Seit 0.7.0.0 entfällt der Rückstoß-Stat; mögliche Änderungen der Genauigkeitswerte sind noch nicht geprüft. Während des Statuseffekts können keine Fähigkeiten eingesetzt werden.",
 
     "LabelTreeAssaultRifleName": "Sturmgewehr",
 
@@ -506,7 +507,7 @@
     "SkillRevolverT3Way2Desc": "Treffer verursachen Benommen für 3 s.",
 
     "SkillRevolverUltName": "Wildes Fächerfeuer",
-    "SkillRevolverUltDesc": "Feuert 6 Schüsse ohne Munitionsverbrauch. Gewährt rangabhängig +50–130 % Waffenschaden und +100 % Genauigkeit. Nach der Fähigkeit wird nur bei leerem Magazin sofort nachgeladen. Treffer verursachen Gelähmt für 4 s.",
+    "SkillRevolverUltDesc": "Feuert 6 Schüsse ohne Munitionsverbrauch. Gewährt rangabhängig +50–130 % Waffenschaden und +100 % Genauigkeit. Nach Ende der Fähigkeit wird immer sofort nachgeladen. Treffer verursachen Gelähmt für 4 s.",
 
     "LabelTreeRevolverName": "Revolver",
 
@@ -639,8 +640,8 @@
     "SkillShotgunT2Way2Desc": "Treffer verursachen Blutung für 20 s.",
 
     "SkillShotgunT3Name": "Slug aus nächster Nähe",
-    "SkillShotgunT3Desc": "Beim nächsten Treffer: +70 % Schaden für alle folgenden Geschosse, die dasselbe Ziel treffen. Stapelt sich mit jedem Geschosstreffer. Treffer verursachen Verwirrt für 4 s.",
-    "SkillShotgunT3EffectiveDesc": "Beim nächsten Treffer: +{effect0} % Schaden für alle folgenden Geschosse, die dasselbe Ziel treffen. Stapelt sich mit jedem Geschosstreffer. Treffer verursachen Verwirrt für 4 s.",
+    "SkillShotgunT3Desc": "Beim nächsten Treffer: Jedes weitere Projektil gegen dasselbe Ziel verursacht je zuvor treffendem Projektil zusätzlich 60 % aktive Waffen-DPS. Treffer verursachen Verwirrt für 4 s.",
+    "SkillShotgunT3EffectiveDesc": "Beim nächsten Treffer: Jedes weitere Projektil gegen dasselbe Ziel verursacht je zuvor treffendem Projektil zusätzlich {effect0} % aktive Waffen-DPS. Treffer verursachen Verwirrt für 4 s.",
 
     "SkillShotgunT3CooldownName": "Abklingzeitverstärker",
     "SkillShotgunT3CooldownDesc": "Verbessert Abklingzeit.",
@@ -715,8 +716,8 @@
     "SkillSubmachineGunT2Way2Desc": "Zusätzlich +30 % Schaden auf zusätzliche Ziele.",
 
     "SkillSubmachineGunT3Name": "Umfangreiches ballistisches Trauma",
-    "SkillSubmachineGunT3Desc": "Gewährt für 5 s +65 % Schaden. Treffer wenden Entwaffnet für 4 s an.",
-    "SkillSubmachineGunT3EffectiveDesc": "Gewährt für 5 s +{effect0} % Schaden. Treffer wenden Entwaffnet für 4 s an.",
+    "SkillSubmachineGunT3Desc": "Gewährt für 6 s +60 % Waffenschaden. Treffer verursachen Entwaffnet für 4 s.",
+    "SkillSubmachineGunT3EffectiveDesc": "Gewährt für 6 s +{effect0} % Waffenschaden. Treffer verursachen Entwaffnet für 4 s.",
 
     "SkillSubmachineGunT3CooldownName": "Abklingzeitverstärker",
     "SkillSubmachineGunT3CooldownDesc": "Verbessert Abklingzeit.",
@@ -731,7 +732,7 @@
     "SkillSubmachineGunT3Way1Desc": "Treffer wenden Angewidert für 4 s an.",
 
     "SkillSubmachineGunT3Way2Name": "Weg des Berserkers",
-    "SkillSubmachineGunT3Way2Desc": "Zusätzlich +50 % Schaden.",
+    "SkillSubmachineGunT3Way2Desc": "Zusätzlich +60 % Waffenschaden.",
 
     "SkillSubmachineGunUltName": "Spitzenschütze",
     "SkillSubmachineGunUltDesc": "Gewährt für 10 s rangabhängig mehr Schaden, +50 % Genauigkeit und sofortiges Nachladen bei leerem Magazin. Seit 0.7.0.0 entfällt der Rückstoß-Stat; mögliche Änderungen der Genauigkeitswerte sind noch nicht geprüft.",
@@ -810,7 +811,7 @@
     "SkillAxeT3Way2Desc": "Bei einem Treffer wird der Schild des Ziels entfernt.",
 
     "SkillAxeUltName": "Berserkergeist",
-    "SkillAxeUltDesc": "Ein Angriff verteilt 5 Treffer auf alle Ziele in einem weiten 180°-Bogen. Treffer wenden Blutung für 20 s und Unterdrückt für 6 s an.",
+    "SkillAxeUltDesc": "Führt 5 getrennte Skill-Angriffe gegen alle Ziele in einem 120°-Bogen aus, mit der Grund-Angriffsrate der Waffe. Jeder Angriff verursacht rangabhängig 60–120 % aktive Waffen-DPS und trifft in 4–8 m Reichweite. Jeder Treffer verursacht Blutung für 5 s und Unterdrückt für 6 s.",
 
     "LabelTreeAxeName": "Axt",
 
@@ -1000,8 +1001,8 @@
     "SkillSwordT1Way2Desc": "Heilt zusätzlich 10 % fehlende HP pro getroffenem und beschädigtem Ziel.",
 
     "SkillSwordT2Name": "Ausweichhaltung",
-    "SkillSwordT2Desc": "Gewährt für 8 s +15 % Ausweichen.",
-    "SkillSwordT2EffectiveDesc": "Gewährt für 8 s +{effect0} % Ausweichen.",
+    "SkillSwordT2Desc": "Gewährt für 8 s +10 % Ausweichen. Beim Ausweichen erhältst du für 4 s einen Schild in Höhe von 30 % deiner fehlenden HP.",
+    "SkillSwordT2EffectiveDesc": "Gewährt für 8 s +{effect0} % Ausweichen. Beim Ausweichen erhältst du für 4 s einen Schild in Höhe von 30 % deiner fehlenden HP.",
 
     "SkillSwordT2CooldownName": "Abklingzeitverstärker",
     "SkillSwordT2CooldownDesc": "Verbessert Abklingzeit.",
@@ -1051,7 +1052,7 @@
     "SkillFishingP2Desc": "Erhöht die Sammelgeschwindigkeit.",
 
     "SkillFishingP3Name": "Fischer-Wartung",
-    "SkillFishingP3Desc": "Verringert den Haltbarkeitsverlust der Angel. Zusätzlich: Erhöht die Heilung durch Fähigkeiten und Verbrauchsgüter.",
+    "SkillFishingP3Desc": "Reduziert den Haltbarkeitsverlust der Angel. Erhöht zusätzlich Heilung durch Fähigkeiten um 1–5 % und durch Verbrauchsgegenstände um 2–10 %.",
 
     "SkillFishingP5Name": "Regenfest",
     "SkillFishingP5Desc": "Gewährt Waffenschaden, während mindestens zwei Debuffs auf dir aktiv sind.",
@@ -1079,8 +1080,8 @@
     "SkillFishingT1WayABHORRENTDesc": "Angewidert hält 2 s länger an.",
 
     "SkillFishingT2Name": "Standfest",
-    "SkillFishingT2Desc": "Blockiert 10 s lang neue physische Debuffs. Entfernt keine bestehenden Debuffs. Basis: 75 Ausdauer, 80 s Abklingzeit.",
-    "SkillFishingT2EffectiveDesc": "Blockiert {effect0} s lang neue physische Debuffs. Entfernt keine bestehenden Debuffs. Basis: 75 Ausdauer, 80 s Abklingzeit.",
+    "SkillFishingT2Desc": "Blockiert 10 s lang neue physische Debuffs. Entfernt keine bestehenden Debuffs. Basis: 75 Ausdauer, 80 s Abklingzeit. Jeder blockierte physische Debuff gewährt Eile für 5 s.",
+    "SkillFishingT2EffectiveDesc": "Blockiert {effect0} s lang neue physische Debuffs. Entfernt keine bestehenden Debuffs. Basis: 75 Ausdauer, 80 s Abklingzeit. Jeder blockierte physische Debuff gewährt Eile für 5 s.",
 
     "SkillFishingT2CooldownName": "Abklingzeit",
     "SkillFishingT2CooldownDesc": "Verringert die Abklingzeit.",
@@ -1091,15 +1092,15 @@
     "SkillFishingT2ImpactName": "Wirkung",
     "SkillFishingT2ImpactDesc": "Erhöht die Wirkungsdauer von Standfest. Grunddauer: 10 s. Die vollständige Dauer jedes Rangs steht in den Rangwerten.",
 
-    "SkillFishingT2WayFUGITIVEName": "Weg des Flüchtigen",
-    "SkillFishingT2WayFUGITIVEDesc": "Ein blockierter Debuff gewährt Eile für 5 s.",
+    "SkillFishingT2WayFUGITIVEName": "Weg des Unerschütterten",
+    "SkillFishingT2WayFUGITIVEDesc": "Entfernt bei jedem blockierten physischen Debuff den neuesten mentalen Debuff.",
 
     "SkillFishingT2WayBASTIONName": "Weg der Bastion",
     "SkillFishingT2WayBASTIONDesc": "Ein blockierter Debuff gewährt +25 % Schadensreduktion für 5 s.",
 
     "SkillFishingT3Name": "Sauberer Fang",
-    "SkillFishingT3Desc": "Benötigt eine aktive Fernkampfwaffe. Nächster Treffer: zusätzlich 100 % aktive Waffen-DPS und Neutralisiert. Basis: 85 Ausdauer, 120 s Abklingzeit.",
-    "SkillFishingT3EffectiveDesc": "Benötigt eine aktive Fernkampfwaffe. Nächster Treffer: zusätzlich {effect0} % aktive Waffen-DPS und Neutralisiert. Basis: 85 Ausdauer, 120 s Abklingzeit.",
+    "SkillFishingT3Desc": "Benötigt eine aktive Fernkampfwaffe. Nächster Treffer: zusätzlich 100 % aktive Waffen-DPS und Neutralisiert. Basis: 85 Ausdauer, 120 s Abklingzeit. Kann als Ausnahme unter Skill-Angriffen kritischen Schaden verursachen. Benötigt eine funktionsfähige Waffe mit Munition. Nicht während anderer Fähigkeiten, bei Fähigkeitsblockade oder an einem Geschütz nutzbar.",
+    "SkillFishingT3EffectiveDesc": "Benötigt eine aktive Fernkampfwaffe. Nächster Treffer: zusätzlich {effect0} % aktive Waffen-DPS und Neutralisiert. Basis: 85 Ausdauer, 120 s Abklingzeit. Kann als Ausnahme unter Skill-Angriffen kritischen Schaden verursachen. Benötigt eine funktionsfähige Waffe mit Munition. Nicht während anderer Fähigkeiten, bei Fähigkeitsblockade oder an einem Geschütz nutzbar.",
 
     "SkillFishingT3CooldownName": "Abklingzeit",
     "SkillFishingT3CooldownDesc": "Verstärkt den zugehörigen aktiven Skill. Benötigt dessen Basispunkt.",
@@ -1368,7 +1369,7 @@
     "SkillThieveryP3Desc": "Reduziert beim Ernten mit Dietrichen den Haltbarkeitsverlust. Zusätzlich: Chance auf doppelte Belohnung bei Fraktionsquests.",
 
     "SkillThieveryP4Name": "Katzenhafte Gewandtheit",
-    "SkillThieveryP4Desc": "Erhöht die Sprunghöhe. Gewährt nach dem Sammeln mit einem beliebigen Werkzeug Eile für 10 s.",
+    "SkillThieveryP4Desc": "Erhöht die Sprunghöhe. Gewährt nach dem Sammeln mit einem beliebigen Werkzeug rangabhängig Eile für 2–10 s.",
 
     "SkillThieveryP5Name": "Ruhige Hände",
     "SkillThieveryP5Desc": "Benötigt aktive Fernkampfwaffe. Erhöht Genauigkeit beim Schießen.",
@@ -1728,8 +1729,8 @@
     "SkillMechanicsT2Way2Desc": "Wenn der Ablenkungsroboter verschwindet, wendet er Verwundbar für 4 s auf alle Ziele in Reichweite an.",
 
     "SkillMechanicsT3Name": "Blackout",
-    "SkillMechanicsT3Desc": "Beim nächsten Treffer: verursacht Verwirrt für 3 s, Benommen für 3 s und Geblendet für 2 s. Keine zusätzliche Waffenanforderung im gezeigten Tooltip genannt. Nicht während anderer Fähigkeiten, bei Fähigkeitsblockade oder an einem Geschütz nutzbar.",
-    "SkillMechanicsT3EffectiveDesc": "Beim nächsten Treffer: verursacht Verwirrt für 3 s, Benommen für {effect1} s und Geblendet für {effect0} s. Keine zusätzliche Waffenanforderung im gezeigten Tooltip genannt. Nicht während anderer Fähigkeiten, bei Fähigkeitsblockade oder an einem Geschütz nutzbar.",
+    "SkillMechanicsT3Desc": "Gewährt für 6 s +20 % Waffenschaden je Debuff auf dem Ziel. Beim nächsten Treffer: verursacht Benommen für 3 s und Geblendet für 2 s. Nicht während anderer Fähigkeiten, bei Fähigkeitsblockade oder an einem Geschütz nutzbar.",
+    "SkillMechanicsT3EffectiveDesc": "Gewährt für 6 s +{effect2} % Waffenschaden je Debuff auf dem Ziel. Beim nächsten Treffer: verursacht Benommen für {effect1} s und Geblendet für {effect0} s. Nicht während anderer Fähigkeiten, bei Fähigkeitsblockade oder an einem Geschütz nutzbar.",
 
     "SkillMechanicsT3CooldownName": "Abklingzeitverstärker",
     "SkillMechanicsT3CooldownDesc": "Reduziert die Abklingzeit.",
@@ -1741,7 +1742,7 @@
     "SkillMechanicsT3ImpactDesc": "Verbessert abwechselnd Geblendet- und Benommen-Dauer. Die Rangwerte zeigen beide gleichzeitig geltenden Dauern je Rang.",
 
     "SkillMechanicsT3Way1Name": "Weg des Tricksters",
-    "SkillMechanicsT3Way1Desc": "Verlängert Verwirrt um 3 s (Basis 3 s, insgesamt 6 s).",
+    "SkillMechanicsT3Way1Desc": "Der Treffer verursacht Verwirrt für 5 s.",
 
     "SkillMechanicsT3Way2Name": "Weg des Rückeroberers",
     "SkillMechanicsT3Way2Desc": "Erstattet die Ausdauerkosten nach einem Treffer zurück.",
@@ -2195,6 +2196,7 @@
     "MetricClimbSpeed": "Klettergeschwindigkeit",
     "MetricConfused": "Verwirrt",
     "MetricConfusedDuration": "Verwirrt-Dauer",
+    "MetricConsumableHealingBonus": "Mehr Heilung durch Verbrauchsgegenstände",
     "MetricCooldown": "Abklingzeit",
     "MetricCooldownReduction": "Reduzierte Abklingzeit",
     "MetricCreatureCritDamage": "Kritischer Schaden gegen Tiere und Mutanten",
@@ -2241,6 +2243,7 @@
     "MetricFirstShotDamage": "Schadensbonus erster Schuss",
     "MetricGatherSpeed": "Sammelgeschwindigkeit",
     "MetricGatherSpeedIncrease": "Erhöhte Sammelgeschwindigkeit",
+    "MetricHarvestHasteDuration": "Eile nach dem Sammeln",
     "MetricHasteBuffDuration": "Dauer von Eile",
     "MetricHasteDuration": "Eile-Dauer",
     "MetricHeadshotChance": "Chance auf Kopfschuss",
@@ -2258,6 +2261,7 @@
     "MetricPhysicalDebuffBlockChance": "Chance physische Debuffs zu blocken",
     "MetricPoisoned": "Vergiftet",
     "MetricProcChance": "Auslösechance",
+    "MetricProjectileActiveWeaponDps": "Aktive Waffen-DPS je zuvor treffendem Projektil",
     "MetricProjectileDamage": "Schadensbonus pro Projektil",
     "MetricPuddleDuration": "Pfützendauer",
     "MetricPulseHealing": "Heilung maximaler HP je Puls",
@@ -2279,6 +2283,7 @@
     "MetricSkillConsumableHealingBonus": "Heilung durch Fähigkeiten und Verbrauchsgüter",
     "MetricSkillCooldownPercent": "Fähigkeits-Abklingzeitverkürzung",
     "MetricSkillCooldownReduction": "Abklingzeitverkürzung aktiver Fähigkeiten",
+    "MetricSkillHealingBonus": "Mehr Heilung durch Fähigkeiten",
     "MetricSkillStaminaReduction": "Ausdauerkosten-Reduzierung von Fähigkeiten",
     "MetricSprintJumpCostReduction": "Reduzierte Ausdauerkosten beim Sprinten oder Springen",
     "MetricSprintStaminaCost": "Ausdauerverbrauch beim Sprinten",
@@ -2297,6 +2302,7 @@
     "MetricUseSpeed": "Anwendungsgeschwindigkeit",
     "MetricVulnerableChance": "Chance auf Verwundbar",
     "MetricVulnerableDuration": "Dauer Verwundbar",
+    "MetricWeaponDamagePerDebuff": "Waffenschaden je Debuff auf dem Ziel",
 
     "FactAttackConeDegrees": "Angriffswinkel (°)",
     "FactBarricadeVulnerableTo": "Barrikade beschädigbar durch",
@@ -2374,6 +2380,8 @@
     "GlossaryNpcName": "Nicht-Spieler",
     "GlossaryPacifiedDesc": "Entfernt dich von der Aggro-Liste eines Nicht-Spielers.",
     "GlossaryPacifiedName": "Befriedet",
+    "GlossarySkillAttackDesc": "Direkter Angriff durch eine Fähigkeit oder Angriff mit einem Beim-nächsten-Treffer-Effekt. Verursacht keinen kritischen Schaden, ausgenommen Clean Catch.",
+    "GlossarySkillAttackName": "Skill-Angriff",
     "GlossarySlowedName": "Gelähmt",
     "GlossarySlowingDebuffsDesc": "Verkrüppelt, Gelähmt und Unterdrückt gelten als geschwindigkeitsreduzierende Debuffs.",
     "GlossarySlowingDebuffsName": "Geschwindigkeitsreduzierende Debuffs",
@@ -2692,7 +2700,7 @@
       "id": "shared.metrics",
       "title": "Wirkungswerte",
       "firstKey": "MetricAccuracy",
-      "lastKey": "MetricVulnerableDuration"
+      "lastKey": "MetricWeaponDamagePerDebuff"
     },
     {
       "id": "shared.facts",

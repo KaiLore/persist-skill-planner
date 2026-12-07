@@ -472,16 +472,16 @@
         "effectKey": "SkillShotgunT3Desc",
         "baseStaminaCost": 85,
         "baseCooldownSeconds": 120,
-        "baseDamageBonusPerProjectilePercent": 70,
-        "requiresActiveWeaponKey": "LabelTreeShotgunName"
+        "requiresActiveWeaponKey": "LabelTreeShotgunName",
+        "baseActiveWeaponDpsPerEarlierProjectilePercent": 60
       },
       "descriptionKey": "SkillShotgunT3Desc",
       "effectiveEffects": [
         {
           "slot": "effect0",
-          "metricKey": "MetricProjectileDamage",
+          "metricKey": "MetricProjectileActiveWeaponDps",
           "unit": "%",
-          "base": 70
+          "base": 60
         }
       ],
       "effectiveDescriptionKey": "SkillShotgunT3EffectiveDesc"
@@ -563,14 +563,14 @@
         "effectKey": "SkillShotgunT3ImpactDesc",
         "metrics": [
           {
-            "metricKey": "MetricProjectileDamage",
+            "metricKey": "MetricProjectileActiveWeaponDps",
             "unit": "%",
             "values": [
-              76,
-              82,
-              88,
-              94,
-              100
+              72.0,
+              84.0,
+              96.0,
+              108.0,
+              120.0
             ]
           }
         ]
@@ -977,41 +977,6 @@
       "unitKey": "UnitStamina"
     },
     {
-      "skillId": "SHOTGUNS-T3-IMP",
-      "rank": 1,
-      "metricKey": "MetricProjectileDamage",
-      "value": 76,
-      "unit": "%"
-    },
-    {
-      "skillId": "SHOTGUNS-T3-IMP",
-      "rank": 2,
-      "metricKey": "MetricProjectileDamage",
-      "value": 82,
-      "unit": "%"
-    },
-    {
-      "skillId": "SHOTGUNS-T3-IMP",
-      "rank": 3,
-      "metricKey": "MetricProjectileDamage",
-      "value": 88,
-      "unit": "%"
-    },
-    {
-      "skillId": "SHOTGUNS-T3-IMP",
-      "rank": 4,
-      "metricKey": "MetricProjectileDamage",
-      "value": 94,
-      "unit": "%"
-    },
-    {
-      "skillId": "SHOTGUNS-T3-IMP",
-      "rank": 5,
-      "metricKey": "MetricProjectileDamage",
-      "value": 100,
-      "unit": "%"
-    },
-    {
       "skillId": "SHOTGUNS-ULT",
       "rank": 1,
       "metricKey": "MetricStaminaCost",
@@ -1365,6 +1330,44 @@
       "metricKey": "MetricReloadTimeReduction",
       "unit": "%",
       "value": 35
+    },
+    {
+      "skillId": "SHOTGUNS-T3-IMP",
+      "rank": 1,
+      "metricKey": "MetricProjectileActiveWeaponDps",
+      "unit": "%",
+      "value": 72.0
+    },
+    {
+      "skillId": "SHOTGUNS-T3-IMP",
+      "rank": 2,
+      "metricKey": "MetricProjectileActiveWeaponDps",
+      "unit": "%",
+      "value": 84.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "SHOTGUNS-T3-IMP",
+      "rank": 3,
+      "metricKey": "MetricProjectileActiveWeaponDps",
+      "unit": "%",
+      "value": 96.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "SHOTGUNS-T3-IMP",
+      "rank": 4,
+      "metricKey": "MetricProjectileActiveWeaponDps",
+      "unit": "%",
+      "value": 108.0,
+      "noteKey": "NoteEstimatedPatchRank"
+    },
+    {
+      "skillId": "SHOTGUNS-T3-IMP",
+      "rank": 5,
+      "metricKey": "MetricProjectileActiveWeaponDps",
+      "unit": "%",
+      "value": 120.0
     }
   ],
   "iconVariants": {
